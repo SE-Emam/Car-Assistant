@@ -1,0 +1,524 @@
+[
+  {
+    "code": "P0100",
+    "system": "محرك M266",
+    "en": "Mass Air Flow Circuit Malfunction",
+    "ar": "دائرة حساس الهواء",
+    "tip": "نضف حساس MAF بمنظف الكترونيات، شيك فلتر هواء",
+    "best_type": "Bosch / Mercedes OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0101",
+    "system": "محرك M266",
+    "en": "MAF Range/Performance",
+    "ar": "اداء حساس الهواء",
+    "tip": "نفسه - تسريب هواء بعد الحساس",
+    "best_type": "Bosch / Mercedes OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0128",
+    "system": "محرك M266",
+    "en": "Coolant Thermostat Below Temp",
+    "ar": "ثرموستات معلق مفتوح",
+    "tip": "العربية مش بتسخن - غير ثرموستات",
+    "best_type": "Bosch / Mercedes OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0170",
+    "system": "محرك M266",
+    "en": "Fuel Trim Malfunction Bank1",
+    "ar": "خليط بنزين/هواء مش مظبوط",
+    "tip": "شيك تسريب هواء، حساس شكمان، رشاشات",
+    "best_type": "Bosch / Mercedes OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0171",
+    "system": "محرك M266",
+    "en": "System Too Lean Bank1",
+    "ar": "خليط فقير",
+    "tip": "تسريب هواء، طرمبة بنزين ضعيفة",
+    "best_type": "Bosch / Mercedes OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0172",
+    "system": "محرك M266",
+    "en": "System Too Rich Bank1",
+    "ar": "خليط غني",
+    "tip": "رشاش بيسيل، حساس MAF بايظ",
+    "best_type": "Bosch / Mercedes OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0300",
+    "system": "محرك M266",
+    "en": "Random/Multiple Cylinder Misfire",
+    "ar": "تقطيع عشوائي",
+    "tip": "بوجيهات، مباين، تسريب هواء",
+    "best_type": "Bosch / Mercedes OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0301-P0304",
+    "system": "محرك M266",
+    "en": "Cylinder 1-4 Misfire",
+    "ar": "تقطيع سلندر محدد",
+    "tip": "بوجيه، موبينة، رشاش نفس السلندر",
+    "best_type": "Bosch / Mercedes OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0335",
+    "system": "محرك M266",
+    "en": "Crankshaft Position Sensor A Circuit",
+    "ar": "حساس الكرنك",
+    "tip": "العربية بتبطل فجأة - حساس خلف الموتور A0031532828",
+    "best_type": "Bosch / Mercedes OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0340",
+    "system": "محرك M266",
+    "en": "Camshaft Position Sensor A Circuit Bank1",
+    "ar": "حساس الكامة",
+    "tip": "مارش طويل ومش بيعدي 3000 لفة",
+    "best_type": "Bosch / Mercedes OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0420",
+    "system": "محرك M266",
+    "en": "Catalyst Efficiency Below Threshold Bank1",
+    "ar": "كفاءة علبة بيئة ضعيفة",
+    "tip": "بنزين وحش، علبة مسدودة، حساس شكمان خلفي",
+    "best_type": "Bosch / Mercedes OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0430",
+    "system": "محرك M266",
+    "en": "Catalyst Efficiency Bank2",
+    "ar": "علبة بيئة بنك2",
+    "tip": "نفسه",
+    "best_type": "Bosch / Mercedes OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0446",
+    "system": "محرك M266",
+    "en": "Evap Vent Control Circuit",
+    "ar": "بلف بخار بنزين",
+    "tip": "علبة كانستر، بلف EVAP",
+    "best_type": "Bosch / Mercedes OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0500",
+    "system": "محرك M266",
+    "en": "Vehicle Speed Sensor",
+    "ar": "حساس سرعة العربية",
+    "tip": "عداد سرعة بيرقص",
+    "best_type": "Bosch / Mercedes OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0560-P0563",
+    "system": "محرك M266",
+    "en": "System Voltage Low/High",
+    "ar": "فولت بطارية ضعيف/عالي",
+    "tip": "بطارية، دينامو",
+    "best_type": "Bosch / Mercedes OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0600-P0606",
+    "system": "محرك M266",
+    "en": "Internal Control Module Memory Error",
+    "ar": "ذاكرة كنترول داخلية",
+    "tip": "كنترول موتور، محتاج برمجة او تغيير",
+    "best_type": "Bosch / Mercedes OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0700",
+    "system": "فتيس CVT 722.8 / ESM",
+    "en": "Transmission Control System Malfunction",
+    "ar": "عطل عام فتيس",
+    "tip": "افحص كنترول فتيس",
+    "best_type": "Continental / Bosch / VDO",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0705-P0706",
+    "system": "فتيس CVT 722.8 / ESM",
+    "en": "Transmission Range Sensor Implausible",
+    "ar": "اشارة عصا الفتيس غير منطقية",
+    "tip": "عصا فتيس N15/5 ESM",
+    "best_type": "Continental / Bosch / VDO",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0710-P0714",
+    "system": "فتيس CVT 722.8 / ESM",
+    "en": "Transmission Fluid Temp Sensor",
+    "ar": "حساس حرارة زيت فتيس",
+    "tip": "فيشة فتيس، زيت ناقص",
+    "best_type": "Continental / Bosch / VDO",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0715-P0718",
+    "system": "فتيس CVT 722.8 / ESM",
+    "en": "Input/Turbine Speed Sensor",
+    "ar": "حساس سرعة دخل",
+    "tip": "Y3/9b3 / Y3/9b4",
+    "best_type": "Continental / Bosch / VDO",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0720-P0723",
+    "system": "فتيس CVT 722.8 / ESM",
+    "en": "Output Speed Sensor Circuit",
+    "ar": "حساس سرعة خرج Y3/9b5",
+    "tip": "اشهر كود W245 CVT - لحام بارد بوردة",
+    "best_type": "Continental / Bosch / VDO",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0730",
+    "system": "فتيس CVT 722.8 / ESM",
+    "en": "Incorrect Gear Ratio",
+    "ar": "نسبة تعشيق غلط",
+    "tip": "جنزير CVT متآكل او بوردة",
+    "best_type": "Continental / Bosch / VDO",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0746-P0796",
+    "system": "فتيس CVT 722.8 / ESM",
+    "en": "Pressure Control Solenoid Performance",
+    "ar": "بلف ضغط زيت فتيس",
+    "tip": "فلتر مسدود، بوردة",
+    "best_type": "Continental / Bosch / VDO",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0793-P0794",
+    "system": "فتيس CVT 722.8 / ESM",
+    "en": "Intermediate Shaft Speed Sensor",
+    "ar": "حساس سرعة وسيط Y3/9b4",
+    "tip": "نفس عيب P0720",
+    "best_type": "Continental / Bosch / VDO",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0810-P0812",
+    "system": "فتيس CVT 722.8 / ESM",
+    "en": "Clutch Position Control",
+    "ar": "كلتش فتيس",
+    "tip": "CVT clutch",
+    "best_type": "Continental / Bosch / VDO",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0896",
+    "system": "فتيس CVT 722.8 / ESM",
+    "en": "Shift Time Too Long",
+    "ar": "زمن نقل طويل",
+    "tip": "زيت غلط او فلتر مسدود - W245 CVT",
+    "best_type": "Continental / Bosch / VDO",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P1000",
+    "system": "فتيس CVT 722.8 / ESM",
+    "en": "Electronic Gear Selector Module Defective N15/5",
+    "ar": "عصا فتيس بايظة",
+    "tip": "تصليح بوردة عصا",
+    "best_type": "Continental / Bosch / VDO",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P1840-P1895",
+    "system": "فتيس CVT 722.8 / ESM",
+    "en": "Gear Selector Module Various",
+    "ar": "عصا فتيس اكواد متنوعة",
+    "tip": "ESM",
+    "best_type": "Continental / Bosch / VDO",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P240C",
+    "system": "فتيس CVT 722.8 / ESM",
+    "en": "CAN Signal from N15/5 Implausible",
+    "ar": "اشارة CAN من عصا الفتيس",
+    "tip": "ESM",
+    "best_type": "Continental / Bosch / VDO",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P1856",
+    "system": "فتيس CVT 722.8 / ESM",
+    "en": "Selector Lever Position Implausible",
+    "ar": "وضع عصا غير منطقي",
+    "tip": "ESM",
+    "best_type": "Continental / Bosch / VDO",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P1872",
+    "system": "فتيس CVT 722.8 / ESM",
+    "en": "CAN Communication TCU Interrupted",
+    "ar": "انقطاع CAN مع كنترول فتيس",
+    "tip": "ضفيرة او EZS",
+    "best_type": "Continental / Bosch / VDO",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "B1000",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "HRA Headlamp Range Undervoltage",
+    "ar": "كشاف امامي فولت ضعيف",
+    "tip": "فيوز او ضفيرة فانوس",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "B1004",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "LCP Lower Control Panel Mismatch",
+    "ar": "لوحة تحكم سفلية غير مطابقة",
+    "tip": "برمجة",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "B1016",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "EIS No Enable from EWM",
+    "ar": "كونتاكت EZS مش مدي تمكين",
+    "tip": "EZS",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "B1056",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "DCM-RL CAN Communication",
+    "ar": "قطع اتصال وحدة باب خلفي",
+    "tip": "ضفيرة باب او كنترول باب",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "B1056-002",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "S20/1 Switch Group Fault",
+    "ar": "مجموعة مفاتيح زجاج باب سائق",
+    "tip": "لوحة مفاتيح A1698206410",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "B1088",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "Window Switch Signal Implausible",
+    "ar": "اشارة مفتاح زجاج غير منطقية",
+    "tip": "مفتاح زجاج",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "B1226",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "In-car Temp Sensor B10/4",
+    "ar": "حساس حرارة صالون",
+    "tip": "لوحة مناخ",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "B1227",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "Outside Temp Sensor",
+    "ar": "حساس حرارة خارجية",
+    "tip": "مراية او اكصدام",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "B1230",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "Evaporator Temp Sensor B10/6",
+    "ar": "حساس حرارة ثلاجة",
+    "tip": "تكييف",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "B1232",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "Refrigerant Pressure Sensor B12",
+    "ar": "حساس ضغط فريون",
+    "tip": "تكييف",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "B1310",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "Left Window Airbag Sensor Defective",
+    "ar": "حساس ايرباج جانبي شمال",
+    "tip": "ضفيرة او حساس",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "B1315",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "Front Passenger Child Seat Recognition",
+    "ar": "حساس كرسي طفل راكب",
+    "tip": "B48 حصيرة مقعد",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "B1850",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "CAN Interrupted with DCM",
+    "ar": "CAN مقطوع مع وحدة باب",
+    "tip": "ضفيرة باب",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "B1703",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "EZS Transponder Key",
+    "ar": "تراسسوندر مفتاح",
+    "tip": "مفتاح او EZS",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "B2100",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "EZS Internal Fault",
+    "ar": "عطل داخلي EZS",
+    "tip": "تصليح بوردة EZS",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "B1760",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "EZS Fault",
+    "ar": "عطل EZS عام",
+    "tip": "EZS",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "9022",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "B48 Seat Occupancy Sensor",
+    "ar": "حساس اشغال مقعد راكب",
+    "tip": "حصيرة مقعد",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "9223/9243/900B",
+    "system": "بودي / ايرباج / ابواب / مناخ",
+    "en": "Airbag Resistance High",
+    "ar": "مقاومة عالية ايرباج جانبي/طارة",
+    "tip": "شريط طارة Clock Spring",
+    "best_type": "Mercedes OE / Bosch / Continental",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "C1000",
+    "system": "شاسيه / ESP / BAS",
+    "en": "Traction Control Module Defective",
+    "ar": "كنترول تراكشن بايظ",
+    "tip": "ESP/BAS",
+    "best_type": "Mercedes OE / Bosch",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "C1010",
+    "system": "شاسيه / ESP / BAS",
+    "en": "Battery Voltage Low",
+    "ar": "فولت بطارية ضعيف",
+    "tip": "بطارية",
+    "best_type": "Mercedes OE / Bosch",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "C1011",
+    "system": "شاسيه / ESP / BAS",
+    "en": "ASR/ETS/ESP Circuit Open",
+    "ar": "دائرة ESP مقطوعة",
+    "tip": "فيوز او ضفيرة",
+    "best_type": "Mercedes OE / Bosch",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "C1012",
+    "system": "شاسيه / ESP / BAS",
+    "en": "Battery Voltage High",
+    "ar": "فولت عالي",
+    "tip": "دينامو",
+    "best_type": "Mercedes OE / Bosch",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "C1020",
+    "system": "شاسيه / ESP / BAS",
+    "en": "CAN Communication Fault",
+    "ar": "عطل CAN عام",
+    "tip": "ضفيرة او كنترول",
+    "best_type": "Mercedes OE / Bosch",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "C1021",
+    "system": "شاسيه / ESP / BAS",
+    "en": "CAN EA/CC/ISC Interrupted",
+    "ar": "CAN مع وحدة تثبيت سرعة",
+    "tip": "مثبت سرعة",
+    "best_type": "Mercedes OE / Bosch",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0016/P0017",
+    "system": "محرك - كاتينة",
+    "en": "Crank/Cam Correlation",
+    "ar": "جنزير كاتينة ممدود",
+    "tip": "شداد A2660520216 وجنزير",
+    "best_type": "INA / Mercedes OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "P0128",
+    "system": "محرك - حرارة",
+    "en": "Thermostat",
+    "ar": "ثرموستات",
+    "tip": "ثرموستات معلق مفتوح",
+    "best_type": "Behr / Wahler",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  },
+  {
+    "code": "MOST ring open",
+    "system": "صوت - MOST",
+    "en": "MOST ring open circuit",
+    "ar": "حلقة فايبر مفتوحة - مفيش صوت",
+    "tip": "AGW او كابل فايبر متني - ممنوع ثني الفايبر",
+    "best_type": "Becker OE",
+    "action": "اقرب مركز صيانة متخصص مرسيدس"
+  }
+]
