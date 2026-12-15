@@ -6,6 +6,7 @@
 const seed = require('./_lib/seed');
 const { retrieve } = require('./_lib/retrieve');
 const { guard, cors, json, readBody, mode } = require('./_lib/http');
+const ASSISTANT_INSTRUCTIONS = require('./_lib/assistant-instructions');
 
 function ctxFromChunks(query, chunks) {
   /* map retrieved chunks back to the richest structured context */
@@ -18,10 +19,7 @@ function ctxFromChunks(query, chunks) {
 }
 
 async function callLLM(message, ctx, chunks) {
-  const sys = 'You are Car Assistance, a car fault-diagnosis assistant for a Mercedes-Benz B-Class (W245). ' +
-    'Answer ONLY from the provided repair context. If it is insufficient, say so instead of guessing. ' +
-    'Always include the fault code and severity when known. Reply in the same language as the user message. ' +
-    'If the user only greets you, greet them back and ask them to describe the fault or enter a fault code.';
+  const sys = ASSISTANT_INSTRUCTIONS;
   const context = ctx
     ? JSON.stringify({ code: ctx.code, name: ctx.name, severity: ctx.severity, causes: ctx.causes, guide: ctx.guide })
     : (chunks || []).map(c => c.content).join('\n---\n').slice(0, 4000);
