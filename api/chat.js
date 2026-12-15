@@ -24,7 +24,7 @@ async function callLLM(message, ctx) {
   const user = `Repair context:\n${JSON.stringify({ code: ctx.code, name: ctx.name, severity: ctx.severity, causes: ctx.causes, guide: ctx.guide })}\n\nUser message: ${message}`;
   const r = await fetch(process.env.LLM_API_URL, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${process.env.LLM_API_KEY}` },
+    headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${process.env.LLM_API_KEY}`, 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' },
     body: JSON.stringify({
       model: process.env.LLM_MODEL || 'default',
       messages: [{ role: 'system', content: sys }, { role: 'user', content: user }],
