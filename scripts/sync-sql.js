@@ -31,8 +31,12 @@ const guideRows = ragCodes.map(c =>
 /* 3) standalone knowledge chunks (guide_id null) */
 const knowRows = knowledge.map(item => {
   const meta = JSON.stringify({ category: item.category || null, make: 'mercedes-benz',
-    model_scope: 'W245', type: 'knowledge', code: (item.fault_codes || [])[0] || null });
-  return `('${esc(item.q + ' — ' + item.a)}', '${esc(meta)}')`;
+    model_scope: 'W245', type: 'knowledge', severity: item.severity || null,
+    code: (item.fault_codes || [])[0] || null });
+  const text = item.q + ' — ' + item.a +
+    ((item.q_variants || []).length ? ` [phrasings: ${item.q_variants.join(' | ')}]` : '') +
+    ((item.aliases || []).length ? ` [aliases: ${item.aliases.join(', ')}]` : '');
+  return `('${esc(text)}', '${esc(meta)}')`;
 });
 
 const block = `${BEGIN}
@@ -70,7 +74,7 @@ let sql = fs.readFileSync(file, 'utf8');
 const i1 = sql.indexOf(BEGIN), i2 = sql.indexOf(END);
 if (i1 !== -1 && i2 !== -1) sql = sql.slice(0, i1) + block + '\n' + sql.slice(i2 + END.length);
 else sql += '\n\n-- ============================================================\n' + block + '\n';
-fs.writeFileSync(file, sql);
+fs.writeFileSync(file, sql.replace(/\s+$/, '') + '\n');
 
 console.log('SQL supplement regenerated — codes:', ragCodes.length,
   '| guides:', guideRows.length, '| knowledge chunks:', knowRows.length);

@@ -28,5 +28,11 @@ fs.writeFileSync(__dirname + '/../api/_lib/knowledge.js',
 fs.writeFileSync(__dirname + '/../api/_lib/contacts.js',
   '/* AUTO-GENERATED from knowledge-base/contacts.json — run: npm run sync-seed. Do not edit by hand. */\nmodule.exports = ' + JSON.stringify(contacts, null, 2) + ';\n');
 
+/* dialect/synonym groups used by the keyword retrieval path (plain JSON) */
+const synonyms = JSON.parse(fs.readFileSync(RAG + '/synonyms.json', 'utf8'));
+fs.writeFileSync(__dirname + '/../api/_lib/synonyms.js',
+  '/* AUTO-GENERATED from knowledge-base/synonyms.json — run: npm run sync-seed. Do not edit by hand. */\nmodule.exports = ' + JSON.stringify(synonyms, null, 2) + ';\n');
+
 console.log('seed.js regenerated — codes:', out.FAULT_CODES.length, 'workshops:', out.WORKSHOPS.length,
-  '| knowledge:', knowledge.length, 'contacts:', Object.values(contacts).flat().length);
+  '| knowledge:', knowledge.length, 'contacts:', Object.values(contacts).flat().length,
+  '| synonym groups:', synonyms.length);

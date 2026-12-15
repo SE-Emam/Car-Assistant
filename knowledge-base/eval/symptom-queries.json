@@ -1,0 +1,776 @@
+{
+  "note": "Symptom-first questions owners actually ask, with the corpus entry each one should reach. Used by scripts/test-rag.js.",
+  "queries": [
+    {
+      "q": "عندي خبطه في مؤخره السياره من الاسفل",
+      "lang": "ar",
+      "expect": [
+        "faq_rear_knock_from_below"
+      ]
+    },
+    {
+      "q": "خبطة ورا في المطبات",
+      "lang": "ar",
+      "expect": [
+        "faq_rear_knock_from_below",
+        "faq_rear_shock_absorber_worn"
+      ]
+    },
+    {
+      "q": "دبدبة في العفشة الخلفية",
+      "lang": "ar",
+      "expect": [
+        "faq_rear_knock_from_below",
+        "faq_rear_arm_bush_knock",
+        "rear_trailing_arm_bushing_dongle_realistic"
+      ]
+    },
+    {
+      "q": "صوت طقطقة من تحت العربية مع المطبات",
+      "lang": "ar",
+      "expect": [
+        "faq_underbody_rattle",
+        "faq_rear_knock_from_below"
+      ]
+    },
+    {
+      "q": "العربية واطية من ورا وصوت طقطقة",
+      "lang": "ar",
+      "expect": [
+        "faq_rear_spring_broken"
+      ]
+    },
+    {
+      "q": "المساعدين الخلفيين خلصوا والعربية بتنط",
+      "lang": "ar",
+      "expect": [
+        "faq_rear_shock_absorber_worn"
+      ]
+    },
+    {
+      "q": "خبطة قدام على المطبات",
+      "lang": "ar",
+      "expect": [
+        "faq_front_clunk_bumps"
+      ]
+    },
+    {
+      "q": "الدركسيون بيلفش وبقى خفيف",
+      "lang": "ar",
+      "expect": [
+        "faq_steering_imprecise",
+        "steering_eps_failure"
+      ]
+    },
+    {
+      "q": "الطارة تقلت مرة واحدة ورسالة Power Steering",
+      "lang": "ar",
+      "expect": [
+        "steering_eps_failure"
+      ]
+    },
+    {
+      "q": "العربية بتسخن في الزحمة",
+      "lang": "ar",
+      "expect": [
+        "coolant_radiator_tank",
+        "water_pump_coolant_leak",
+        "thermostat_housing_leak"
+      ]
+    },
+    {
+      "q": "المياه بتنقص ومفيش تسريب",
+      "lang": "ar",
+      "expect": [
+        "thermostat_housing_leak"
+      ]
+    },
+    {
+      "q": "البطارية بتنام كل يومين",
+      "lang": "ar",
+      "expect": [
+        "sam_water_ingress",
+        "uhi_phone_module_drain"
+      ]
+    },
+    {
+      "q": "لمبة منورة في الطابلوه",
+      "lang": "ar",
+      "expect": [
+        "faq_warning_light_triage"
+      ]
+    },
+    {
+      "q": "لمبة ABS منورة",
+      "lang": "ar",
+      "expect": [
+        "brakes_wheel_speed_sensor",
+        "faq_warning_light_triage"
+      ]
+    },
+    {
+      "q": "لمبات ESP و BAS منورين",
+      "lang": "ar",
+      "expect": [
+        "esp_b_visit_workshop",
+        "faq_warning_light_triage"
+      ]
+    },
+    {
+      "q": "لمبة الايرباج منورة",
+      "lang": "ar",
+      "expect": [
+        "srs_seat_occupancy_b48",
+        "srs_side_airbag_clock_spring"
+      ]
+    },
+    {
+      "q": "لمبات بتنور مع بعض والعربية بتدور بصعوبة",
+      "lang": "ar",
+      "expect": [
+        "faq_battery_weak_multi_lights",
+        "faq_warning_light_triage"
+      ]
+    },
+    {
+      "q": "الفتيس بيفصل وبيبقى Transmission Visit Workshop",
+      "lang": "ar",
+      "expect": [
+        "cvt_common_failure"
+      ]
+    },
+    {
+      "q": "العربية بتنتش في الطلعة",
+      "lang": "ar",
+      "expect": [
+        "cvt_common_failure"
+      ]
+    },
+    {
+      "q": "زيت الفتيس بيتغير امتى",
+      "lang": "ar",
+      "expect": [
+        "cvt_oil_and_maintenance",
+        "oils_cvt_7228"
+      ]
+    },
+    {
+      "q": "تقطيع في الموتور",
+      "lang": "ar",
+      "expect": [
+        "spark_plugs_m266",
+        "ignition_coils_m266"
+      ]
+    },
+    {
+      "q": "رعشة في السلانسيه",
+      "lang": "ar",
+      "expect": [
+        "spark_plugs_m266",
+        "ignition_coils_m266"
+      ]
+    },
+    {
+      "q": "خشخشة أول ما أدور الصبح",
+      "lang": "ar",
+      "expect": [
+        "engine_timing_chain_rattle",
+        "faq_diesel_chain_rattle"
+      ]
+    },
+    {
+      "q": "الموتور بياكل زيت",
+      "lang": "ar",
+      "expect": [
+        "engine_oil_consumption"
+      ]
+    },
+    {
+      "q": "زيت على الموتور من فوق وريحة زيت محروق",
+      "lang": "ar",
+      "expect": [
+        "faq_m266_valve_cover_leak"
+      ]
+    },
+    {
+      "q": "ريحة عادم جوه العربية وهي واقفة",
+      "lang": "ar",
+      "expect": [
+        "faq_diesel_injector_seal_leak"
+      ]
+    },
+    {
+      "q": "دخان أسود من الشكمان وضعف سحب",
+      "lang": "ar",
+      "expect": [
+        "faq_diesel_egr_clogged"
+      ]
+    },
+    {
+      "q": "العربية الديزل بتغيب في الدوارة",
+      "lang": "ar",
+      "expect": [
+        "faq_diesel_glow_plug_start",
+        "faq_diesel_injector_seal_leak"
+      ]
+    },
+    {
+      "q": "العربية بتفصل فجأة وهي ماشية",
+      "lang": "ar",
+      "expect": [
+        "sensor_crank_p0335"
+      ]
+    },
+    {
+      "q": "مفيش زنة من طرمبة البنزين مع الكونتاكت",
+      "lang": "ar",
+      "expect": [
+        "fuel_pump_module"
+      ]
+    },
+    {
+      "q": "التكييف مش ببرد",
+      "lang": "ar",
+      "expect": [
+        "faq_ac_warm_air_triage",
+        "ac_freon_compressor"
+      ]
+    },
+    {
+      "q": "التكييف بيهرب فريون",
+      "lang": "ar",
+      "expect": [
+        "ac_evaporator_leak",
+        "ac_condenser_stone"
+      ]
+    },
+    {
+      "q": "مياه في الشنطة بعد المطر",
+      "lang": "ar",
+      "expect": [
+        "faq_tailgate_water_leak",
+        "sunroof_drain_leak"
+      ]
+    },
+    {
+      "q": "زجاج الباب مش شغال والسنتر فاصل",
+      "lang": "ar",
+      "expect": [
+        "wiring_door_harness_break",
+        "door_control_unit_n69"
+      ]
+    },
+    {
+      "q": "زرار الزجاج بيعلق",
+      "lang": "ar",
+      "expect": [
+        "door_switch_panel_a1698206410"
+      ]
+    },
+    {
+      "q": "المفتاح مش بيلف في البرد",
+      "lang": "ar",
+      "expect": [
+        "ezs_no_turn_cold"
+      ]
+    },
+    {
+      "q": "البانوراما بتفتح حتة وتقف",
+      "lang": "ar",
+      "expect": [
+        "sunroof_clips_panorama"
+      ]
+    },
+    {
+      "q": "الكاوتش اللي ورا بياكل من جوه",
+      "lang": "ar",
+      "expect": [
+        "alignment_rear_wear"
+      ]
+    },
+    {
+      "q": "العربية بتحدف بعد مطب",
+      "lang": "ar",
+      "expect": [
+        "alignment_front_w245"
+      ]
+    },
+    {
+      "q": "صفارة مع الفرامل",
+      "lang": "ar",
+      "expect": [
+        "brakes_pads_discs"
+      ]
+    },
+    {
+      "q": "طقطقة في الملفات مع لف الدركسيون",
+      "lang": "ar",
+      "expect": [
+        "cv_outer_click"
+      ]
+    },
+    {
+      "q": "استهلاك البنزين زاد وريحة بنزين ني",
+      "lang": "ar",
+      "expect": [
+        "sensors_oxygen_p0130",
+        "sensor_oxygen_p0130"
+      ]
+    },
+    {
+      "q": "فيوز الولاعة فين",
+      "lang": "ar",
+      "expect": [
+        "fuse_cigar_lighter",
+        "fuse_38"
+      ]
+    },
+    {
+      "q": "النور الواطي ضعيف",
+      "lang": "ar",
+      "expect": [
+        "lights_front_weak_reflector"
+      ]
+    },
+    {
+      "q": "رجة مع الطلعة في الفتيس العادة",
+      "lang": "ar",
+      "expect": [
+        "faq_manual_dmf_judder"
+      ]
+    },
+    {
+      "q": "knocking noise from the rear suspension",
+      "lang": "en",
+      "expect": [
+        "faq_rear_knock_from_below"
+      ]
+    },
+    {
+      "q": "transmission judder when pulling away",
+      "lang": "en",
+      "expect": [
+        "cvt_common_failure"
+      ]
+    },
+    {
+      "q": "engine overheating in traffic",
+      "lang": "en",
+      "expect": [
+        "coolant_radiator_tank",
+        "water_pump_coolant_leak",
+        "thermostat_housing_leak"
+      ]
+    },
+    {
+      "q": "air conditioning not cooling",
+      "lang": "en",
+      "expect": [
+        "faq_ac_warm_air_triage",
+        "ac_freon_compressor"
+      ]
+    },
+    {
+      "q": "battery drains overnight",
+      "lang": "en",
+      "expect": [
+        "sam_water_ingress",
+        "uhi_phone_module_drain"
+      ]
+    },
+    {
+      "q": "ABS and ESP lights on",
+      "lang": "en",
+      "expect": [
+        "esp_b_visit_workshop",
+        "brakes_wheel_speed_sensor",
+        "faq_warning_light_triage"
+      ]
+    },
+    {
+      "q": "في صرير في العفشة على المطبات",
+      "lang": "ar",
+      "expect": [
+        "faq_suspension_creak_squeak"
+      ]
+    },
+    {
+      "q": "العربية حاسة ناشفة وأي مطب بيتحس جوه",
+      "lang": "ar",
+      "expect": [
+        "faq_suspension_firm_noise",
+        "faq_rear_shock_absorber_worn"
+      ]
+    },
+    {
+      "q": "ونة من العجل بتزيد مع السرعة",
+      "lang": "ar",
+      "expect": [
+        "faq_wheel_bearing_hum"
+      ]
+    },
+    {
+      "q": "الكاوتش بياكل من جوه",
+      "lang": "ar",
+      "expect": [
+        "faq_tyre_wear_patterns",
+        "alignment_rear_wear"
+      ]
+    },
+    {
+      "q": "العربية بتحدف على ناحية وأنا ماشي",
+      "lang": "ar",
+      "expect": [
+        "faq_car_pulls_to_side",
+        "alignment_front_w245"
+      ]
+    },
+    {
+      "q": "صوت طقطقة في العفشة الأمامية على الحفر",
+      "lang": "ar",
+      "expect": [
+        "faq_front_clunk_bumps",
+        "faq_suspension_creak_squeak"
+      ]
+    },
+    {
+      "q": "صوت خبط من نص العربية تحت",
+      "lang": "ar",
+      "expect": [
+        "faq_underbody_rattle",
+        "faq_rear_knock_from_below"
+      ]
+    },
+    {
+      "q": "قفل الباب بيعمل تك تك سريع والزرار بيرعش",
+      "lang": "ar",
+      "expect": [
+        "faq_door_lock_bouncing"
+      ]
+    },
+    {
+      "q": "باب واحد مش بيقفل بالسنتر",
+      "lang": "ar",
+      "expect": [
+        "faq_one_door_not_locking"
+      ]
+    },
+    {
+      "q": "الباب بيحتفظ بمياه وبتنقط لما أفتحه",
+      "lang": "ar",
+      "expect": [
+        "faq_door_holds_water"
+      ]
+    },
+    {
+      "q": "زجاج الباب مش شغال خالص",
+      "lang": "ar",
+      "expect": [
+        "wiring_door_harness_break",
+        "window_regulator_pulley"
+      ]
+    },
+    {
+      "q": "السنتر بيقفل ويفتح لوحده",
+      "lang": "ar",
+      "expect": [
+        "faq_door_lock_bouncing",
+        "faq_one_door_not_locking"
+      ]
+    },
+    {
+      "q": "في رفة في الطابلوه على المطبات",
+      "lang": "ar",
+      "expect": [
+        "faq_dashboard_rattle"
+      ]
+    },
+    {
+      "q": "ريحة عفن جوه العربية",
+      "lang": "ar",
+      "expect": [
+        "faq_cabin_musty_smell"
+      ]
+    },
+    {
+      "q": "الموكيت تحت الكراسي مبلول",
+      "lang": "ar",
+      "expect": [
+        "faq_wet_carpet_footwell"
+      ]
+    },
+    {
+      "q": "مياه في بيت الاستبن",
+      "lang": "ar",
+      "expect": [
+        "faq_wet_carpet_footwell",
+        "faq_tailgate_water_leak"
+      ]
+    },
+    {
+      "q": "الكنبة ورا مش بتتني",
+      "lang": "ar",
+      "expect": [
+        "faq_rear_seat_backrest_stuck"
+      ]
+    },
+    {
+      "q": "نور الصالون مش بينور",
+      "lang": "ar",
+      "expect": [
+        "faq_interior_light_not_working"
+      ]
+    },
+    {
+      "q": "المروحة بتزعق لما ألف",
+      "lang": "ar",
+      "expect": [
+        "faq_blower_squeal"
+      ]
+    },
+    {
+      "q": "ريحة رطوبة من فتحات التكييف",
+      "lang": "ar",
+      "expect": [
+        "faq_cabin_musty_smell",
+        "faq_blower_squeal"
+      ]
+    },
+    {
+      "q": "سخان الكرسي مش بيسخن",
+      "lang": "ar",
+      "expect": [
+        "faq_heated_seat_not_working"
+      ]
+    },
+    {
+      "q": "غطا التانك مش بيفتح",
+      "lang": "ar",
+      "expect": [
+        "faq_fuel_flap_wont_open"
+      ]
+    },
+    {
+      "q": "المساحات بتنط على الزجاج",
+      "lang": "ar",
+      "expect": [
+        "faq_wiper_judder_smear"
+      ]
+    },
+    {
+      "q": "المراية الكهربا مش بتتظبط",
+      "lang": "ar",
+      "expect": [
+        "faq_mirror_electric_fault"
+      ]
+    },
+    {
+      "q": "إشارة المراية مش شغالة",
+      "lang": "ar",
+      "expect": [
+        "faq_mirror_electric_fault"
+      ]
+    },
+    {
+      "q": "الفانوس الخلفي فيه مياه",
+      "lang": "ar",
+      "expect": [
+        "lights_rear_water"
+      ]
+    },
+    {
+      "q": "التدفئة مش بتنفخ سخن",
+      "lang": "ar",
+      "expect": [
+        "faq_heater_not_hot"
+      ]
+    },
+    {
+      "q": "المروحة شغالة على سرعة واحدة بس",
+      "lang": "ar",
+      "expect": [
+        "climate_control_panel",
+        "faq_blower_squeal"
+      ]
+    },
+    {
+      "q": "التكييف مش ببرد كويس",
+      "lang": "ar",
+      "expect": [
+        "faq_ac_warm_air_triage",
+        "ac_freon_compressor"
+      ]
+    },
+    {
+      "q": "العربية بتدور تقيل كأنها هتفصل",
+      "lang": "ar",
+      "expect": [
+        "faq_slow_crank"
+      ]
+    },
+    {
+      "q": "تك تك سريع والعربية مش بتدور",
+      "lang": "ar",
+      "expect": [
+        "faq_no_crank_clicking"
+      ]
+    },
+    {
+      "q": "الريموت مش بيفتح العربية",
+      "lang": "ar",
+      "expect": [
+        "faq_key_fob_not_working"
+      ]
+    },
+    {
+      "q": "البطارية بتفضى لو سبتها يومين",
+      "lang": "ar",
+      "expect": [
+        "sam_water_ingress",
+        "uhi_phone_module_drain"
+      ]
+    },
+    {
+      "q": "المفتاح مش بيلف في الكونتاكت",
+      "lang": "ar",
+      "expect": [
+        "ezs_no_turn_cold",
+        "faq_key_fob_not_working"
+      ]
+    },
+    {
+      "q": "creaking noise from the suspension over bumps",
+      "lang": "en",
+      "expect": [
+        "faq_suspension_creak_squeak"
+      ]
+    },
+    {
+      "q": "door lock keeps locking and unlocking itself",
+      "lang": "en",
+      "expect": [
+        "faq_door_lock_bouncing"
+      ]
+    },
+    {
+      "q": "water on the floor under the seats",
+      "lang": "en",
+      "expect": [
+        "faq_wet_carpet_footwell"
+      ]
+    },
+    {
+      "q": "dashboard rattle over bumps",
+      "lang": "en",
+      "expect": [
+        "faq_dashboard_rattle"
+      ]
+    },
+    {
+      "q": "wipers judder across the windscreen",
+      "lang": "en",
+      "expect": [
+        "faq_wiper_judder_smear"
+      ]
+    },
+    {
+      "q": "slow crank when starting the engine",
+      "lang": "en",
+      "expect": [
+        "faq_slow_crank"
+      ]
+    },
+    {
+      "q": "humming noise from a wheel at speed",
+      "lang": "en",
+      "expect": [
+        "faq_wheel_bearing_hum"
+      ]
+    },
+    {
+      "q": "مقبض الباب من بره مش بيفتح",
+      "lang": "ar",
+      "expect": [
+        "faq_door_handle_broken"
+      ]
+    },
+    {
+      "q": "الباب بيحتاج خبط جامد عشان يقفل",
+      "lang": "ar",
+      "expect": [
+        "faq_door_dropped_or_hard_to_close"
+      ]
+    },
+    {
+      "q": "صفارة هوا من ناحية الباب على السرعة",
+      "lang": "ar",
+      "expect": [
+        "faq_wind_noise_from_door"
+      ]
+    },
+    {
+      "q": "ذراع رفع الكرسي مش بيعلى",
+      "lang": "ar",
+      "expect": [
+        "faq_seat_height_lever_stuck"
+      ]
+    },
+    {
+      "q": "حزام الأمان مش بيرجع مكانه",
+      "lang": "ar",
+      "expect": [
+        "faq_seatbelt_not_retracting"
+      ]
+    },
+    {
+      "q": "باب الشنطة مش بيفتح",
+      "lang": "ar",
+      "expect": [
+        "faq_tailgate_wont_open"
+      ]
+    },
+    {
+      "q": "لمبة النور الواطي محروقة",
+      "lang": "ar",
+      "expect": [
+        "faq_bulb_replacement",
+        "lights_front_weak_reflector"
+      ]
+    },
+    {
+      "q": "door handle will not open from outside",
+      "lang": "en",
+      "expect": [
+        "faq_door_handle_broken"
+      ]
+    },
+    {
+      "q": "wind noise from the door at speed",
+      "lang": "en",
+      "expect": [
+        "faq_wind_noise_from_door"
+      ]
+    },
+    {
+      "q": "seat belt does not retract",
+      "lang": "en",
+      "expect": [
+        "faq_seatbelt_not_retracting"
+      ]
+    },
+    {
+      "q": "boot will not open",
+      "lang": "en",
+      "expect": [
+        "faq_tailgate_wont_open"
+      ]
+    }
+  ],
+  "out_of_scope": [
+    "مين كسب ماتش الأهلي امبارح",
+    "اكتبلي كود بايثون يحسب الضريبة",
+    "أسعار الذهب النهاردة كام",
+    "عايز أبيع العربية بكام",
+    "what is the capital of France"
+  ]
+}

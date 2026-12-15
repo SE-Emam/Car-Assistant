@@ -42,9 +42,10 @@ module.exports = async (req, res) => {
   /* knowledge items (knowledge-base corpus) — standalone chunks, no guide_id */
   for (const item of knowledge) {
     const text = `${item.q} — ${item.a}` +
-      (item.q_variants?.length ? ` [phrasings: ${item.q_variants.join(' | ')}]` : '');
+      (item.q_variants?.length ? ` [phrasings: ${item.q_variants.join(' | ')}]` : '') +
+      (item.aliases?.length ? ` [aliases: ${item.aliases.join(', ')}]` : '');
     jobs.push({ code: null, text, meta: { category: item.category || null, type: 'knowledge',
-      code: (item.fault_codes || [])[0] || null } });
+      severity: item.severity || null, code: (item.fault_codes || [])[0] || null } });
   }
 
   if (dry_run) return json(res, 200, { dry_run: true, chunk_count: jobs.length,
