@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sign in — Car Assistance</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
@@ -45,8 +46,7 @@
   </form>
 
   <div class="section">
-    <div class="block small mut">Requires the live backend (Supabase). Run it locally with <b>npm start</b> and set
-      <b>localStorage['api_base']</b> — see README.md.</div>
+    <div class="block small mut">Accounts use the live backend (Supabase) on this same origin. When running locally with <b>npm start</b>, open the app from the local server so the API is reached automatically.</div>
   </div>
 
   <nav class="tabbar">
@@ -57,7 +57,7 @@
 </div>
 
 <script>
-const apiBase = ((localStorage.getItem('api_base') || '') + '').replace(/\/+$/, '');
+const apiBase = ((localStorage.getItem('api_base') || (location.protocol.startsWith('http') ? location.origin : '')) + '').replace(/\/+$/, '');
 const msg = document.getElementById('msg');
 function show(kind, text) { msg.className = 'msg ' + kind; msg.textContent = text; }
 function setMode(mode) {

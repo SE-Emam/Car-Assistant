@@ -10,8 +10,10 @@ module.exports = async (req, res) => {
   const sb = getSupabaseAnon();
   if (!sb) return json(res, 503, { error: 'supabase_required', message: 'Set SUPABASE_URL + SUPABASE_ANON_KEY.' });
 
-  const { email, password } = await readBody(req);
-  if (!email || !password) return json(res, 400, { error: 'invalid_input' });
+  const body = await readBody(req, res); if (!body) return;
+  const { email, password } = body;
+  if (typeof email !== 'string' || typeof password !== 'string' || !email || !password)
+    return json(res, 400, { error: 'invalid_input' });
 
   const { data, error } = await sb.auth.signInWithPassword({ email, password });
   if (error) return json(res, 401, { error: 'login_failed', message: error.message });

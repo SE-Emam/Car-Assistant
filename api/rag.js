@@ -10,7 +10,8 @@ module.exports = async (req, res) => {
   mode(res);
   if (req.method !== 'POST') return json(res, 405, { error: 'method_not_allowed' });
 
-  const { query, model_scope } = await readBody(req);
+  const body = await readBody(req, res); if (!body) return;
+  const { query, model_scope } = body;
   if (!query || typeof query !== 'string' || query.trim().length < 2 || query.length > 1000)
     return json(res, 400, { error: 'invalid_query', message: 'Query must be 2-1000 characters.' });
 

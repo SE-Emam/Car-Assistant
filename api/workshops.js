@@ -16,6 +16,7 @@ module.exports = async (req, res) => {
   if (cors(req, res)) return;
   if (!guard(req, res)) return;
   mode(res);
+  if (req.method !== 'GET') return json(res, 405, { error: 'method_not_allowed' });
 
   const lat = req.query.lat === undefined ? seed.ME.lat : parseFloat(req.query.lat);
   const lng = req.query.lng === undefined ? seed.ME.lng : parseFloat(req.query.lng);

@@ -190,8 +190,8 @@ function initCodeDetail() {
       <div class="sd-body">
         <p><b>${esc(c.name)}</b> is flagged safety-critical for your ${esc(VEHICLE.model)}. Stop driving and get help now.</p>
         <div class="btn-stack">
-          <a class="btn btn-danger" href="tel:${MAYDAY.callNumber}"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a13 13 0 005 5l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 6a2 2 0 012-2z"/></svg>Call MAYDAY</a>
-          <a class="btn btn-ghost" href="https://wa.me/${MAYDAY.waNumber.replace('+','')}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 4h16v13H8l-4 4V4z"/></svg>WhatsApp MAYDAY</a>
+          <a class="btn btn-danger" href="tel:${MAYDAY.callNumber}"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a13 13 0 005 5l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 6a2 2 0 012-2z"/></svg>Call MAYDAY (demo number)</a>
+          <a class="btn btn-ghost" href="https://wa.me/${MAYDAY.waNumber.replace('+','')}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 4h16v13H8l-4 4V4z"/></svg>WhatsApp MAYDAY (demo number)</a>
         </div>
       </div>
     </div>` : ''}
@@ -275,8 +275,6 @@ function initChat() {
   }
 
   window.CHAT_CODE = '';
-  const origAnswer = answer;
-  answer = function (text) { origAnswer(text); };
 
   window.resetChat = function () {
     document.getElementById('chat-chips').classList.add('hidden');
@@ -314,7 +312,7 @@ function initChat() {
     /* user bubble with the attachment */
     const att = document.createElement('div');
     att.className = 'bubble user';
-    att.innerHTML = `<img src="${url}" alt="attached dashboard photo"><div class="att-name">${esc(f.name)} · sent for vision analysis</div>`;
+    att.innerHTML = `<img src="${url}" alt="attached dashboard photo"><div class="att-name">${esc(f.name)} · demo simulation — not analysed</div>`;
     scroll.appendChild(att);
     const quick = document.getElementById('chat-quick');
     if (quick) quick.classList.add('hidden');
@@ -323,7 +321,7 @@ function initChat() {
 
     setTimeout(() => {
       scroll.removeChild(typing);
-      bubble('bot', 'Vision analysis (demo): reading the dashboard image… detected a <b>flashing engine-shaped warning lamp</b> with amber-to-red colouring.');
+      bubble('bot', 'Demo simulation: no image analysis runs in this build. The following is a fixed example result — a <b>flashing engine-shaped warning lamp</b> with amber-to-red colouring.');
       bubble('bot',
         'The detected lamp maps to a documented W245 fault code:\n\n<b>P0300</b> — Random/Multiple Cylinder Misfire Detected · severity <b>HIGH</b>.',
         'SOURCE: W245 COMMON-FAULTS DIGEST · R-01');

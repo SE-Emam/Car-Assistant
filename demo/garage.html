@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>My Garage — Car Assistance</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
@@ -52,7 +53,7 @@
 
 <script src="assets/js/data.js"></script>
 <script>
-const apiBase = ((localStorage.getItem('api_base') || '') + '').replace(/\/+$/, '');
+const apiBase = ((localStorage.getItem('api_base') || (location.protocol.startsWith('http') ? location.origin : '')) + '').replace(/\/+$/, '');
 const TOKEN = localStorage.getItem('ca_token');
 const msg = document.getElementById('msg');
 const show = (kind, text) => { msg.className = 'msg ' + kind; msg.textContent = text; };
@@ -83,7 +84,7 @@ function authHeaders() {
 
 async function loadVehicles() {
   if (!requireAuth()) return;
-  if (!apiBase) { show('err', 'Backend not configured — set localStorage["api_base"] (see README).'); return; }
+  if (!apiBase) { show('err', 'Open the app over HTTP so the same-origin API can be reached.'); return; }
   try {
     const r = await fetch(apiBase + '/api/vehicles', { headers: authHeaders() });
     const data = await r.json().catch(() => ({}));

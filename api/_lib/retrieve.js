@@ -8,11 +8,17 @@ const { getSupabase } = require('./db');
 async function embed(text) {
   const url = process.env.EMBEDDING_API_URL, key = process.env.EMBEDDING_API_KEY;
   if (!url || !key) return null;
-  const r = await fetch(url, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${key}` },
-    body: JSON.stringify({ input: [text], model: process.env.EMBEDDING_MODEL || 'default' })
-  });
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 10_000);
+  let r;
+  try {
+    r = await fetch(url, {
+      method: 'POST',
+      signal: ctrl.signal,
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${key}` },
+      body: JSON.stringify({ input: [text], model: process.env.EMBEDDING_MODEL || 'default' })
+    });
+  } finally { clearTimeout(timer); }
   if (!r.ok) throw new Error('embed_status_' + r.status);
   const d = await r.json();
   const v = d?.data?.[0]?.embedding;
@@ -38,11 +44,18 @@ async function retrieve(query, { modelScope = 'W245', k = 5 } = {}) {
 
   /* keyword fallback — never returns empty silently.
      Corpus: seeded fault codes + knowledge-base knowledge items (fuse/repair/CVT digests). */
-  const t = query.toLowerCase();
-  const words = t.split(/\W+/).filter(w => w.length > 2);
+  /* Unicode-aware tokenization with basic Arabic normalization, so Arabic
+     symptom words match corpus text (ة/ه, ي/ى, hamza forms, diacritics). */
+  const normalize = (s) => (s || '').toLowerCase()
+    .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
+    .replace(/ة/g, 'ه').replace(/ى/g, 'ي')
+    .replace(/[إأآ]/g, 'ا').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي');
+  const t = normalize(query);
+  const words = t.split(/[^\p{L}\p{N}]+/u).filter(w => w.length > 2);
   const score = (hay, variants) => {
-    let s = words.filter(w => hay.includes(w)).length;
-    if (variants) for (const v of variants) if (t.includes(v.toLowerCase())) s += 3; // q_variants exact hit
+    const h = normalize(hay);
+    let s = words.filter(w => h.includes(w)).length;
+    if (variants) for (const v of variants) if (t.includes(normalize(v))) s += 3; // q_variants exact hit
     return s;
   };
 

@@ -530,7 +530,8 @@ module.exports = [
       "cigar lighter fuse",
       "فيوز الولاعة W245"
     ],
-    "a": "ولاعة W245 ليها 2 فيوز: فيوز رقم 38 (25 امبير) للولاعة الامامية، وفيوز رقم 53 (30 امبير) للولاعة الخلفية وفيشة الشنطة. الاتنين في العلبة الداخلية تحت ارضية الراكب."
+    "a": "ولاعة W245 ليها 2 فيوز: فيوز رقم 38 (25 امبير) للولاعة الامامية، وفيوز رقم 53 (30 امبير) للولاعة الخلفية وفيشة الشنطة. الاتنين في العلبة الداخلية تحت ارضية الراكب.",
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
   },
   {
     "id": "fuse_cvt",
@@ -542,7 +543,8 @@ module.exports = [
       "الفتيس فصل",
       "فيوز عصاية الفتيس"
     ],
-    "a": "فيوز الفتيس الـ CVT رقمه 27 - 10 امبير، وفيوز عصاية الفتيس رقمه 26 - 7.5 امبير. لو العربية مش بتنقل او العصاية معلقة شيك عليهم الاول في العلبة الداخلية. مكان العلبة تحت ارضية الراكب."
+    "a": "فيوز الفتيس الـ CVT رقمه 27 - 10 امبير، وفيوز عصاية الفتيس رقمه 26 - 7.5 امبير. لو العربية مش بتنقل او العصاية معلقة شيك عليهم الاول في العلبة الداخلية. مكان العلبة تحت ارضية الراكب.",
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
   },
   {
     "id": "cvt_common_failure",
@@ -578,7 +580,8 @@ module.exports = [
       "P0793",
       "P0896",
       "P0722"
-    ]
+    ],
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "cvt_recall",
@@ -597,14 +600,16 @@ module.exports = [
       "CVT oil change interval",
       "احسن زيت للفتيس"
     ],
-    "a": "زيت الفتيس الـ CVT في W245 لازم يتغير كل 60 الف كم بزيت مرسيدس الاصلي CVT فقط (A001 989 46 03). ممنوع تحط زيت ATF عادي هيبوظ الفتيس. تغيير الزيت بدري بيقلل الرايش وبيطول عمر البوردة. لو الزيت اسود وفيه رايش كتير يبقى الفتيس في مرحلة خطر."
+    "a": "زيت الفتيس الـ CVT في W245 لازم يتغير كل 60 الف كم بزيت مرسيدس الاصلي CVT فقط (A001 989 46 03). ممنوع تحط زيت ATF عادي هيبوظ الفتيس. تغيير الزيت بدري بيقلل الرايش وبيطول عمر البوردة. لو الزيت اسود وفيه رايش كتير يبقى الفتيس في مرحلة خطر.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "esp_b_visit_workshop",
     "category": "ESP و BAS",
     "q": "رسالة ESP Visit Workshop بتظهر",
     "q_variants": [],
-    "a": "رسالة ESP / BAS Visit Workshop في W245 غالبا سببها حساس فرامل (Stop light switch) فيوز رقم 1 او 25 (7.5A)، او كنترول ESP نفسه فيوز 9 (40A) و 15 (25A). شيك على الفيوزات الاول، بعدين اكشف بالجهاز. لو معاها لمبة ABS يبقى حساس عجلة."
+    "a": "رسالة ESP / BAS Visit Workshop في W245 غالبا سببها حساس فرامل (Stop light switch) فيوز رقم 1 او 25 (7.5A)، او كنترول ESP نفسه فيوز 9 (40A) و 15 (25A). شيك على الفيوزات الاول، بعدين اكشف بالجهاز. لو معاها لمبة ABS يبقى حساس عجلة.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "rust_door_bottom",
@@ -623,7 +628,8 @@ module.exports = [
     "category": "بارومة وصدأ",
     "q": "صدأ في داير الرفرف الخلفي",
     "q_variants": [],
-    "a": "داير الرفرف الخلفي والامامي من اماكن الصدأ في W245 بسبب تراكم طين. لازم غسيل بطانة الرفرف كل شتاء ورش شمع."
+    "a": "داير الرفرف الخلفي والامامي من اماكن الصدأ في W245 بسبب تراكم طين. لازم غسيل بطانة الرفرف كل شتاء ورش شمع.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "ac_evaporator_leak",
@@ -635,21 +641,24 @@ module.exports = [
       "ريحة فريون جوه",
       "التكييف ضعيف"
     ],
-    "a": "اكبر مشكلة مكلفة في W245: تسريب ثلاجة التكييف الداخلية ورا الطابلوه. الاعراض: التكييف يبرد ضعيف ويفقد فريون كل اسبوعين، ريحة زيت جوه الصالون، تعريق زيت اصفر في فايظ المياه تحت العربية. السبب: تآكل مواسير الالومنيوم بسبب رطوبة وعدم تغيير فلتر التكييف. الحل الوحيد: فك الطابلوه كامل 10-12 ساعة وتغيير الثلاجة + فلتر دراير + بلف Expansion. التكلفة: مصنعية + ثمن الثلاجة. الوقاية: غير فلتر التكييف كل 15000 كم وشغل التكييف 10 دقايق كل اسبوع في الشتاء."
+    "a": "اكبر مشكلة مكلفة في W245: تسريب ثلاجة التكييف الداخلية ورا الطابلوه. الاعراض: التكييف يبرد ضعيف ويفقد فريون كل اسبوعين، ريحة زيت جوه الصالون، تعريق زيت اصفر في فايظ المياه تحت العربية. السبب: تآكل مواسير الالومنيوم بسبب رطوبة وعدم تغيير فلتر التكييف. الحل الوحيد: فك الطابلوه كامل 10-12 ساعة وتغيير الثلاجة + فلتر دراير + بلف Expansion. التكلفة: مصنعية + ثمن الثلاجة. الوقاية: غير فلتر التكييف كل 15000 كم وشغل التكييف 10 دقايق كل اسبوع في الشتاء.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "ac_condenser_stone",
     "category": "تكييف",
     "q": "التكييف فصل مرة واحدة بعد سفر",
     "q_variants": [],
-    "a": "سربنتينة التكييف الامامية (Condenser) في W245 مكشوفة خلف الشبكة واي زلطة تخرمها. التوكيل يشخصها stone damage. الحل تغيير السربنتينة ويفضل تركيب شبكة حماية سلك امامها."
+    "a": "سربنتينة التكييف الامامية (Condenser) في W245 مكشوفة خلف الشبكة واي زلطة تخرمها. التوكيل يشخصها stone damage. الحل تغيير السربنتينة ويفضل تركيب شبكة حماية سلك امامها.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "ac_compressor_clutch",
     "category": "تكييف",
     "q": "كمبريسور التكييف مش بيلقط",
     "q_variants": [],
-    "a": "كلاتش كمبريسور التكييف المغناطيسي بيبوظ في W245. الاعراض: تبريد متقطع، صوت خشونة. الحل تغيير الكلاتش فقط لو الكباس سليم ، كباس كامل 7000-10000."
+    "a": "كلاتش كمبريسور التكييف المغناطيسي بيبوظ في W245. الاعراض: تبريد متقطع، صوت خشونة. الحل تغيير الكلاتش فقط لو الكباس سليم ، كباس كامل 7000-10000.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "sam_water_ingress",
@@ -661,21 +670,24 @@ module.exports = [
       "البطارية بتفضى",
       "SAM module failure"
     ],
-    "a": "موقع علبة الفيوزات والـ SAM الامامي في W245 تحت ارضية الراكب جنب البطارية. انسداد تصريف فلتر التكييف (pollen filter) بيدخل مياه على الـ SAM ويعمل تآكل وتهريب كهرباء 0.5-2.2 امبير حتى والعربية مقفولة. الاعراض: بطارية تفضى في يومين، نور او مساحات شغالة لوحدها، فيوز 29 و 66 بيضرب. الحل: تنظيف SAM وسبراي الكتروني، لو محروق غيره استيراد بنفس الرقم . الوقاية: نظف مزراب فلتر التكييف كل 6 شهور وشيل الكاوتشة الصغيرة اللي بتتسد."
+    "a": "موقع علبة الفيوزات والـ SAM الامامي في W245 تحت ارضية الراكب جنب البطارية. انسداد تصريف فلتر التكييف (pollen filter) بيدخل مياه على الـ SAM ويعمل تآكل وتهريب كهرباء 0.5-2.2 امبير حتى والعربية مقفولة. الاعراض: بطارية تفضى في يومين، نور او مساحات شغالة لوحدها، فيوز 29 و 66 بيضرب. الحل: تنظيف SAM وسبراي الكتروني، لو محروق غيره استيراد بنفس الرقم . الوقاية: نظف مزراب فلتر التكييف كل 6 شهور وشيل الكاوتشة الصغيرة اللي بتتسد.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "uhi_phone_module_drain",
     "category": "كهرباء",
     "q": "وحدة البلوتوث تحت الكرسي بتسخن وبتفضي البطارية",
     "q_variants": [],
-    "a": "وحدة الهاتف UHI / بلوتوث تحت كرسي الراكب في W245 بتبوظ من مياه التكييف وتعمل تهريب بطارية. الحل فصلها او تغييرها."
+    "a": "وحدة الهاتف UHI / بلوتوث تحت كرسي الراكب في W245 بتبوظ من مياه التكييف وتعمل تهريب بطارية. الحل فصلها او تغييرها.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "no_communication_sam",
     "category": "كهرباء",
     "q": "كشف الاعطال بيقول No Communication with SAM",
     "q_variants": [],
-    "a": "ده معناه SAM فاصل او فيشته مهزوزة او فيوز 29 (30A) او 66 (60A) ضارب. شيك على الفيوزات ونضف الفيشة."
+    "a": "ده معناه SAM فاصل او فيشته مهزوزة او فيوز 29 (30A) او 66 (60A) ضارب. شيك على الفيوزات ونضف الفيشة.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "cv_outer_click",
@@ -686,7 +698,8 @@ module.exports = [
       "clicking when turning W245",
       "طقطقة كوبلن خارجي"
     ],
-    "a": "كاوتشة الكوبلن الخارجي اتقطعت ودخل تراب والشحم نشف. الاعراض: طقطقة متكررة مع لف الدركسيون على الاخر. الحل: لو لسه بدري غير الكاوتشة وشحم ، لو بيطقطق جامد غير راس كوبلن GKN بـ للجنب."
+    "a": "كاوتشة الكوبلن الخارجي اتقطعت ودخل تراب والشحم نشف. الاعراض: طقطقة متكررة مع لف الدركسيون على الاخر. الحل: لو لسه بدري غير الكاوتشة وشحم ، لو بيطقطق جامد غير راس كوبلن GKN بـ للجنب.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "cv_inner_vibration",
@@ -697,14 +710,16 @@ module.exports = [
       "vibration 50km/h W245",
       "دبة مع R و D"
     ],
-    "a": "الكوبلن الداخلي (الصليبة الثلاثية Tripod) متآكل. الاعراض: رجة من 50 كم وانت طالع، دبة قوية لما تنقل من R لـ D. الحل فك عمود الكوبلن وتنظيف وتشحيم او تغيير صليبة. تكلفة العمود كامل استيراد ."
+    "a": "الكوبلن الداخلي (الصليبة الثلاثية Tripod) متآكل. الاعراض: رجة من 50 كم وانت طالع، دبة قوية لما تنقل من R لـ D. الحل فك عمود الكوبلن وتنظيف وتشحيم او تغيير صليبة. تكلفة العمود كامل استيراد .",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "front_shock_spring",
     "category": "عفشة",
     "q": "دبة في المطبات قدام",
     "q_variants": [],
-    "a": "بطاحات ومساعدين امامي وبيض مقصات مشهورة في W245. شيك على جلب المقصات والشدادات."
+    "a": "بطاحات ومساعدين امامي وبيض مقصات مشهورة في W245. شيك على جلب المقصات والشدادات.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "thermostat_housing_leak",
@@ -716,21 +731,24 @@ module.exports = [
       "كود P0128",
       "الثرموستات"
     ],
-    "a": "اشهر مشكلة حرارة في W245: هاوسينج الثرموستات بلاستيك وبيشقق. الاعراض: نقص مياه مستمر بدون بقعة واضحة، مؤشر الحرارة يفضل على 60-70 ومش بيسخن بسرعة، ريحة كولانت حلوة، كود P0128. الحل تغيير الهاوسينج كامل بالثرموستات والجوان. التكلفة: قطعة + 1000-2000 مصنعية. لازم كولانت اصلي MB 325.0 فقط."
+    "a": "اشهر مشكلة حرارة في W245: هاوسينج الثرموستات بلاستيك وبيشقق. الاعراض: نقص مياه مستمر بدون بقعة واضحة، مؤشر الحرارة يفضل على 60-70 ومش بيسخن بسرعة، ريحة كولانت حلوة، كود P0128. الحل تغيير الهاوسينج كامل بالثرموستات والجوان. التكلفة: قطعة + 1000-2000 مصنعية. لازم كولانت اصلي MB 325.0 فقط.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "water_pump_coolant_leak",
     "category": "حرارة وموتور",
     "q": "حرارة بتعلى في الزحمة وبقع مياه خضرا تحت العربية",
     "q_variants": [],
-    "a": "قربة المياه بتشرخ (عيب بلاستيك مرسيدس)، طلمبة المياه بليتها تبوظ، خراطيم نشفت. الاعراض: حرارة في الزحمة، بقع خضرا، صوت ونة. الحل: قربة ، طلمبة مياه 5000-8500 + مصنعية 1500، رادياتير 3000-6000. الوقاية: فحص مستوى الكولانت اسبوعيا."
+    "a": "قربة المياه بتشرخ (عيب بلاستيك مرسيدس)، طلمبة المياه بليتها تبوظ، خراطيم نشفت. الاعراض: حرارة في الزحمة، بقع خضرا، صوت ونة. الحل: قربة ، طلمبة مياه 5000-8500 + مصنعية 1500، رادياتير 3000-6000. الوقاية: فحص مستوى الكولانت اسبوعيا.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "fuel_pump_relay",
     "category": "موتور",
     "q": "العربية بتغيب في الدوارة وبتقطع",
     "q_variants": [],
-    "a": "ريلاي طلمبة البنزين فيوز 7 (25A) او الطلمبة نفسها. شيك على الفيوز والريلاي K تحت الكرسي."
+    "a": "ريلاي طلمبة البنزين فيوز 7 (25A) او الطلمبة نفسها. شيك على الفيوز والريلاي K تحت الكرسي.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "cvt_cold_solder_de_fix",
@@ -741,21 +759,24 @@ module.exports = [
       "kalte Lötstellen CVT W245",
       "تصليح بوردة الفتيس"
     ],
-    "a": "الحل الالماني الرخيص اللي مش موجود في المنتديات الانجليزي: 90% من اعطال CVT سببها لحام بارد Kalte Lötstellen على بوردة الـ TCU المغمورة في الجيل داخل الفتيس، مش تآكل ميكانيكي. المنتدى الالماني Motor-Talk ينصح: فك الكرتيرة والـ valve tray بنفسك وارسال البوردة فقط للتصليح في المانيا بـ فقط (STG24.de و ABS-Steuergeraete.de و 888ch-Lab.ch) بدل ثمن وحدة جديدة + 400 مصنعية عند مرسيدس. عندهم نظام kein Erfolg = keine Kosten لو محروقة ما تدفعش. بيرجع بضمان سنتين. التوفير 80%."
+    "a": "الحل الالماني الرخيص اللي مش موجود في المنتديات الانجليزي: 90% من اعطال CVT سببها لحام بارد Kalte Lötstellen على بوردة الـ TCU المغمورة في الجيل داخل الفتيس، مش تآكل ميكانيكي. المنتدى الالماني Motor-Talk ينصح: فك الكرتيرة والـ valve tray بنفسك وارسال البوردة فقط للتصليح في المانيا بـ فقط (STG24.de و ABS-Steuergeraete.de و 888ch-Lab.ch) بدل ثمن وحدة جديدة + 400 مصنعية عند مرسيدس. عندهم نظام kein Erfolg = keine Kosten لو محروقة ما تدفعش. بيرجع بضمان سنتين. التوفير 80%.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "cvt_sensor_solder_diy_pl",
     "category": "فتيس CVT - حل بولندي DIY",
     "q": "تغيير حساسين الفتيس Y3/9b4 و Y3/9b5 لحام",
     "q_variants": [],
-    "a": "منتدى بولندي وروسي: الحساسين نفسهم بيتكسروا، تشتري حساسين جديدين Y3/9b4 Secondary و Y3/9b5 Output وتلحمهم على البوردة القديمة بدل تغيير البوردة كاملة. الحساسين بـ . محتاج فني الكترونيات شاطر يلحمهم. ده حل DIY ارخص من ."
+    "a": "منتدى بولندي وروسي: الحساسين نفسهم بيتكسروا، تشتري حساسين جديدين Y3/9b4 Secondary و Y3/9b5 Output وتلحمهم على البوردة القديمة بدل تغيير البوردة كاملة. الحساسين بـ . محتاج فني الكترونيات شاطر يلحمهم. ده حل DIY ارخص من .",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "ac_sealant_de_fix",
     "category": "تكييف - حل الماني رخيص بدون فك طابلوه",
     "q": "التكييف بيهرب فريون ومش لاقي التسريب - حل بدون فك طابلوه",
     "q_variants": [],
-    "a": "الحيلة الالمانية: ثلاجة W245 بتهرب 775 جرام فريون كل 4-5 شهور والـ UV مش بيكشفها لانها جوه الطابلوه وبتنزل مع مياه الفايظ. بدل فك طابلوه ، استخدم مادة ERRECOM Extreme Ultra ( ) بتسد ثقوب 0.3mm في المعدن والمطاط. بتتفاعل مع الرطوبة مكان التسريب فقط وتعمل Patch. اعضاء Motor-Talk: 'Funktionieren tut das Dichtmittel sehr gut! Habe ich schon alles mögliche wieder dicht bekommen und die sind noch viele Jahre gelaufen'. كشف التسريب الصح بالماني: استخدم نيتروجين + هيدروجين 95%/5% مع جهاز Schnüffler بدل UV. تكلفة المادة مع الشحن مقابل فك طابلوه."
+    "a": "الحيلة الالمانية: ثلاجة W245 بتهرب 775 جرام فريون كل 4-5 شهور والـ UV مش بيكشفها لانها جوه الطابلوه وبتنزل مع مياه الفايظ. بدل فك طابلوه ، استخدم مادة ERRECOM Extreme Ultra ( ) بتسد ثقوب 0.3mm في المعدن والمطاط. بتتفاعل مع الرطوبة مكان التسريب فقط وتعمل Patch. اعضاء Motor-Talk: 'Funktionieren tut das Dichtmittel sehr gut! Habe ich schon alles mögliche wieder dicht bekommen und die sind noch viele Jahre gelaufen'. كشف التسريب الصح بالماني: استخدم نيتروجين + هيدروجين 95%/5% مع جهاز Schnüffler بدل UV. تكلفة المادة مع الشحن مقابل فك طابلوه.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "engine_timing_chain_rattle",
@@ -773,14 +794,16 @@ module.exports = [
     ],
     "parts": {
       "no": "A2660520216"
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "engine_oil_consumption",
     "category": "محرك M266",
     "q": "الموتور بياكل زيت",
     "q_variants": [],
-    "a": "M266 بياكل زيت بعد 120 الف بسبب جلد صباب ناشف وشنبر. شيك بلف التبخير PCV، لو مسدود يزود اكل الزيت. الحل طقم شنبر وجلد صباب او موتور استيراد ."
+    "a": "M266 بياكل زيت بعد 120 الف بسبب جلد صباب ناشف وشنبر. شيك بلف التبخير PCV، لو مسدود يزود اكل الزيت. الحل طقم شنبر وجلد صباب او موتور استيراد .",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "catalytic_p0420_clogged",
@@ -798,7 +821,8 @@ module.exports = [
     ],
     "parts": {
       "no": "A1694900519"
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "sensor_crank_p0335",
@@ -817,21 +841,24 @@ module.exports = [
     ],
     "parts": {
       "no": "A0031532828 / 0261210170"
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "sensor_cam_p0340",
     "category": "حساسات - كامة",
     "q": "لفة مارش طويلة وخمول خشن ومش بتعدي 3000 لفة",
     "q_variants": [],
-    "a": "حساس الكامة P0340/P0341 - في W245 فيه 2 Inlet و Outlet. الاعراض: مارش طويل، خمول خشن، يدخل Notlauf مش بيعدي 3000 RPM. السبب زيت وسخ او سلك مقطوع. الحل تغيير الحساس وتنظيف الفيشة."
+    "a": "حساس الكامة P0340/P0341 - في W245 فيه 2 Inlet و Outlet. الاعراض: مارش طويل، خمول خشن، يدخل Notlauf مش بيعدي 3000 RPM. السبب زيت وسخ او سلك مقطوع. الحل تغيير الحساس وتنظيف الفيشة.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "sensor_oxygen_p0130",
     "category": "حساسات - شكمان",
     "q": "استهلاك بنزين عالي وريحة بنزين ني",
     "q_variants": [],
-    "a": "حساس الشكمان الامامي (O2) لو بايظ يدي قراءة غلط ويزود بنزين. كود P0130/P0136. شيك على الفيشة والضفيرة، لو بايظ غيره Bosch."
+    "a": "حساس الشكمان الامامي (O2) لو بايظ يدي قراءة غلط ويزود بنزين. كود P0130/P0136. شيك على الفيشة والضفيرة، لو بايظ غيره Bosch.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "rear_subframe_rust",
@@ -846,14 +873,16 @@ module.exports = [
     "parts": {
       "no": "A1693500600"
     },
-    "danger": "خطر - ممكن القنطرة تتكسر والعربية تعوم"
+    "danger": "خطر - ممكن القنطرة تتكسر والعربية تعوم",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "rear_subframe_symptoms",
     "category": "قنطرة خلفية - اعراض",
     "q": "دبدبة ورا وبتعوم من ورا مع الفرامل",
     "q_variants": [],
-    "a": "اعراض كسر او تآكل قواعد المقصات في القنطرة الخلفية: دبدبة وطقة ورا كأن الشنطة فيها حاجة بتخبط، تعويم وعدم ثبات والعربية بترمي يمين/شمال مع الفرملة الجامدة fishtailing، عجلة خلفية قالبة لجوه Negative Camber وفاتحة لبره، طقطقة مع الطلعة والفرملة. لو الاعراض دي موجودة وقف العربية فورا القنطرة ممكن تتكسر."
+    "a": "اعراض كسر او تآكل قواعد المقصات في القنطرة الخلفية: دبدبة وطقة ورا كأن الشنطة فيها حاجة بتخبط، تعويم وعدم ثبات والعربية بترمي يمين/شمال مع الفرملة الجامدة fishtailing، عجلة خلفية قالبة لجوه Negative Camber وفاتحة لبره، طقطقة مع الطلعة والفرملة. لو الاعراض دي موجودة وقف العربية فورا القنطرة ممكن تتكسر.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "rear_trailing_arm_bushing_dongle_realistic",
@@ -884,7 +913,8 @@ module.exports = [
     "a": "اشهر عيب في عداد W245/W169: الشاشة اللي في النص (اللي بتكتب الحرارة والكيلومتر) بتبقى باهتة في الحر وبعدين تسود خالص وتبقى بيضا فاضية. السبب الشاشة نفسها نوعها تعبان وبتتأثر بالحرارة - بتبدأ في الصيف وتفضل لحد ما تبقى دائمة. امتى تصلح وامتى تغير عداد كامل؟ 1- لو الشاشة بس باهتة والعدادات والمؤشرات شغالة: تصلح الشاشة بس - اوعى حد يقولك غير عداد كامل بـ . الحل الواقعي في مصر:\n- الشاشة اسمها Minitools SEPDISP08-7V (فيه 7V و 8V لازم تظبطها) - بتتباع على AliExpress بـ ، وفي اقرب مركز صيانة متخصص مرسيدس عند بتوع قطع غيار العدادات بـ .\n- التصليح في اقرب مركز صيانة متخصص مرسيدس عند بتوع العدادات (اسأل على 'تصليح شاشة عداد A-Class/B-Class') مصنعية وبيغيرهالك في نص ساعة. التكلفة الكلية .\n- لو هتعملها بنفسك: فك العداد بخطافين رفيعين من الجنبين (زي مفك رفيع)، فك الفيشة، فك 6 مسامير توركس، غير الشاشة ونضف الكابل الفلات، وركب. فيه فيديو على يوتيوب 'W245 instrument cluster display replacement' شارحها خطوة بخطوة. 2- لو العداد كله فاصل ولا لمبة بتنور: شيك على فيوز رقم 3 (7.5A) و 22 (7.5A) في العلبة تحت رجل الراكب، وبعدين فيوز SAM 29 و 66. لو الفيوزات سليمة يبقى SAM او العداد نفسه. 3- لو العداد بيخرف (مؤشرات بترقص، لمبات بترعش): ده لحام بارد في البوردة - بيتفك ويتلحم في اقرب مركز صيانة متخصص مرسيدس بـ . نصايح ذكية وانت بتغير الشاشة:\n- افصل البطارية السالب و استنى 15 دقيقة قبل ما تفك العداد عشان الايرباج\n- متفتحش كونتاك والعداد مفكوك - هيسجل عطل ايرباج وهتحتاج جهاز يمسحه\n- متلمسش البوردة بايدك فيها شحنة - البس جوانتي\n- صور الكيلومتر قبل الفك\n- لو هتجيب عداد استيراد لازم يكون نفس الموديل ونفس البنزين/ديزل ونفس الاوتوماتيك/مانيوال، ولازم تنقل الكيلومتر القديم بالجهاز (Star Diagnosis) عند حد متخصص - متسيبش الكيلومتر مختلف هتعمل مشكلة في الفحص",
     "parts": {
       "no": "SEPDISP08-7V / SEPDISP08-8V Minitools"
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "comand_screen_black_realistic",
@@ -896,7 +926,8 @@ module.exports = [
       "الكاسيت فصل مرة واحدة"
     ],
     "a": "شاشة الكاسيت في W245 نوعين: Audio 20 العادي و COMAND NTG2 اللي بشاشة كبيرة. مشاكلها: الاعراض:\n- الشاشة رعشت وبعدين اسودت ومفيش صوت خالص\n- الشاشة سودة بس الصوت شغال\n- الشاشة بتعلق على لوجو مرسيدس الاسباب والحل بالترتيب من الارخص للاغلى (جرب بالترتيب): 1- بطارية ضعيفة: لو البطارية اقل من 12V الكاسيت بيفصل حماية. قيس البطارية الاول - لو ضعيفة غيرها. 2- فيوز: فيوز رقم 33 (15A) للكاسيت و فيوز 38 و 53 للولاعة بيغذي الكاسيت ساعات. شيك عليهم في العلبة تحت رجل الراكب. 3- اعادة تشغيل اجباري: دوس على زرار الباور 10 ثواني لحد ما يعمل Restart. او افصل كابل البطارية 10 دقايق ورجعه (هتحتاج كود الكاسيت لو عندك). 4- فيشة MOST الفايبر: ورا الكاسيت فيه كابل فايبر برتقالي (MOST ring) لو مهزوز او فيه جهاز من الحلقة بايظ (بلوتوث، صوت، تليفون) الحلقة كلها بتفصل والشاشة تسود. فك الكاسيت واتأكد الفيشة راكبة، ولو عندك بلوتوث تحت الكرسي افصله وجرب. 5- وحدة AGW (Audio Gateway) اللي في الشنطة: في W245 الصوت مش من الكاسيت نفسه، من وحدة AGW في الشنطة ورا. لو باظت الشاشة تفضل سودة. اعراضها: الكاسيت بينور وبعدين يطفي. حلها استيراد من اقرب مركز صيانة متخصص مرسيدس . امتى تغير شاشة بس وامتى جهاز كامل؟\n- لو الشاشة مكسورة او فيها خطوط: غير شاشة بس - بتتباع شاشة COMAND LCD لوحدها وبتتركب.\n- لو الجهاز بيسخن ويفصل: ده بوردة - يتصلح في اقرب مركز صيانة متخصص مرسيدس عند بتوع كاسيتات مرسيدس .\n- لو جبت جهاز استيراد: لازم نفس رقم NTG ونفس الفيشة، ومش محتاج برمجة في W245 القديم غالبا بس لازم تكوده لو فيه بلوتوث. نصيحة اوفر: كتير من الناس في مصر بيلغوا COMAND ويركبوا شاشة اندرويد 9 بوصة بفريم W245 بـ فيها CarPlay وبتشتغل على نفس الفيش بدون تقطيع. اوفر من تصليح COMAND لو بايظ جامد.",
-    "fuses": "33 (15A)"
+    "fuses": "33 (15A)",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "srs_seat_occupancy_b48",
@@ -917,7 +948,8 @@ module.exports = [
         "Continental"
       ]
     },
-    "critical_tip": "افصل البطارية 15 دقيقة قبل شغل الايرباج - ممنوع قياس مقاومة الكبسولة بالافوميتر"
+    "critical_tip": "افصل البطارية 15 دقيقة قبل شغل الايرباج - ممنوع قياس مقاومة الكبسولة بالافوميتر",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "srs_side_airbag_clock_spring",
@@ -932,7 +964,8 @@ module.exports = [
         "Bosch"
       ]
     },
-    "critical_tip": "الطارة لازم تكون في النص والعجل عدل عند تركيب شريط جديد"
+    "critical_tip": "الطارة لازم تكون في النص والعجل عدل عند تركيب شريط جديد",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "radio_most_no_sound",
@@ -950,7 +983,8 @@ module.exports = [
         "Mercedes OE"
       ]
     },
-    "critical_tip": "ممنوع ثني كابل الفايبر البرتقالي - اقل تنية يقطع الاشارة"
+    "critical_tip": "ممنوع ثني كابل الفايبر البرتقالي - اقل تنية يقطع الاشارة",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "wiring_door_harness_break",
@@ -969,7 +1003,8 @@ module.exports = [
         "Febi Bilstein Kabelbaum"
       ]
     },
-    "critical_tip": "اللحام لازم خارج منطقة الانثناء - ممنوع شريط لحام بلدي"
+    "critical_tip": "اللحام لازم خارج منطقة الانثناء - ممنوع شريط لحام بلدي",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "wiring_tailgate_harness",
@@ -983,7 +1018,8 @@ module.exports = [
         "VEMO"
       ]
     },
-    "critical_tip": "افحص الجراب المطاطي في مفصلة الشنطة - اكتر مكان بيتكسر"
+    "critical_tip": "افحص الجراب المطاطي في مفصلة الشنطة - اكتر مكان بيتكسر",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "door_control_unit_n69",
@@ -1009,7 +1045,8 @@ module.exports = [
         "Bosch",
         "Hella"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "window_regulator_pulley",
@@ -1023,7 +1060,8 @@ module.exports = [
         "Brose",
         "Valeo"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "door_switch_panel_a1698206410",
@@ -1046,7 +1084,8 @@ module.exports = [
         "Valeo",
         "Bosch"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "ezs_no_turn_cold",
@@ -1072,7 +1111,8 @@ module.exports = [
         "VDO",
         "Continental"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "ezs_key_not_recognized_steering_lock",
@@ -1084,7 +1124,8 @@ module.exports = [
       "recommended": [
         "Mercedes OE"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "climate_control_panel",
@@ -1098,7 +1139,8 @@ module.exports = [
         "Valeo",
         "Bosch"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "ecu_tcu_sam_controllers",
@@ -1120,14 +1162,16 @@ module.exports = [
         "Bosch",
         "VDO Siemens"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "fault_codes_complete_list_w245_v2",
     "category": "قائمة اكواد اعطال شاملة - 60 كود",
     "q": "قائمة كاملة باكواد اعطال W245",
     "q_variants": [],
-    "a": "تم تجميع 58 كود عطل مؤكد لـ W245 من كتالوج مرسيدس الاصلي وورش متخصصة - مقسمة محرك وفتيس وبودي وشاسيه. كل كود فيه وصف عربي وانجليزي ونصيحة وافضل نوع قطعة. راجع ملف الاكواد المنفصل للتفاصيل الكاملة."
+    "a": "تم تجميع 58 كود عطل مؤكد لـ W245 من كتالوج مرسيدس الاصلي وورش متخصصة - مقسمة محرك وفتيس وبودي وشاسيه. كل كود فيه وصف عربي وانجليزي ونصيحة وافضل نوع قطعة. راجع ملف الاكواد المنفصل للتفاصيل الكاملة.",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "lights_front_weak_reflector",
@@ -1152,7 +1196,8 @@ module.exports = [
         "Philips Xtreme Vision",
         "Bosch"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "lights_rear_water",
@@ -1166,7 +1211,8 @@ module.exports = [
         "Magneti Marelli",
         "Osram"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "fuel_pump_module",
@@ -1190,7 +1236,8 @@ module.exports = [
         "Pierburg",
         "VDO Continental"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "fuel_relay_filter",
@@ -1204,7 +1251,8 @@ module.exports = [
         "Mahle",
         "Mann Filter"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "glass_types_w245",
@@ -1219,7 +1267,8 @@ module.exports = [
         "AGC",
         "Bosch"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "sunroof_clips_panorama",
@@ -1244,7 +1293,8 @@ module.exports = [
         "Vaico",
         "Febi"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "sunroof_drain_leak",
@@ -1256,7 +1306,8 @@ module.exports = [
       "recommended": [
         "Webasto"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "tires_sizes_w245",
@@ -1272,7 +1323,8 @@ module.exports = [
         "Michelin",
         "Bridgestone"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "alignment_front_w245",
@@ -1289,7 +1341,8 @@ module.exports = [
         "TRW",
         "Meyle HD"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "alignment_rear_wear",
@@ -1303,7 +1356,8 @@ module.exports = [
         "FAG",
         "SKF"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "steering_eps_failure",
@@ -1328,7 +1382,8 @@ module.exports = [
         "ZF",
         "TRW"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "steering_thrust_bush_play",
@@ -1341,7 +1396,8 @@ module.exports = [
         "Lemforder",
         "TRW"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "brakes_abs_esp_internal",
@@ -1365,7 +1421,8 @@ module.exports = [
         "ATE",
         "Mercedes OE"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "brakes_wheel_speed_sensor",
@@ -1380,7 +1437,8 @@ module.exports = [
         "Bosch",
         "ATE"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "brakes_pads_discs",
@@ -1395,7 +1453,8 @@ module.exports = [
         "TRW",
         "Bosch"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "parking_sensors_full_off",
@@ -1413,7 +1472,8 @@ module.exports = [
         "Bosch 0263003509",
         "Mercedes OE A2125420018"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "parking_sensor_single_dead",
@@ -1425,7 +1485,8 @@ module.exports = [
       "recommended": [
         "Bosch"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "steering_tie_rod_outer",
@@ -1440,7 +1501,8 @@ module.exports = [
         "TRW",
         "Febi"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "steering_inner_boot",
@@ -1454,7 +1516,8 @@ module.exports = [
         "TRW",
         "Meyle HD"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "oils_engine_m266",
@@ -1470,7 +1533,8 @@ module.exports = [
         "Mahle",
         "Hengst"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "oils_cvt_7228",
@@ -1487,7 +1551,8 @@ module.exports = [
         "Febi CVT"
       ]
     },
-    "critical_tip": "ممنوع ATF احمر - لازم CVT اصفر - قياس على 40 درجة بجهاز STAR"
+    "critical_tip": "ممنوع ATF احمر - لازم CVT اصفر - قياس على 40 درجة بجهاز STAR",
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "oils_brake_fluid",
@@ -1500,7 +1565,8 @@ module.exports = [
         "ATE DOT4",
         "Bosch DOT4"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "filters_all_w245",
@@ -1515,7 +1581,8 @@ module.exports = [
         "Bosch",
         "Hengst"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "sensors_maf_p0100",
@@ -1534,7 +1601,8 @@ module.exports = [
         "Bosch 0280217515",
         "VDO Continental"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "sensors_oxygen_p0130",
@@ -1551,7 +1619,8 @@ module.exports = [
       "recommended": [
         "Bosch OE"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "sensors_temp_p0115",
@@ -1564,7 +1633,8 @@ module.exports = [
         "Bosch",
         "Behr"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "charcoal_canister_evap",
@@ -1584,7 +1654,8 @@ module.exports = [
         "Pierburg",
         "Bosch"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "purge_valve_p0441",
@@ -1601,7 +1672,8 @@ module.exports = [
         "Bosch",
         "Pierburg"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "spark_plugs_m266",
@@ -1620,7 +1692,8 @@ module.exports = [
         "NGK",
         "Mercedes OE"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "ignition_coils_m266",
@@ -1635,7 +1708,8 @@ module.exports = [
         "Beru",
         "NGK"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "coolant_radiator_cap",
@@ -1650,7 +1724,8 @@ module.exports = [
         "Febi 22085",
         "Mahle Behr"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "coolant_radiator_tank",
@@ -1663,7 +1738,8 @@ module.exports = [
         "Behr Mahle",
         "Glysantin G48 MB 325.0"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   },
   {
     "id": "ac_freon_compressor",
@@ -1681,6 +1757,7 @@ module.exports = [
         "Nissens",
         "Valeo"
       ]
-    }
+    },
+    "source": "Project knowledge base (knowledge-base/knowledge.json)"
   }
 ];

@@ -10,8 +10,10 @@ module.exports = async (req, res) => {
   const sb = getSupabaseAnon();
   if (!sb) return json(res, 503, { error: 'supabase_required', message: 'Set SUPABASE_URL + SUPABASE_ANON_KEY.' });
 
-  const { email, password, display_name } = await readBody(req);
-  if (!email || !password || password.length < 8)
+  const body = await readBody(req, res); if (!body) return;
+  const { email, password, display_name } = body;
+  if (typeof email !== 'string' || typeof password !== 'string' || !email || password.length < 8 ||
+      (display_name !== undefined && typeof display_name !== 'string'))
     return json(res, 400, { error: 'invalid_input', message: 'Email and a password of at least 8 characters are required.' });
 
   const { data, error } = await sb.auth.signUp({

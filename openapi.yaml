@@ -9,9 +9,7 @@ info:
     'seed' when serving the bundled W245 dataset.
 servers:
   - url: http://localhost:3000
-  - url: https://{deployment}/api
-    variables:
-      deployment: { default: car-assistance.vercel.app }
+  - url: https://car-assistant-sigma.vercel.app
 paths:
   /api/health:
     get:
@@ -55,6 +53,15 @@ paths:
               required: [message]
               properties:
                 message: { type: string, example: "Engine shakes at idle" }
+                history:
+                  type: array
+                  description: Recent conversation turns (last 10 are used) so the assistant remembers context
+                  items:
+                    type: object
+                    required: [role, content]
+                    properties:
+                      role: { type: string, enum: [user, assistant] }
+                      content: { type: string }
       responses:
         "200":
           description: Source-cited diagnosis
@@ -81,8 +88,7 @@ paths:
               required: [storage_path]
               properties:
                 storage_path: { type: string, example: dashboards/test.png }
-                user_id: { type: string, format: uuid, nullable: true }
-                vehicle_id: { type: string, format: uuid, nullable: true }
+                vehicle_id: { type: string, format: uuid, nullable: true, description: "Must belong to the authenticated user" }
       responses:
         "202": { description: Job queued }
   /api/auth-register:

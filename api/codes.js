@@ -8,11 +8,14 @@ module.exports = async (req, res) => {
   if (cors(req, res)) return;
   if (!guard(req, res)) return;
   mode(res);
+  if (req.method !== 'GET') return json(res, 405, { error: 'method_not_allowed' });
 
   const q = (req.query.q || '').trim().toLowerCase();
   const severity = (req.query.severity || '').toUpperCase();
   const limit = Math.max(1, Math.min(parseInt(req.query.limit || '25', 10) || 25, 50));
   const modelScope = req.query.model || 'W245';
+  if (severity && !['LOW', 'MEDIUM', 'HIGH'].includes(severity))
+    return json(res, 400, { error: 'invalid_severity', message: 'severity must be LOW, MEDIUM or HIGH.' });
 
   let items;
   if (isLive()) {
@@ -21,7 +24,7 @@ module.exports = async (req, res) => {
       .select('code,name,system,severity,dangerous,make,model_scope')
       .eq('model_scope', modelScope)
       .limit(limit);
-    if (severity && ['LOW', 'MEDIUM', 'HIGH'].includes(severity)) query = query.eq('severity', severity);
+    if (severity) query = query.eq('severity', severity);
     if (q) {
       const term = q.replace(/[%_,()]/g, ' ').trim();
       if (term) query = query.or(`code.ilike.%${term}%,name.ilike.%${term}%,system.ilike.%${term}%`);

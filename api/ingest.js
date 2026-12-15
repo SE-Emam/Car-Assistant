@@ -3,6 +3,7 @@
    Sources: (a) seeded repair guides (title + numbered steps), (b) knowledge-base
    knowledge items (q_variants + answers). Embeds each via the free embedding
    API and replaces matching rows in Supabase kb_chunks for pgvector. */
+const crypto = require('crypto');
 const seed = require('./_lib/seed');
 const knowledge = require('./_lib/knowledge');
 const { getSupabase, isLive } = require('./_lib/db');
@@ -15,10 +16,18 @@ module.exports = async (req, res) => {
   if (req.method !== 'POST') return json(res, 405, { error: 'method_not_allowed' });
 
   const sb = getSupabase();
-  const { dry_run = false } = await readBody(req);
+  const body = await readBody(req, res); if (!body) return;
+  const { dry_run = false } = body;
 
   /* fail closed: a real ingest write always requires the admin key */
-  if (!dry_run && (!process.env.ADMIN_KEY || (req.headers['x-admin-key'] || '') !== process.env.ADMIN_KEY))
+  const keyOk = (() => {
+    const expected = process.env.ADMIN_KEY, given = req.headers['x-admin-key'] || '';
+    if (!expected || typeof given !== 'string') return false;
+    const a = crypto.createHash('sha256').update(given).digest();
+    const b = crypto.createHash('sha256').update(expected).digest();
+    return crypto.timingSafeEqual(a, b);
+  })();
+  if (!dry_run && !keyOk)
     return json(res, 403, { error: 'forbidden', message: 'Ingest writes require a valid x-admin-key.' });
 
   /* collect chunk texts + their code */

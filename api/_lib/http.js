@@ -41,11 +41,22 @@ function json(res, status, data) {
   res.end(JSON.stringify(data));
 }
 
-async function readBody(req) {
+/* resolves the parsed JSON body, {} for empty/invalid, or null after
+   responding 413 when the body exceeds 1 MB (callers must return on null) */
+async function readBody(req, res) {
   return new Promise((resolve) => {
-    let raw = '';
-    req.on('data', (c) => { raw += c; if (raw.length > 1e6) req.destroy(); });
-    req.on('end', () => { try { resolve(raw ? JSON.parse(raw) : {}); } catch { resolve({}); } });
+    let raw = '', tooLarge = false;
+    req.on('data', (c) => {
+      if (tooLarge) return;
+      raw += c;
+      if (raw.length > 1e6) {
+        tooLarge = true; raw = '';
+        if (res) json(res, 413, { error: 'payload_too_large', message: 'Request body must be at most 1 MB.' });
+        resolve(null);
+      }
+    });
+    req.on('end', () => { if (!tooLarge) { try { resolve(raw ? JSON.parse(raw) : {}); } catch { resolve({}); } } });
+    req.on('error', () => { if (!tooLarge) resolve({}); });
   });
 }
 

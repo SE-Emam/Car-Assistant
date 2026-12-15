@@ -94,7 +94,7 @@ Inline SVG, 24px grid, `stroke: 1.5px`, `stroke-linecap: round`. Icons sit in 40
 | `steps` | Ordered repair steps with hairline separators, numbered in 12px circles |
 | `chat-bubble` | User: `--ink` fill white text; system: `--mist` fill ink text; sources shown as micro-label citations |
 | `sheet-danger` | Full-width danger block: `--danger` header bar + `--danger-soft` body, MAYDAY buttons inside |
-| `tabbar` | 4 items bottom-fixed (Home, Codes, Chat, More); SVG icon + 10px label; active = ink, inactive = mut |
+| `tabbar` | 3 items bottom-fixed (Home, Chat, Emergency); SVG icon + 10px label; active = ink, inactive = mut |
 
 ## 5. Screen architecture (mobile-first)
 
@@ -104,10 +104,13 @@ Screen inventory (demo):
 1. `index.html` — statement block ("Understand your Mercedes."), 3 entry rows, vehicle band (W245 facts)
 2. `codes.html` — search + severity-filtered list of W245 codes
 3. `code.html?code=…` — detail: severity, symptoms, causes, steps, MAYDAY if critical
-4. `chat.html` — scripted symptom → diagnosis flow with citations
+4. `chat.html` — smart assistant: calls the LLM-backed `/api/chat` (RAG context, conversation history, citations), with the bundled scripted flow as offline fallback; photo attachment is a labelled demo simulation
 5. `photo.html` — mock VLM: upload → detected warning → code link
 6. `mayday.html` — one-tap call + WhatsApp, shown after critical results
-7. `locator.html` — Cairo workshops sorted by haversine from mock position
+7. `locator.html` — demo workshop data sorted by haversine from mock position (labelled as demo data)
+8. `specs.html` — W245 technical specification sheet
+9. `auth.html` — sign in / create account (same-origin API)
+10. `garage.html` — the signed-in user's saved vehicles
 
 ## 6. Accessibility
 

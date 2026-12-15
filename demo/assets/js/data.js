@@ -1027,10 +1027,11 @@ const WORKSHOPS = [
   { name: 'Giza Motors — Dokki', area: 'Dokki, Giza', lat: 30.0330, lng: 31.2160, phone: '+201006667788', wa: '+201006667788', rating: 4.4, specialty: 'Transmission (CVT) & general repair' }
 ];
 
+/* demo workshop data — names, ratings and phone numbers are illustrative placeholders */
 /* mock current position (Tahrir Square, Cairo) — used by locator */
 const ME = { lat: 30.0444, lng: 31.2357, label: 'Downtown, Cairo (demo position)' };
 
-/* MAYDAY emergency contacts */
+/* MAYDAY emergency contacts — demo placeholder number, not a real service */
 const MAYDAY = {
   callLabel: 'Call Roadside Assistance',
   callNumber: '+201234567890',

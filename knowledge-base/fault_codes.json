@@ -23,7 +23,7 @@
     "en": "Coolant Thermostat Below Temp",
     "ar": "ثرموستات معلق مفتوح",
     "tip": "العربية مش بتسخن - غير ثرموستات",
-    "best_type": "Bosch / Mercedes OE",
+    "best_type": "Bosch / Mercedes OE / Behr / Wahler",
     "action": "اقرب مركز صيانة متخصص مرسيدس"
   },
   {
@@ -501,15 +501,6 @@
     "ar": "جنزير كاتينة ممدود",
     "tip": "شداد A2660520216 وجنزير",
     "best_type": "INA / Mercedes OE",
-    "action": "اقرب مركز صيانة متخصص مرسيدس"
-  },
-  {
-    "code": "P0128",
-    "system": "محرك - حرارة",
-    "en": "Thermostat",
-    "ar": "ثرموستات",
-    "tip": "ثرموستات معلق مفتوح",
-    "best_type": "Behr / Wahler",
     "action": "اقرب مركز صيانة متخصص مرسيدس"
   },
   {

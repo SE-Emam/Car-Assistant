@@ -26,7 +26,7 @@ const server = http.createServer(async (req, res) => {
   req.query = query;
 
   const m = pathname.match(/^\/api\/codes\/([A-Za-z0-9]+)\/?$/);
-  if (m) { req.query.code = m[1].toUpperCase(); pathname.replace(m[0], '/api/codes'); }
+  if (m) req.query.code = m[1].toUpperCase();
 
   const key = m ? '/api/codes' : pathname.replace(/\/$/, '');
   const handler = routes[key];
@@ -36,7 +36,7 @@ const server = http.createServer(async (req, res) => {
     const rel = pathname === '/' ? 'index.html' : pathname.slice(1);
     const full = path.join(DEMO, rel);
     const TYPES = { '.html':'text/html; charset=utf-8', '.css':'text/css; charset=utf-8', '.js':'text/javascript; charset=utf-8', '.png':'image/png', '.jpg':'image/jpeg', '.svg':'image/svg+xml' };
-    if (full.startsWith(DEMO) && fs.existsSync(full) && fs.statSync(full).isFile()) {
+    if ((full === DEMO || full.startsWith(DEMO + path.sep)) && fs.existsSync(full) && fs.statSync(full).isFile()) {
       res.statusCode = 200;
       res.setHeader('Content-Type', TYPES[path.extname(full)] || 'application/octet-stream');
       return fs.createReadStream(full).pipe(res);

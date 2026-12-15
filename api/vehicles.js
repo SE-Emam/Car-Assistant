@@ -1,5 +1,7 @@
 /* /api/vehicles — "My garage": list + add the user's car.
-   Auth: Authorization: Bearer <supabase access_token>. Ownership enforced by RLS. */
+   Auth: Authorization: Bearer <supabase access_token>. The service-role
+   client bypasses RLS, so ownership is enforced here in code: every query
+   is filtered by owner_id = the verified user's id. */
 const { getSupabase } = require('./_lib/db');
 const { verify } = require('./_lib/auth');
 const { guard, cors, json, readBody, mode } = require('./_lib/http');
@@ -25,9 +27,10 @@ module.exports = async (req, res) => {
   }
 
   if (req.method === 'POST') {
-    const { make = 'Mercedes-Benz', model, year, engine, vin } = await readBody(req);
-    if (!model) return json(res, 400, { error: 'missing_model', message: 'Vehicle model is required (demo scope: B-Class W245).' });
-    if (year && (year < 2005 || year > 2011))
+    const body = await readBody(req, res); if (!body) return;
+    const { make = 'Mercedes-Benz', model, year, engine, vin } = body;
+    if (!model || typeof model !== 'string') return json(res, 400, { error: 'missing_model', message: 'Vehicle model is required (demo scope: B-Class W245).' });
+    if (year !== undefined && year !== null && (!Number.isInteger(year) || year < 2005 || year > 2011))
       return json(res, 400, { error: 'invalid_year', message: 'Demo scope is W245 (2005–2011).' });
 
     const { data, error } = await sb.from('vehicles')

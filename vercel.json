@@ -1,8 +1,28 @@
 {
   "rewrites": [
-    { "source": "/", "destination": "/demo/index.html" },
-    { "source": "/assets/:path*", "destination": "/demo/assets/:path*" },
-    { "source": "/:page.html", "destination": "/demo/:page.html" },
-    { "source": "/api/codes/:code", "destination": "/api/codes-detail?code=:code" }
+    {
+      "source": "/",
+      "destination": "/demo/index.html"
+    },
+    {
+      "source": "/favicon.ico",
+      "destination": "/demo/assets/favicon.svg"
+    },
+    {
+      "source": "/favicon.svg",
+      "destination": "/demo/assets/favicon.svg"
+    },
+    {
+      "source": "/assets/:path*",
+      "destination": "/demo/assets/:path*"
+    },
+    {
+      "source": "/:page.html",
+      "destination": "/demo/:page.html"
+    },
+    {
+      "source": "/api/codes/:code",
+      "destination": "/api/codes-detail?code=:code"
+    }
   ]
 }

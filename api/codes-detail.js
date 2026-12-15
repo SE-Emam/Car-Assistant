@@ -8,6 +8,7 @@ module.exports = async (req, res) => {
   if (cors(req, res)) return;
   if (!guard(req, res)) return;
   mode(res);
+  if (req.method !== 'GET') return json(res, 405, { error: 'method_not_allowed' });
 
   const code = (req.query.code || '').toUpperCase();
   if (!code) return json(res, 400, { error: 'missing_code' });
@@ -15,18 +16,20 @@ module.exports = async (req, res) => {
   if (isLive()) {
     const sb = getSupabase();
     const { data: fc, error: e1 } = await sb.from('fault_codes')
-      .select('code,name,system,severity,symptoms,causes,dangerous,model_scope')
+      .select('id,code,name,system,severity,symptoms,causes,dangerous,model_scope')
       .eq('code', code).maybeSingle();
     if (e1) return json(res, 502, { error: 'db_error', message: e1.message });
     if (!fc) return json(res, 404, { error: 'not_found', code });
 
-    const { data: guide } = await sb.from('repair_guides')
+    const { data: guide, error: e2 } = await sb.from('repair_guides')
       .select('title,steps,source_ref,verified')
-      .eq('fault_code_id', (await sb.from('fault_codes').select('id').eq('code', code).single()).data.id)
+      .eq('fault_code_id', fc.id)
       .maybeSingle();
+    if (e2) return json(res, 502, { error: 'db_error', message: e2.message });
 
+    const { id, ...fcPublic } = fc;
     return json(res, 200, {
-      item: { ...fc, guide: guide ? { title: guide.title, steps: guide.steps, source: guide.source_ref } : null },
+      item: { ...fcPublic, guide: guide ? { title: guide.title, steps: guide.steps, source: guide.source_ref } : null },
       mode: 'supabase'
     });
   }

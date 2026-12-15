@@ -8,7 +8,7 @@ const { retrieve } = require('./_lib/retrieve');
 const { guard, cors, json, readBody, mode } = require('./_lib/http');
 const ASSISTANT_INSTRUCTIONS = require('./_lib/assistant-instructions');
 
-function ctxFromChunks(query, chunks) {
+function ctxFromChunks(chunks) {
   /* map retrieved chunks back to the richest structured context */
   for (const chunk of chunks) {
     const code = chunk.metadata?.code;
@@ -22,17 +22,23 @@ async function callLLM(message, ctx, chunks, history) {
   const sys = ASSISTANT_INSTRUCTIONS;
   const context = ctx
     ? JSON.stringify({ code: ctx.code, name: ctx.name, severity: ctx.severity, causes: ctx.causes, guide: ctx.guide })
-    : (chunks || []).map(c => c.content).join('\n---\n').slice(0, 4000);
+    : (chunks || []).map(c => c.chunk_text).filter(Boolean).join('\n---\n').slice(0, 4000);
   const user = `Repair context:\n${context}\n\nUser message: ${message}`;
-  const r = await fetch(process.env.LLM_API_URL, {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 20_000);
+  let r;
+  try {
+    r = await fetch(process.env.LLM_API_URL, {
     method: 'POST',
+    signal: ctrl.signal,
     headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${process.env.LLM_API_KEY}`, 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' },
     body: JSON.stringify({
       model: process.env.LLM_MODEL || 'default',
       messages: [{ role: 'system', content: sys }, ...(history || []), { role: 'user', content: user }],
       temperature: 0.2, max_tokens: 400
     })
-  });
+    });
+  } finally { clearTimeout(timer); }
   if (!r.ok) throw new Error(`llm_status_${r.status}`);
   const data = await r.json();
   const text = data?.choices?.[0]?.message?.content || data?.content?.[0]?.text;
@@ -46,7 +52,8 @@ module.exports = async (req, res) => {
   mode(res);
   if (req.method !== 'POST') return json(res, 405, { error: 'method_not_allowed' });
 
-  const { message, history: rawHistory } = await readBody(req);
+  const body = await readBody(req, res); if (!body) return;
+  const { message, history: rawHistory } = body;
   const history = (Array.isArray(rawHistory) ? rawHistory : [])
     .filter(h => h && (h.role === 'user' || h.role === 'assistant') && typeof h.content === 'string')
     .slice(-10)
@@ -55,7 +62,7 @@ module.exports = async (req, res) => {
     return json(res, 400, { error: 'invalid_message', message: 'Message must be 2-1000 characters.' });
 
   const retrieval = await retrieve(message);
-  const ctx = ctxFromChunks(message, retrieval.chunks);
+  const ctx = ctxFromChunks(retrieval.chunks);
 
   /* LLM Gateway: external free LLM API when configured */
   if (process.env.LLM_API_URL && process.env.LLM_API_KEY) {
