@@ -230,24 +230,33 @@ function initChat() {
     const quick = document.getElementById('chat-quick');
     if (quick) quick.classList.add('hidden');
     scroll.appendChild(typing);
-    setTimeout(() => {
-      const rule = CHAT_SCRIPT.rules.find(r => r.match.test(text));
+    const render = (reply, cite, code, dangerous) => {
       scroll.removeChild(typing);
-      if (rule) {
-        bubble('bot', esc(rule.reply).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>'), rule.cite);
-        if (rule.code) {
-          const c = byCode(rule.code);
-          if (c && c.severity === 'HIGH') {
-            bubble('bot crit', '<b>Safety warning.</b> This fault is flagged safety-critical. Stop driving and get help.');
-          }
-        }
-        showChips(rule.code ? ['View diagnosis', 'Find workshop', 'Emergency'] : ['Try another symptom']);
-      } else {
-        bubble('bot', esc(CHAT_SCRIPT.fallback));
-        showChips(['Try another symptom']);
+      bubble('bot', esc(reply).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>'), cite);
+      if (dangerous) {
+        bubble('bot crit', '<b>Safety warning.</b> This fault is flagged safety-critical. Stop driving and get help.');
       }
+      window.CHAT_CODE = code || '';
+      showChips(code ? ['View diagnosis', 'Find workshop', 'Emergency'] : ['Try another symptom']);
       busy = false;
-    }, 900);
+    };
+    fetch(API_BASE + '/api/chat', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ message: text })
+    })
+      .then(r => { if (!r.ok) throw new Error('chat_api_' + r.status); return r.json(); })
+      .then(d => render(d.reply, d.cite, d.code, d.dangerous))
+      .catch(() => {
+        /* offline fallback: documented scripted flow bundled with the demo */
+        const rule = CHAT_SCRIPT.rules.find(r => r.match.test(text));
+        if (rule) {
+          const c = rule.code ? byCode(rule.code) : null;
+          render(rule.reply, rule.cite, rule.code, c && c.severity === 'HIGH');
+        } else {
+          render(CHAT_SCRIPT.fallback, null, null, false);
+        }
+      });
   }
 
   function showChips(list) {
