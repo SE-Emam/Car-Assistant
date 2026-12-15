@@ -3,7 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>My Garage — Car Assistance</title>
+<script>
+  /* language and direction before first paint, so the page never flashes the wrong way round */
+  (function () {
+    var l = localStorage.getItem('ca_lang');
+    if (l !== 'en' && l !== 'ar') l = 'ar';
+    document.documentElement.lang = l;
+    document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+  })();
+</script>
+<title data-i18n="garage.title">My Garage — Car Assistance</title>
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="assets/css/styles.css">
 </head>
@@ -11,46 +20,49 @@
 <div class="app">
 
   <header class="topbar">
-    <a class="back" href="index.html" aria-label="Back"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M15 6l-6 6 6 6"/></svg></a>
-    <span class="micro ink">My Garage</span>
-    <button id="signout" class="chip-btn">Sign out</button>
+    <a class="back" href="index.html" aria-label="Back" data-i18n-aria="nav.back"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M15 6l-6 6 6 6"/></svg></a>
+    <span class="micro ink" data-i18n="garage.topbar">My Garage</span>
+    <button class="lang-btn" type="button" data-lang-toggle lang="en">English</button>
+    <button id="signout" class="chip-btn" data-i18n="garage.signout">Sign out</button>
   </header>
 
   <div class="band" style="padding:20px 16px">
-    <div class="micro">Signed in as</div>
+    <div class="micro" data-i18n="garage.signedas">Signed in as</div>
     <p class="ice small mt8" id="who">…</p>
   </div>
 
   <div class="msg" id="msg"></div>
 
   <section class="section">
-    <span class="micro">Vehicles</span>
-    <div class="rows" id="v-list"><div class="row" style="pointer-events:none"><div class="r-body"><div class="r-sub">Loading…</div></div></div></div>
+    <span class="micro" data-i18n="garage.vehicles">Vehicles</span>
+    <div class="rows" id="v-list"><div class="row" style="pointer-events:none"><div class="r-body"><div class="r-sub" data-i18n="garage.loading">Loading…</div></div></div></div>
   </section>
 
   <section class="section">
-    <span class="micro ink">Add your W245</span>
+    <span class="micro ink" data-i18n="garage.add">Add your W245</span>
     <form class="form" id="f-vehicle">
-      <label for="v-year">Model year</label>
+      <label for="v-year" data-i18n="garage.year">Model year</label>
       <div class="select"><select id="v-year">
-        <option value="">Select…</option>
+        <option value="" data-i18n="garage.select">Select…</option>
       </select></div>
-      <label for="v-engine">Engine</label>
+      <label for="v-engine" data-i18n="garage.engine">Engine</label>
       <div class="select"><select id="v-engine">
-        <option value="">Select…</option>
+        <option value="" data-i18n="garage.select">Select…</option>
       </select></div>
-      <button class="btn btn-primary mt16" type="submit">Add to my garage</button>
-      <p class="small mut mt12">Demo scope: Mercedes-Benz B-Class (W245) 2005–2011 — the seeded codebook matches this model.</p>
+      <button class="btn btn-primary mt16" type="submit" data-i18n="garage.submit">Add to my garage</button>
+      <p class="small mut mt12" data-i18n="garage.scope">Demo scope: Mercedes-Benz B-Class (W245) 2005–2011 — the seeded codebook matches this model.</p>
     </form>
   </section>
 
   <nav class="tabbar">
-    <a class="tab" href="index.html"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6 10v9h12v-9"/></svg><span>Home</span></a>
-    <a class="tab" href="chat.html"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5z"/></svg><span>Chat</span></a>
-    <a class="tab" href="mayday.html"><svg viewBox="0 0 24 24"><path d="M12 3L2 21h20L12 3z"/><path d="M12 10v5"/></svg><span>Emergency</span></a>
+    <a class="tab" href="index.html"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6 10v9h12v-9"/></svg><span data-i18n="nav.home">Home</span></a>
+    <a class="tab" href="chat.html"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5z"/></svg><span data-i18n="nav.chat">Chat</span></a>
+    <a class="tab" href="mayday.html"><svg viewBox="0 0 24 24"><path d="M12 3L2 21h20L12 3z"/><path d="M12 10v5"/></svg><span data-i18n="nav.emergency">Emergency</span></a>
   </nav>
 </div>
 
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/i18n-data.js"></script>
 <script src="assets/js/data.js"></script>
 <script>
 const apiBase = ((localStorage.getItem('api_base') || (location.protocol.startsWith('http') ? location.origin : '')) + '').replace(/\/+$/, '');
@@ -59,21 +71,21 @@ const msg = document.getElementById('msg');
 const show = (kind, text) => { msg.className = 'msg ' + kind; msg.textContent = text; };
 
 document.getElementById('who').textContent = TOKEN
-  ? (localStorage.getItem('ca_email') || 'account') + ' · ' + (apiBase || 'no API configured')
-  : 'not signed in';
+  ? (localStorage.getItem('ca_email') || t('garage.account')) + ' · ' + (apiBase || t('garage.noapi'))
+  : t('garage.notsigned');
 
 /* years + engines from the verified W245 facts */
 const y = document.getElementById('v-year');
 for (let i = 2011; i >= 2005; i--) y.insertAdjacentHTML('beforeend', `<option>${i}</option>`);
 const e = document.getElementById('v-engine');
-VEHICLE.engines.forEach(x => e.insertAdjacentHTML('beforeend', `<option>${x}</option>`));
+VEHICLE.engines.forEach(x => e.insertAdjacentHTML('beforeend', `<option>${engineLabel(x)}</option>`));
 
 function requireAuth() {
   if (TOKEN) return true;
-  show('err', 'You are not signed in.');
+  show('err', t('garage.err.notsigned'));
   document.getElementById('v-list').innerHTML =
     `<a class="row" href="auth.html"><div class="chip dark"><svg viewBox="0 0 24 24"><path d="M15 3h4v18h-4M10 17l5-5-5-5M15 12H3"/></svg></div>
-     <div class="r-body"><div class="r-title">Sign in to view your garage</div><div class="r-sub">Create an account or sign in</div></div></a>`;
+     <div class="r-body"><div class="r-title">${t('garage.signin.title')}</div><div class="r-sub">${t('garage.signin.sub')}</div></div></a>`;
   document.getElementById('f-vehicle').querySelector('button[type=submit]').disabled = true;
   return false;
 }
@@ -84,23 +96,23 @@ function authHeaders() {
 
 async function loadVehicles() {
   if (!requireAuth()) return;
-  if (!apiBase) { show('err', 'Open the app over HTTP so the same-origin API can be reached.'); return; }
+  if (!apiBase) { show('err', t('garage.err.offline')); return; }
   try {
     const r = await fetch(apiBase + '/api/vehicles', { headers: authHeaders() });
     const data = await r.json().catch(() => ({}));
-    if (r.status === 401) { show('err', 'Session expired — sign in again.'); return; }
-    if (!r.ok) throw new Error(data.message || 'Failed to load');
+    if (r.status === 401) { show('err', t('garage.err.expired')); return; }
+    if (!r.ok) throw new Error(data.message || t('garage.err.load'));
     document.getElementById('v-list').innerHTML = data.items.length
       ? data.items.map(v => `
           <div class="row" style="pointer-events:none">
             <div class="chip"><svg viewBox="0 0 24 24"><path d="M5 11l2-5h10l2 5"/><rect x="4" y="11" width="16" height="6" rx="1"/><circle cx="8" cy="17" r="1.6"/><circle cx="16" cy="17" r="1.6"/></svg></div>
             <div class="r-body">
               <div class="r-title">${v.make} ${v.model}${v.year ? ' · ' + v.year : ''}</div>
-              <div class="r-sub">${v.engine || 'engine not specified'}</div>
+              <div class="r-sub">${v.engine || t('garage.engine.unspecified')}</div>
             </div>
           </div>`).join('')
-      : `<div class="row" style="pointer-events:none"><div class="r-body"><div class="r-sub">Garage empty — add your W245 below.</div></div></div>`;
-    if (data.items.length) show('ok', `${data.count} vehicle(s) synced from the live database.`);
+      : `<div class="row" style="pointer-events:none"><div class="r-body"><div class="r-sub">${t('garage.empty')}</div></div></div>`;
+    if (data.items.length) show('ok', t('garage.synced', { n: data.count }));
   } catch (err) { show('err', err.message); }
 }
 
@@ -117,8 +129,8 @@ document.getElementById('f-vehicle').addEventListener('submit', async ev => {
       })
     });
     const data = await r.json().catch(() => ({}));
-    if (!r.ok) throw new Error(data.message || data.error || 'Failed to save');
-    show('ok', 'Saved to your garage ✓');
+    if (!r.ok) throw new Error(data.message || data.error || t('garage.err.save'));
+    show('ok', t('garage.saved'));
     loadVehicles();
   } catch (err) { show('err', err.message); }
 });

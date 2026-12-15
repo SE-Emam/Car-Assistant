@@ -3,7 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Service Locator — Car Assistance</title>
+<script>
+  /* language and direction before first paint, so the page never flashes the wrong way round */
+  (function () {
+    var l = localStorage.getItem('ca_lang');
+    if (l !== 'en' && l !== 'ar') l = 'ar';
+    document.documentElement.lang = l;
+    document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+  })();
+</script>
+<title data-i18n="locator.title">Service Locator — Car Assistance</title>
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="assets/css/styles.css">
 </head>
@@ -11,8 +20,9 @@
 <div class="app">
 
   <header class="topbar">
-    <a class="back" href="index.html" aria-label="Back"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M15 6l-6 6 6 6"/></svg></a>
-    <span class="micro ink">Service Locator</span>
+    <a class="back" href="index.html" aria-label="Back" data-i18n-aria="nav.back"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M15 6l-6 6 6 6"/></svg></a>
+    <span class="micro ink" data-i18n="locator.topbar">Service Locator</span>
+    <button class="lang-btn" type="button" data-lang-toggle lang="en">English</button>
   </header>
 
   <div class="me-line">
@@ -25,21 +35,23 @@
   </div>
 
   <section class="section">
-    <span class="micro">Nearest workshops · sorted by distance</span>
+    <span class="micro" data-i18n="locator.label">Nearest workshops · sorted by distance</span>
     <div class="rows" id="ws-list"></div>
   </section>
 
   <section class="section">
-    <div class="block small mut">Demo data: the workshops, ratings and phone numbers listed here are illustrative placeholders, not real businesses. Distances are computed from a mock position using the haversine formula.</div>
+    <div class="block small mut" data-i18n="locator.body">Demo data: the workshops, ratings and phone numbers listed here are illustrative placeholders, not real businesses. Distances are computed from a mock position using the haversine formula.</div>
   </section>
 
   <nav class="tabbar">
-    <a class="tab" href="index.html"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6 10v9h12v-9"/></svg><span>Home</span></a>
-    <a class="tab" href="chat.html"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5z"/></svg><span>Chat</span></a>
-    <a class="tab" href="mayday.html"><svg viewBox="0 0 24 24"><path d="M12 3L2 21h20L12 3z"/><path d="M12 10v5"/></svg><span>Emergency</span></a>
+    <a class="tab" href="index.html"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6 10v9h12v-9"/></svg><span data-i18n="nav.home">Home</span></a>
+    <a class="tab" href="chat.html"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5z"/></svg><span data-i18n="nav.chat">Chat</span></a>
+    <a class="tab" href="mayday.html"><svg viewBox="0 0 24 24"><path d="M12 3L2 21h20L12 3z"/><path d="M12 10v5"/></svg><span data-i18n="nav.emergency">Emergency</span></a>
   </nav>
 </div>
 
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/i18n-data.js"></script>
 <script src="assets/js/data.js"></script>
 <script src="assets/js/app.js"></script>
 <script>

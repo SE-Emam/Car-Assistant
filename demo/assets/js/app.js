@@ -35,6 +35,13 @@ function haversine(lat1, lng1, lat2, lng2) {
   return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
 }
 
+/* A search term matches the code, or the name/system in either language,
+   so the same query works whichever language the interface is in. */
+function matchesTerm(c, term) {
+  const hay = [c.code, c.name, c.system, codeName(c), codeSystem(c)].join(' ').toLowerCase();
+  return hay.includes(term);
+}
+
 function esc(s) {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
@@ -44,10 +51,10 @@ function codeRow(c) {
   return `
     <a class="row" href="code.html?code=${c.code}">
       <div class="r-body">
-        <div class="r-title" style="font-variant-numeric:tabular-nums">${c.code}</div>
-        <div class="r-sub">${esc(c.name)}</div>
+        <div class="r-title ltr" dir="ltr">${c.code}</div>
+        <div class="r-sub">${esc(codeName(c))}</div>
       </div>
-      <span class="sev sev-${c.severity === 'HIGH' ? 'high' : c.severity === 'MEDIUM' ? 'med' : 'low'}"><span class="dot"></span>${c.severity}</span>
+      <span class="sev sev-${c.severity === 'HIGH' ? 'high' : c.severity === 'MEDIUM' ? 'med' : 'low'}"><span class="dot"></span>${sevLabel(c.severity)}</span>
       <svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M9 6l6 6-6 6"/></svg>
     </a>`;
 }
@@ -68,17 +75,16 @@ function initHomeSearch() {
       return;
     }
     if (hint) hint.classList.add('hidden');
-    const items = FAULT_CODES.filter(c =>
-      (c.code + ' ' + c.name + ' ' + c.system).toLowerCase().includes(term)).slice(0, 6);
+    const items = FAULT_CODES.filter(c => matchesTerm(c, term)).slice(0, 6);
     res.classList.remove('hidden');
     res.innerHTML = items.map(codeRow).join('') ||
-      `<div class="row" style="pointer-events:none"><div class="r-body"><div class="r-sub">No documented W245 code matches “${esc(term)}”. Try the chat instead.</div></div></div>`;
+      `<div class="row" style="pointer-events:none"><div class="r-body"><div class="r-sub">${t('codes.empty', { term: esc(term) })}</div></div></div>`;
 
     /* live API overrides the local mirror when configured */
     apiSearch(term).then(apiItems => {
       if (apiItems && q.value.trim().toLowerCase() === term) {
         res.innerHTML = apiItems.map(codeRow).join('') ||
-          `<div class="row" style="pointer-events:none"><div class="r-body"><div class="r-sub">No documented W245 code matches “${esc(term)}”. Try the chat instead.</div></div></div>`;
+          `<div class="row" style="pointer-events:none"><div class="r-body"><div class="r-sub">${t('codes.empty', { term: esc(term) })}</div></div></div>`;
       }
     });
   }
@@ -121,16 +127,16 @@ function initCodes() {
 
     const items = FAULT_CODES.filter(c => {
       if (sev !== 'ALL' && c.severity !== sev) return false;
-      return (c.code + ' ' + c.name + ' ' + c.system).toLowerCase().includes(term);
+      return matchesTerm(c, term);
     });
     list.innerHTML = items.map(codeRow).join('') ||
-      `<div class="block mut small">No documented W245 code matches “${esc(term)}”.</div>`;
+      `<div class="block mut small">${t('codes.empty', { term: esc(term) })}</div>`;
 
     /* live API overrides the local mirror when configured */
     apiSearch(term, sev).then(apiItems => {
       if (apiItems && q.value.trim().toLowerCase() === term) {
         list.innerHTML = apiItems.map(codeRow).join('') ||
-          `<div class="block mut small">No documented W245 code matches “${esc(term)}”.</div>`;
+          `<div class="block mut small">${t('codes.empty', { term: esc(term) })}</div>`;
       }
     });
   }
@@ -150,54 +156,53 @@ function initCodeDetail() {
   if (!root) return;
   const c = byCode(getParam('code'));
   if (!c) {
-    root.innerHTML = `<div class="block"><div class="micro">Not found</div>
-      <p class="mt8">No documented W245 code with this ID. <a href="codes.html">Browse the list</a>.</p></div>`;
+    root.innerHTML = `<div class="block"><div class="micro">${t('code.notfound.label')}</div>
+      <p class="mt8">${t('code.notfound.body')}</p></div>`;
     return;
   }
 
   document.getElementById('code-title').textContent = c.code;
   const crit = c.severity === 'HIGH';
 
-  const sevBadge = `<span class="sev ${c.severity === 'HIGH' ? 'sev-high' : c.severity === 'MEDIUM' ? 'sev-med' : 'sev-low'}"><span class="dot"></span>${c.severity}</span>`;
+  const sevBadge = `<span class="sev ${c.severity === 'HIGH' ? 'sev-high' : c.severity === 'MEDIUM' ? 'sev-med' : 'sev-low'}"><span class="dot"></span>${sevLabel(c.severity)}</span>`;
+  const banner = c.severity === 'HIGH' ? t('code.banner.high')
+    : c.severity === 'MEDIUM' ? t('code.banner.medium') : t('code.banner.low');
+  const body = codeDetail(c);
 
   root.innerHTML = `
     <div class="band code-hero">
-      <div class="micro ice">FAULT CODE · <span dir="auto">${esc(c.system)}</span></div>
-      <div class="numeral">${c.code}</div>
-      <div class="name">${esc(c.name)}</div>
+      <div class="micro ice">${t('code.hero.label')} · <span dir="auto">${esc(codeSystem(c))}</span></div>
+      <div class="numeral ltr" dir="ltr">${c.code}</div>
+      <div class="name">${esc(codeName(c))}</div>
     </div>
     <div class="sev-banner ${crit ? 'crit' : ''}">
       <span class="dot" style="background:${crit ? 'var(--danger)' : c.severity === 'MEDIUM' ? 'var(--ink)' : 'var(--mut)'}"></span>
-      <p>${crit
-        ? 'Safety-critical. Address this before further driving — the MAYDAY buttons below connect you to help.'
-        : c.severity === 'MEDIUM'
-          ? 'Driveable short-term; schedule a check soon.'
-          : 'Low urgency — safe to book a normal service visit.'}</p>
+      <p>${banner}</p>
     </div>
-    <div class="block"><div class="micro">Symptoms</div>
-      ${c.symptoms.map(s => `<p class="small">· ${esc(s)}</p>`).join('')}
+    <div class="block"><div class="micro">${t('code.symptoms')}</div>
+      ${body.symptoms.map(s => `<p class="small"><span class="bul" aria-hidden="true">·</span><span dir="auto">${esc(s)}</span></p>`).join('')}
     </div>
-    <div class="block"><div class="micro">Possible causes</div>
-      ${c.causes.map(x => `<p class="small">· ${esc(x)}</p>`).join('')}
+    <div class="block"><div class="micro">${t('code.causes')}</div>
+      ${body.causes.map(x => `<p class="small"><span class="bul" aria-hidden="true">·</span><span dir="auto">${esc(x)}</span></p>`).join('')}
     </div>
-    <div class="block"><div class="micro">${sevBadge} · Recommended steps</div>
-      <ol class="steps">${c.guide.steps.map(s => `<li><span dir="auto">${esc(s)}</span></li>`).join('')}</ol>
-      <div class="source">${esc(c.guide.source)} — every answer is cited to a retrieved document.</div>
+    <div class="block"><div class="micro">${sevBadge} · ${t('code.steps')}</div>
+      <ol class="steps">${body.steps.map(s => `<li><span dir="auto">${esc(s)}</span></li>`).join('')}</ol>
+      <div class="source"><span dir="auto">${esc(body.source)}</span> ${t('code.source.note')}</div>
     </div>
     ${crit ? `
     <div class="sheet-danger">
-      <div class="sd-head"><svg viewBox="0 0 24 24"><path d="M12 3L2 21h20L12 3z"/><path d="M12 10v5"/><circle cx="12" cy="18" r="0.5" fill="#fff"/></svg>Safety warning</div>
+      <div class="sd-head"><svg viewBox="0 0 24 24"><path d="M12 3L2 21h20L12 3z"/><path d="M12 10v5"/><circle cx="12" cy="18" r="0.5" fill="#fff"/></svg>${t('code.danger.head')}</div>
       <div class="sd-body">
-        <p><b>${esc(c.name)}</b> is flagged safety-critical for your ${esc(VEHICLE.model)}. Stop driving and get help now.</p>
+        <p>${t('code.danger.body', { name: esc(codeName(c)), model: esc(vehicleModel()) })}</p>
         <div class="btn-stack">
-          <a class="btn btn-danger" href="tel:${MAYDAY.callNumber}"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a13 13 0 005 5l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 6a2 2 0 012-2z"/></svg>Call MAYDAY (demo number)</a>
-          <a class="btn btn-ghost" href="https://wa.me/${MAYDAY.waNumber.replace('+','')}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 4h16v13H8l-4 4V4z"/></svg>WhatsApp MAYDAY (demo number)</a>
+          <a class="btn btn-danger" href="tel:${MAYDAY.callNumber}"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a13 13 0 005 5l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 6a2 2 0 012-2z"/></svg>${t('code.call')}</a>
+          <a class="btn btn-ghost" href="https://wa.me/${MAYDAY.waNumber.replace('+','')}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 4h16v13H8l-4 4V4z"/></svg>${t('code.whatsapp')}</a>
         </div>
       </div>
     </div>` : ''}
     <div class="section btn-stack px16">
-      <a class="btn btn-ghost" href="locator.html?code=${c.code}">Find nearest workshop</a>
-      <a class="btn btn-primary" href="codes.html">Back to fault codes</a>
+      <a class="btn btn-ghost" href="locator.html?code=${c.code}">${t('code.workshop')}</a>
+      <a class="btn btn-primary" href="codes.html">${t('code.back')}</a>
     </div>`;
 }
 
@@ -214,7 +219,7 @@ function initChat() {
     scroll.scrollTop = scroll.scrollHeight;
   }
 
-  bubble('bot', esc(CHAT_SCRIPT.greeting));
+  bubble('bot', esc(chatText('greeting')));
 
   const typing = document.createElement('div');
   typing.className = 'typing';
@@ -224,7 +229,7 @@ function initChat() {
   let busy = false;
   const history = [];
 
-  function answer(text) {
+  function answer(text, ruleIndex) {
     if (busy) return;
     busy = true;
     bubble('user', esc(text));
@@ -235,10 +240,10 @@ function initChat() {
       scroll.removeChild(typing);
       bubble('bot', esc(reply).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>'), cite);
       if (dangerous) {
-        bubble('bot crit', '<b>Safety warning.</b> This fault is flagged safety-critical. Stop driving and get help.');
+        bubble('bot crit', t('chat.danger'));
       }
       window.CHAT_CODE = code || '';
-      showChips(code ? ['View diagnosis', 'Find workshop', 'Emergency'] : ['Try another symptom']);
+      showChips(code ? ['diagnosis', 'workshop', 'emergency'] : ['again']);
       busy = false;
     };
     fetch(API_BASE + '/api/chat', {
@@ -253,23 +258,27 @@ function initChat() {
       })
       .catch(() => {
         /* offline fallback: documented scripted flow bundled with the demo */
-        const rule = CHAT_SCRIPT.rules.find(r => r.match.test(text));
-        if (rule) {
-          const c = rule.code ? byCode(rule.code) : null;
-          render(rule.reply, rule.cite, rule.code, c && c.severity === 'HIGH');
+        const idx = ruleIndex !== undefined && ruleIndex !== -1 ? ruleIndex : chatRule(text);
+        if (idx !== -1) {
+          const r = chatReply(idx);
+          const c = r.code ? byCode(r.code) : null;
+          render(r.reply, r.cite, r.code, c && c.severity === 'HIGH');
         } else {
-          render(CHAT_SCRIPT.fallback, null, null, false);
+          render(chatText('fallback'), null, null, false);
         }
       });
   }
 
   function showChips(list) {
     const bar = document.getElementById('chat-chips');
-    bar.innerHTML = list.map(t => {
-      if (t === 'View diagnosis') return `<button class="chip-btn" onclick="location.href='code.html?code=${CHAT_CODE}'">View diagnosis</button>`;
-      if (t === 'Find workshop') return `<button class="chip-btn" onclick="location.href='locator.html'">Find workshop</button>`;
-      if (t === 'Emergency') return `<button class="chip-btn" onclick="location.href='mayday.html'">Emergency</button>`;
-      return `<button class="chip-btn" onclick="resetChat()">${t}</button>`;
+    const hrefs = {
+      diagnosis: () => 'code.html?code=' + window.CHAT_CODE,
+      workshop: () => 'locator.html',
+      emergency: () => 'mayday.html'
+    };
+    bar.innerHTML = list.map(key => {
+      if (key === 'again') return `<button class="chip-btn" onclick="resetChat()">${t('chat.action.again')}</button>`;
+      return `<button class="chip-btn" onclick="location.href='${hrefs[key]()}'">${t('chat.action.' + key)}</button>`;
     }).join('');
     bar.classList.remove('hidden');
   }
@@ -278,7 +287,7 @@ function initChat() {
 
   window.resetChat = function () {
     document.getElementById('chat-chips').classList.add('hidden');
-    bubble('bot', esc(CHAT_SCRIPT.greeting));
+    bubble('bot', esc(chatText('greeting')));
   };
 
   document.getElementById('chat-ask').addEventListener('click', () => {
@@ -286,9 +295,10 @@ function initChat() {
     const v = inp.value.trim();
     if (!v) return;
     inp.value = '';
-    const rule = CHAT_SCRIPT.rules.find(r => r.match.test(v));
+    const idx = chatRule(v);
+    const rule = CHAT_SCRIPT.rules[idx];
     window.CHAT_CODE = rule && rule.code ? rule.code : '';
-    answer(v);
+    answer(v, idx);
   });
   document.getElementById('chat-input').addEventListener('keydown', e => {
     if (e.key === 'Enter') document.getElementById('chat-ask').click();
@@ -296,9 +306,10 @@ function initChat() {
 
   document.querySelectorAll('.chip-btn[data-q]').forEach(b =>
     b.addEventListener('click', () => {
-      const rule = CHAT_SCRIPT.rules.find(r => r.match.test(b.dataset.q));
+      const idx = chatRule(b.dataset.q);
+      const rule = CHAT_SCRIPT.rules[idx];
       window.CHAT_CODE = rule && rule.code ? rule.code : '';
-      answer(b.dataset.q);
+      answer(b.textContent.trim(), idx);
     }));
 
   /* ----- image attachment (mock VLM pipeline) ----- */
@@ -312,7 +323,7 @@ function initChat() {
     /* user bubble with the attachment */
     const att = document.createElement('div');
     att.className = 'bubble user';
-    att.innerHTML = `<img src="${url}" alt="attached dashboard photo"><div class="att-name">${esc(f.name)} · demo simulation — not analysed</div>`;
+    att.innerHTML = `<img src="${url}" alt="${t('chat.attach.alt')}"><div class="att-name">${esc(t('chat.attach.name', { file: f.name }))}</div>`;
     scroll.appendChild(att);
     const quick = document.getElementById('chat-quick');
     if (quick) quick.classList.add('hidden');
@@ -321,13 +332,13 @@ function initChat() {
 
     setTimeout(() => {
       scroll.removeChild(typing);
-      bubble('bot', 'Demo simulation: no image analysis runs in this build. The following is a fixed example result — a <b>flashing engine-shaped warning lamp</b> with amber-to-red colouring.');
+      bubble('bot', t('chat.demo.first'));
       bubble('bot',
-        'The detected lamp maps to a documented W245 fault code:\n\n<b>P0300</b> — Random/Multiple Cylinder Misfire Detected · severity <b>HIGH</b>.',
-        'SOURCE: W245 COMMON-FAULTS DIGEST · R-01');
-      bubble('bot crit', '<b>Safety warning.</b> This fault is flagged safety-critical. Stop driving and get help.');
+        t('chat.demo.second', { name: esc(codeName(byCode('P0300'))), sev: sevLabel('HIGH') }),
+        t('chat.demo.cite'));
+      bubble('bot crit', t('chat.danger'));
       window.CHAT_CODE = 'P0300';
-      showChips(['View diagnosis', 'Find workshop', 'Emergency']);
+      showChips(['diagnosis', 'workshop', 'emergency']);
       fileInput.value = '';
     }, 1400);
   });
@@ -337,6 +348,8 @@ function initChat() {
 function initPhoto() {
   const drop = document.getElementById('drop');
   if (!drop) return;
+  const linked = document.getElementById('photo-code-name');
+  if (linked) linked.textContent = codeName(byCode('P0300'));
   const step2 = document.getElementById('photo-step2');
   const analysis = document.getElementById('photo-analysis');
   const results = document.getElementById('photo-results');
@@ -360,24 +373,27 @@ function initPhoto() {
 function initLocator() {
   const list = document.getElementById('ws-list');
   if (!list) return;
-  document.getElementById('me-label').textContent = ME.label;
+  document.getElementById('me-label').textContent = t('locator.position');
   const code = getParam('code');
 
   const sorted = WORKSHOPS
     .map(w => ({ ...w, km: haversine(ME.lat, ME.lng, w.lat, w.lng) }))
     .sort((a, b) => a.km - b.km);
 
-  list.innerHTML = sorted.map(w => `
+  list.innerHTML = sorted.map(w => {
+    const tx = workshopText(w);
+    return `
     <a class="row" href="https://wa.me/${w.wa.replace('+','')}" target="_blank" rel="noopener">
       <div class="chip"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4.2 4.2 0 01-5.8 5.4L4.6 16a1.9 1.9 0 002.7 2.7l4.3-4.3a4.2 4.2 0 015.4-5.8l-2.3 2.3 1.6 1.6 2.3-2.3a4.2 4.2 0 01-3.9-3.9z"/></svg></div>
       <div class="r-body">
-        <div class="r-title">${esc(w.name)}</div>
-        <div class="r-sub">${esc(w.area)} · ★ ${w.rating} · ${esc(w.specialty)}</div>
+        <div class="r-title">${esc(tx.name)}</div>
+        <div class="r-sub">${esc(tx.area)} · ★ ${w.rating} · ${esc(tx.specialty)}</div>
       </div>
-      <span class="dist">${w.km.toFixed(1)} km</span>
-    </a>`).join('');
+      <span class="dist ltr" dir="ltr">${t('locator.km', { km: w.km.toFixed(1) })}</span>
+    </a>`;
+  }).join('');
 
-  if (code) document.getElementById('ws-note').textContent = `Showing nearest workshops for ${code} — call ahead and mention the code.`;
+  if (code) document.getElementById('ws-note').textContent = t('locator.note', { code });
 }
 
 /* ---------- index.html: dynamic bits ---------- */
@@ -385,12 +401,12 @@ function initHome() {
   const grid = document.getElementById('engine-facts');
   if (!grid) return;
   const facts = [
-    ['Model', 'B-Class (W245)'],
-    ['Production', VEHICLE.years],
-    ['Engines', `${VEHICLE.engines.length} variants`],
-    ['Platform', 'Sandwich floor, FWD']
+    [t('index.fact.model'), t('index.fact.model.value')],
+    [t('index.fact.production'), VEHICLE.years],
+    [t('index.fact.engines'), t('index.fact.engines.value', { n: VEHICLE.engines.length })],
+    [t('index.fact.platform'), t('index.fact.platform.value')]
   ];
-  grid.innerHTML = facts.map(([k, v]) => `<div><div class="micro ice">${k}</div><b>${esc(v)}</b></div>`).join('');
+  grid.innerHTML = facts.map(([k, v]) => `<div><div class="micro ice">${k}</div><b dir="auto">${esc(v)}</b></div>`).join('');
 }
 
 /* ---------- boot ---------- */

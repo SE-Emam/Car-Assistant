@@ -61,6 +61,11 @@ body {
 .mut     { color: var(--mut); }
 .small   { font-size: 13px; }
 
+/* A bulleted line: the marker sits on the side the text starts from, so it
+   leads the line in both directions instead of trailing an Arabic sentence. */
+.block p.small { display: flex; gap: .5em; align-items: baseline; }
+.block p.small .bul { flex: 0 0 auto; }
+
 .micro {
   font-size: 11px;
   font-weight: 600;
@@ -111,6 +116,11 @@ body {
 .topbar .back::after { content: ''; position: absolute; inset: -4px; }
 .topbar .back:active { background: var(--mist); }
 .topbar .back svg { width: 20px; height: 20px; stroke: var(--ink); }
+/* the bar holds a title and up to two controls: the title gives way first */
+.topbar > .micro { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.topbar .back,
+.topbar .chip-btn,
+.topbar .lang-btn { flex: 0 0 auto; }
 
 /* ============ sections & rows ============ */
 .section { padding: 20px 16px 4px; }
@@ -244,7 +254,7 @@ body {
   display: grid;
   grid-template-columns: 1fr 1fr;
   border-top: var(--hair-dark);
-  border-left: var(--hair-dark);
+  border-inline-start: var(--hair-dark);
   border-radius: var(--r-sheet);
   overflow: hidden;
   margin-top: 20px;
@@ -252,7 +262,7 @@ body {
 .facts div {
   padding: 14px 8px 12px;
   text-align: center;
-  border-right: var(--hair-dark);
+  border-inline-end: var(--hair-dark);
   border-bottom: var(--hair-dark);
 }
 .facts .micro { margin-bottom: 3px; }
@@ -336,8 +346,8 @@ body {
   min-height: calc(100dvh - 52px - 76px - 72px);
 }
 .bubble { max-width: 85%; padding: 10px 14px; border-radius: var(--r-sheet); font-size: 14px; }
-.bubble.user { align-self: flex-end; background: var(--ink); color: #fff; border-bottom-right-radius: 4px; }
-.bubble.bot { align-self: flex-start; background: var(--mist); color: var(--ink); border-bottom-left-radius: 4px; }
+.bubble.user { align-self: flex-end; background: var(--ink); color: #fff; border-end-end-radius: 4px; }
+.bubble.bot { align-self: flex-start; background: var(--mist); color: var(--ink); border-end-start-radius: 4px; }
 .bubble.bot .cite { display: block; margin-top: 8px; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mut); border-top: 1px solid var(--line); padding-top: 6px; }
 .bubble.bot.crit { background: var(--danger-soft); border: 1px solid var(--danger); }
 .typing { align-self: flex-start; display: flex; gap: 4px; padding: 12px 14px; background: var(--mist); border-radius: var(--r-sheet); }
@@ -388,7 +398,7 @@ body {
 /* attach button (chat input) */
 .attach-btn {
   width: 44px; height: 44px;
-  margin-left: -8px;
+  margin-inline-start: -8px;
   border: none; background: none; cursor: pointer;
   display: flex; align-items: center; justify-content: center;
   flex-shrink: 0;
@@ -500,7 +510,7 @@ body {
 .select::after {
   content: '';
   position: absolute;
-  right: 14px; top: 17px;
+  inset-inline-end: 14px; top: 17px;
   border: 4px solid transparent;
   border-top-color: var(--mut);
   pointer-events: none;
@@ -515,7 +525,7 @@ body {
 .toggle .chip-btn { flex: 1 1 0; padding: 0 12px; }
 
 /* sign-out control in the top bar */
-.topbar .chip-btn { min-height: 44px; margin-left: auto; padding: 0 14px; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; }
+.topbar .chip-btn { min-height: 44px; padding: 0 14px; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; }
 
 /* ============ specifications ============ */
 .spec-section { padding: 0 16px 8px; }
@@ -534,6 +544,47 @@ body {
 
 /* a block that sits inside a section is already padded and has no row after it */
 .section > .block { padding-left: 0; padding-right: 0; border-bottom: none; }
+
+/* ============ language toggle ============ */
+.lang-btn {
+  margin-inline-start: auto;
+  min-height: 44px;
+  padding: 0 12px;
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: var(--r-ctl);
+  color: var(--ink);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--ease), border-color var(--ease);
+}
+.lang-btn:active { background: var(--mist); }
+
+/* ============ right-to-left ============ */
+/* Fault codes, phone numbers and measurements read left-to-right in both
+   languages, so they are isolated from the surrounding direction. */
+.ltr { direction: ltr; unicode-bidi: isolate; }
+
+/* Arabic is a joined script: tracking breaks the joins, and the Latin
+   grotesque stack has no Arabic coverage. */
+[dir="rtl"] body {
+  font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", "Arial", sans-serif;
+  line-height: 1.7;
+}
+[dir="rtl"] .display,
+[dir="rtl"] .title,
+[dir="rtl"] .micro,
+[dir="rtl"] .sev,
+[dir="rtl"] .tab span,
+[dir="rtl"] .bubble.bot .cite,
+[dir="rtl"] .sd-head,
+[dir="rtl"] .topbar .chip-btn { letter-spacing: normal; }
+
+/* icons that imply a direction */
+[dir="rtl"] .topbar .back svg,
+[dir="rtl"] .chev { transform: scaleX(-1); }
 
 /* ============ utility ============ */
 .mt8 { margin-top: 8px; } .mt12 { margin-top: 12px; } .mt16 { margin-top: 16px; } .mt24 { margin-top: 24px; }
