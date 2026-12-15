@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/demo/index.html" },
+    { "source": "/api/codes/:code", "destination": "/api/codes-detail?code=:code" }
+  ]
+}

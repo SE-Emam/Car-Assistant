@@ -1,10 +1,10 @@
 /* ============================================================
    Car Assistance — demo logic
-   Backend-aware: set localStorage['api_base'] (e.g. http://localhost:3000)
-   to use the live serverless API; falls back to bundled seed silently.
+   Uses the same-origin serverless API when served over HTTP;
+   falls back to bundled seed silently when opened as a file.
    ============================================================ */
 
-const API_BASE = ((window.API_BASE || localStorage.getItem('api_base') || '') + '').replace(/\/+$/, '');
+const API_BASE = ((window.API_BASE || localStorage.getItem('api_base') || (location.protocol.startsWith('http') ? location.origin : '')) + '').replace(/\/+$/, '');
 
 async function apiSearch(q, severity) {
   if (!API_BASE) return null;
