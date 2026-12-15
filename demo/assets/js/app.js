@@ -222,6 +222,7 @@ function initChat() {
   scroll.appendChild(typing);
 
   let busy = false;
+  const history = [];
 
   function answer(text) {
     if (busy) return;
@@ -243,10 +244,13 @@ function initChat() {
     fetch(API_BASE + '/api/chat', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ message: text })
+      body: JSON.stringify({ message: text, history: history.slice(-10) })
     })
       .then(r => { if (!r.ok) throw new Error('chat_api_' + r.status); return r.json(); })
-      .then(d => render(d.reply, d.cite, d.code, d.dangerous))
+      .then(d => {
+        history.push({ role: 'user', content: text }, { role: 'assistant', content: d.reply });
+        render(d.reply, d.cite, d.code, d.dangerous);
+      })
       .catch(() => {
         /* offline fallback: documented scripted flow bundled with the demo */
         const rule = CHAT_SCRIPT.rules.find(r => r.match.test(text));

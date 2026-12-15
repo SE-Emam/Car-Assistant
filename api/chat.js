@@ -18,7 +18,7 @@ function ctxFromChunks(query, chunks) {
   return null;
 }
 
-async function callLLM(message, ctx, chunks) {
+async function callLLM(message, ctx, chunks, history) {
   const sys = ASSISTANT_INSTRUCTIONS;
   const context = ctx
     ? JSON.stringify({ code: ctx.code, name: ctx.name, severity: ctx.severity, causes: ctx.causes, guide: ctx.guide })
@@ -29,7 +29,7 @@ async function callLLM(message, ctx, chunks) {
     headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${process.env.LLM_API_KEY}`, 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' },
     body: JSON.stringify({
       model: process.env.LLM_MODEL || 'default',
-      messages: [{ role: 'system', content: sys }, { role: 'user', content: user }],
+      messages: [{ role: 'system', content: sys }, ...(history || []), { role: 'user', content: user }],
       temperature: 0.2, max_tokens: 400
     })
   });
@@ -46,7 +46,11 @@ module.exports = async (req, res) => {
   mode(res);
   if (req.method !== 'POST') return json(res, 405, { error: 'method_not_allowed' });
 
-  const { message } = await readBody(req);
+  const { message, history: rawHistory } = await readBody(req);
+  const history = (Array.isArray(rawHistory) ? rawHistory : [])
+    .filter(h => h && (h.role === 'user' || h.role === 'assistant') && typeof h.content === 'string')
+    .slice(-10)
+    .map(h => ({ role: h.role, content: h.content.slice(0, 1000) }));
   if (!message || typeof message !== 'string' || message.trim().length < 2 || message.length > 1000)
     return json(res, 400, { error: 'invalid_message', message: 'Message must be 2-1000 characters.' });
 
@@ -56,7 +60,7 @@ module.exports = async (req, res) => {
   /* LLM Gateway: external free LLM API when configured */
   if (process.env.LLM_API_URL && process.env.LLM_API_KEY) {
     try {
-      const reply = await callLLM(message, ctx, retrieval.chunks);
+      const reply = await callLLM(message, ctx, retrieval.chunks, history);
       return json(res, 200, {
         reply, code: ctx?.code || null, severity: ctx?.severity || null, dangerous: !!ctx?.dangerous,
         cite: ctx?.guide ? ctx.guide.source : 'W245 knowledge base', mode: 'llm'
