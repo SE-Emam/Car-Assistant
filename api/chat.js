@@ -17,11 +17,14 @@ function ctxFromChunks(query, chunks) {
   return null;
 }
 
-async function callLLM(message, ctx) {
+async function callLLM(message, ctx, chunks) {
   const sys = 'You are Car Assistance, a car fault-diagnosis assistant for a Mercedes-Benz B-Class (W245). ' +
     'Answer ONLY from the provided repair context. If it is insufficient, say so instead of guessing. ' +
     'Always include the fault code and severity when known.';
-  const user = `Repair context:\n${JSON.stringify({ code: ctx.code, name: ctx.name, severity: ctx.severity, causes: ctx.causes, guide: ctx.guide })}\n\nUser message: ${message}`;
+  const context = ctx
+    ? JSON.stringify({ code: ctx.code, name: ctx.name, severity: ctx.severity, causes: ctx.causes, guide: ctx.guide })
+    : (chunks || []).map(c => c.content).join('\n---\n').slice(0, 4000);
+  const user = `Repair context:\n${context}\n\nUser message: ${message}`;
   const r = await fetch(process.env.LLM_API_URL, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${process.env.LLM_API_KEY}`, 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' },
@@ -52,12 +55,12 @@ module.exports = async (req, res) => {
   const ctx = ctxFromChunks(message, retrieval.chunks);
 
   /* LLM Gateway: external free LLM API when configured */
-  if (process.env.LLM_API_URL && process.env.LLM_API_KEY && ctx) {
+  if (process.env.LLM_API_URL && process.env.LLM_API_KEY && (ctx || retrieval.chunks.length)) {
     try {
-      const reply = await callLLM(message, ctx);
+      const reply = await callLLM(message, ctx, retrieval.chunks);
       return json(res, 200, {
-        reply, code: ctx.code || null, severity: ctx.severity || null, dangerous: !!ctx.dangerous,
-        cite: ctx.guide ? ctx.guide.source : 'W245 seed corpus', mode: 'llm'
+        reply, code: ctx?.code || null, severity: ctx?.severity || null, dangerous: !!ctx?.dangerous,
+        cite: ctx?.guide ? ctx.guide.source : 'W245 knowledge base', mode: 'llm'
       });
     } catch (e) {
       console.error('[chat] LLM gateway failed, falling back to scripted flow:', e.message);
