@@ -20,7 +20,8 @@ function ctxFromChunks(query, chunks) {
 async function callLLM(message, ctx, chunks) {
   const sys = 'You are Car Assistance, a car fault-diagnosis assistant for a Mercedes-Benz B-Class (W245). ' +
     'Answer ONLY from the provided repair context. If it is insufficient, say so instead of guessing. ' +
-    'Always include the fault code and severity when known.';
+    'Always include the fault code and severity when known. Reply in the same language as the user message. ' +
+    'If the user only greets you, greet them back and ask them to describe the fault or enter a fault code.';
   const context = ctx
     ? JSON.stringify({ code: ctx.code, name: ctx.name, severity: ctx.severity, causes: ctx.causes, guide: ctx.guide })
     : (chunks || []).map(c => c.content).join('\n---\n').slice(0, 4000);
@@ -55,7 +56,7 @@ module.exports = async (req, res) => {
   const ctx = ctxFromChunks(message, retrieval.chunks);
 
   /* LLM Gateway: external free LLM API when configured */
-  if (process.env.LLM_API_URL && process.env.LLM_API_KEY && (ctx || retrieval.chunks.length)) {
+  if (process.env.LLM_API_URL && process.env.LLM_API_KEY) {
     try {
       const reply = await callLLM(message, ctx, retrieval.chunks);
       return json(res, 200, {
