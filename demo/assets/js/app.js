@@ -138,7 +138,7 @@ function initCodes() {
   if (q) q.addEventListener('input', render);
   filters.forEach(btn => btn.addEventListener('click', () => {
     sev = btn.dataset.sev;
-    filters.forEach(b => b.style.background = b === btn ? 'var(--mist)' : 'var(--paper)');
+    filters.forEach(b => b.classList.toggle('is-on', b === btn));
     render();
   }));
   render();
@@ -162,7 +162,7 @@ function initCodeDetail() {
 
   root.innerHTML = `
     <div class="band code-hero">
-      <div class="micro ice">FAULT CODE · ${esc(c.system)}</div>
+      <div class="micro ice">FAULT CODE · <span dir="auto">${esc(c.system)}</span></div>
       <div class="numeral">${c.code}</div>
       <div class="name">${esc(c.name)}</div>
     </div>
@@ -181,7 +181,7 @@ function initCodeDetail() {
       ${c.causes.map(x => `<p class="small">· ${esc(x)}</p>`).join('')}
     </div>
     <div class="block"><div class="micro">${sevBadge} · Recommended steps</div>
-      <ol class="steps">${c.guide.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
+      <ol class="steps">${c.guide.steps.map(s => `<li><span dir="auto">${esc(s)}</span></li>`).join('')}</ol>
       <div class="source">${esc(c.guide.source)} — every answer is cited to a retrieved document.</div>
     </div>
     ${crit ? `

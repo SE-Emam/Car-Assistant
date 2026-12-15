@@ -17,20 +17,22 @@
   <main class="chat-scroll" id="chat-scroll"></main>
 
   <div class="chat-cta">
-    <div class="chips mb12" id="chat-quick" style="margin-bottom:10px">
+    <div class="chips" id="chat-quick">
       <button class="chip-btn" data-q="Engine shakes at idle">Engine shakes at idle</button>
       <button class="chip-btn" data-q="Check engine light is flashing">Check engine light flashing</button>
       <button class="chip-btn" data-q="Long cranking before start">Long cranking</button>
       <button class="chip-btn" data-q="Blower only works on max speed">Blower only on max</button>
     </div>
     <div class="chips hidden" id="chat-chips"></div>
-    <div class="search mt12" style="margin-top:10px">
-      <button id="chat-attach" class="attach-btn" aria-label="Attach a photo" title="Attach a photo">
-        <svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4V8z"/><circle cx="12" cy="13" r="3.5"/></svg>
-      </button>
-      <input id="chat-file" type="file" accept="image/*" hidden>
-      <input id="chat-input" type="text" placeholder="Describe what the car is doing…">
-      <button id="chat-ask" class="btn btn-primary" style="width:auto;min-height:36px;padding:0 14px;font-size:13px">Send</button>
+    <div class="composer">
+      <div class="search">
+        <button id="chat-attach" class="attach-btn" aria-label="Attach a photo" title="Attach a photo">
+          <svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4V8z"/><circle cx="12" cy="13" r="3.5"/></svg>
+        </button>
+        <input id="chat-file" type="file" accept="image/*" hidden>
+        <input id="chat-input" type="text" placeholder="Describe what the car is doing…">
+      </div>
+      <button id="chat-ask" class="btn btn-primary">Send</button>
     </div>
   </div>
 

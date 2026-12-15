@@ -5,29 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>My Garage — Car Assistance</title>
 <link rel="stylesheet" href="assets/css/styles.css">
-<style>
-  .form { padding: 4px 16px 20px; }
-  .form label { display: block; margin: 14px 0 6px; }
-  .select { position: relative; }
-  .select select {
-    width: 100%; height: 44px; padding: 0 12px;
-    border: none; border-radius: var(--r-ctl);
-    background: var(--mist); font: inherit; font-size: 15px; color: var(--ink);
-    appearance: none; outline: none;
-  }
-  .select::after {
-    content: ''; position: absolute; right: 14px; top: 17px;
-    border: 4px solid transparent; border-top-color: var(--mut); pointer-events: none;
-  }
-  .msg { margin: 0 16px 8px; padding: 10px 14px; border-radius: var(--r-ctl); font-size: 13px; display: none; }
-  .msg.err { display: block; background: var(--danger-soft); color: var(--danger); }
-  .msg.ok  { display: block; background: #E7F2EC; color: var(--safe); }
-  .badge {
-    display: inline-block; margin-top: 6px; padding: 3px 10px;
-    border: 1px solid var(--line); border-radius: 12px;
-    font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--mut);
-  }
-</style>
 </head>
 <body>
 <div class="app">
@@ -35,7 +12,7 @@
   <header class="topbar">
     <a class="back" href="index.html" aria-label="Back"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M15 6l-6 6 6 6"/></svg></a>
     <span class="micro ink">My Garage</span>
-    <button id="signout" class="chip-btn" style="margin-left:auto;font-size:11px;padding:6px 12px">Sign out</button>
+    <button id="signout" class="chip-btn">Sign out</button>
   </header>
 
   <div class="band" style="padding:20px 16px">

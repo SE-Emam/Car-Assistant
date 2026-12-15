@@ -21,6 +21,8 @@
   --r-ctl: 4px;
   --r-sheet: 8px;
   --hair: 1px solid var(--line);
+  --hair-dark: 1px solid rgba(255, 255, 255, 0.18); /* dividers on dark bands */
+  --tabbar-h: 59px;
   --ease: 180ms ease-out;
 }
 
@@ -42,7 +44,7 @@ body {
   max-width: 480px;
   margin: 0 auto;
   min-height: 100dvh;
-  padding-bottom: 76px; /* tabbar clearance */
+  padding-bottom: calc(var(--tabbar-h) + 17px); /* tabbar clearance */
 }
 
 @media (min-width: 560px) {
@@ -69,6 +71,22 @@ body {
 .micro.ink { color: var(--ink); }
 .micro.ice { color: var(--faint); }
 
+/* Arabic inside a micro-label: tracked Latin capitals do not suit a joined
+   script, so drop the tracking where the run reads right-to-left. */
+.micro :dir(rtl) { letter-spacing: normal; }
+
+/* Text that may be Arabic takes its direction from its own first strong
+   character, so an Arabic sentence reads right-to-left inside the LTR shell. */
+.block p,
+.r-title,
+.r-sub,
+.source,
+.bubble,
+.hint,
+.msg,
+.me-line span,
+.steps li > span { unicode-bidi: plaintext; }
+
 /* ============ top bar ============ */
 .topbar {
   position: sticky;
@@ -83,11 +101,14 @@ body {
   border-bottom: var(--hair);
 }
 .topbar .back {
+  position: relative;
   width: 36px; height: 36px;
   display: flex; align-items: center; justify-content: center;
   border-radius: 50%;
   background: none; border: none; cursor: pointer;
 }
+/* 44px thumb target around a 36px visual box */
+.topbar .back::after { content: ''; position: absolute; inset: -4px; }
 .topbar .back:active { background: var(--mist); }
 .topbar .back svg { width: 20px; height: 20px; stroke: var(--ink); }
 
@@ -168,14 +189,17 @@ body {
 .search svg { width: 18px; height: 18px; stroke: var(--mut); fill: none; stroke-width: 1.5; }
 .search input {
   flex: 1;
+  min-width: 0;                 /* let the field shrink instead of pushing its neighbour out */
+  height: 44px;                 /* the whole field is the tap target, not just the text box */
   border: none;
   background: none;
   font: inherit;
   font-size: 15px;
   color: var(--ink);
   outline: none;
+  text-overflow: ellipsis;
 }
-.search input::placeholder { color: var(--faint); }
+.search input::placeholder { color: var(--mut); }
 
 /* ============ severity badge ============ */
 .sev {
@@ -215,23 +239,24 @@ body {
 }
 .code-hero .name { color: var(--ice); margin-top: 2px; }
 
-/* vehicle facts — golden instrument-panel look */
+/* vehicle facts — hairline cells on the dark band */
 .facts {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 1px;
-  background: rgba(18, 33, 79, 0.25);          /* navy hairlines between cells */
+  border-top: var(--hair-dark);
+  border-left: var(--hair-dark);
   border-radius: var(--r-sheet);
   overflow: hidden;
   margin-top: 20px;
 }
 .facts div {
-  background: linear-gradient(170deg, #E3C25C 0%, #C9A227 60%, #B08A1E 100%);
   padding: 14px 8px 12px;
   text-align: center;
+  border-right: var(--hair-dark);
+  border-bottom: var(--hair-dark);
 }
-.facts .micro { margin-bottom: 3px; color: rgba(30, 26, 8, 0.62); }
-.facts b { font-size: 14px; font-weight: 700; color: #12214F; }
+.facts .micro { margin-bottom: 3px; }
+.facts b { font-size: 14px; font-weight: 700; color: #fff; }
 
 /* ============ severity banner on detail page ============ */
 .sev-banner {
@@ -315,25 +340,46 @@ body {
 .bubble.bot { align-self: flex-start; background: var(--mist); color: var(--ink); border-bottom-left-radius: 4px; }
 .bubble.bot .cite { display: block; margin-top: 8px; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mut); border-top: 1px solid var(--line); padding-top: 6px; }
 .bubble.bot.crit { background: var(--danger-soft); border: 1px solid var(--danger); }
-.typing { align-self: flex-start; display: none; gap: 4px; padding: 12px 14px; background: var(--mist); border-radius: var(--r-sheet); }
+.typing { align-self: flex-start; display: flex; gap: 4px; padding: 12px 14px; background: var(--mist); border-radius: var(--r-sheet); }
 .typing span { width: 6px; height: 6px; border-radius: 50%; background: var(--faint); animation: blink 1.2s infinite; }
 .typing span:nth-child(2) { animation-delay: 0.2s; }
 .typing span:nth-child(3) { animation-delay: 0.4s; }
 @keyframes blink { 0%, 80%, 100% { opacity: 0.25; } 40% { opacity: 1; } }
 
-.chat-cta { padding: 12px 16px 16px; position: sticky; bottom: 72px; background: var(--paper); border-top: var(--hair); }
+.chat-cta {
+  padding: 12px 16px 16px;
+  position: sticky;
+  bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom));
+  background: var(--paper);
+  border-top: var(--hair);
+}
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.chips .chip-btn {
-  padding: 9px 14px;
+.chips + .chips { margin-top: 8px; }
+
+/* secondary control: hairline outline, 44px thumb target */
+.chip-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 16px;
   background: var(--paper);
   border: 1px solid var(--ink);
-  border-radius: 18px;
+  border-radius: var(--r-ctl);
+  color: var(--ink);
   font: inherit;
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
+  transition: background var(--ease), color var(--ease), border-color var(--ease);
 }
-.chips .chip-btn:active { background: var(--mist); }
+.chip-btn:active { background: var(--mist); }
+.chip-btn.is-on { background: var(--ink); border-color: var(--ink); color: #fff; }
+
+/* composer: the field and its send button sit side by side */
+.composer { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
+.composer .search { flex: 1 1 auto; min-width: 0; }
+.composer .btn { width: auto; flex: 0 0 auto; min-height: 44px; padding: 0 18px; font-size: 14px; }
 
 /* attachment in chat */
 .bubble.user img { max-width: 100%; max-height: 160px; border-radius: 6px; display: block; margin-bottom: 6px; }
@@ -341,7 +387,8 @@ body {
 
 /* attach button (chat input) */
 .attach-btn {
-  width: 30px; height: 30px;
+  width: 44px; height: 44px;
+  margin-left: -8px;
   border: none; background: none; cursor: pointer;
   display: flex; align-items: center; justify-content: center;
   flex-shrink: 0;
@@ -422,6 +469,71 @@ body {
 .tab span { font-size: 10px; font-weight: 600; letter-spacing: 0.04em; }
 .tab.active { color: var(--ink); }
 .tab:active { background: var(--mist); }
+
+/* ============ forms ============ */
+.form { padding: 20px 16px; }
+.section .form { padding: 4px 0 20px; }   /* already inside a padded section */
+.form label {
+  display: block;
+  margin: 14px 0 6px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.form .search { background: var(--mist); }
+
+.select { position: relative; }
+.select select {
+  width: 100%;
+  height: 44px;
+  padding: 0 12px;
+  border: none;
+  border-radius: var(--r-ctl);
+  background: var(--mist);
+  font: inherit;
+  font-size: 15px;
+  color: var(--ink);
+  appearance: none;
+}
+.select::after {
+  content: '';
+  position: absolute;
+  right: 14px; top: 17px;
+  border: 4px solid transparent;
+  border-top-color: var(--mut);
+  pointer-events: none;
+}
+
+.msg { margin: 0 16px 8px; padding: 10px 14px; border-radius: var(--r-ctl); font-size: 13px; display: none; }
+.msg.err { display: block; background: var(--danger-soft); color: var(--danger); }
+.msg.ok { display: block; background: #E7F2EC; color: var(--safe); }
+
+/* two-state switch: sign in / create account */
+.toggle { display: flex; gap: 8px; margin: 16px; }
+.toggle .chip-btn { flex: 1 1 0; padding: 0 12px; }
+
+/* sign-out control in the top bar */
+.topbar .chip-btn { min-height: 44px; margin-left: auto; padding: 0 14px; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; }
+
+/* ============ specifications ============ */
+.spec-section { padding: 0 16px 8px; }
+.spec-section .micro { display: block; margin: 20px 0 8px; }
+.spec-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: var(--hair);
+}
+.spec-row .k { font-size: 13px; color: var(--mut); }
+.spec-row .v { font-size: 13px; color: var(--ink); text-align: end; font-weight: 500; }
+.variant-list { padding: 0 0 8px; }
+.variant-list .row { pointer-events: none; }
+
+/* a block that sits inside a section is already padded and has no row after it */
+.section > .block { padding-left: 0; padding-right: 0; border-bottom: none; }
 
 /* ============ utility ============ */
 .mt8 { margin-top: 8px; } .mt12 { margin-top: 12px; } .mt16 { margin-top: 16px; } .mt24 { margin-top: 24px; }
