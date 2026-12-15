@@ -22,13 +22,13 @@ module.exports = async (req, res) => {
       .eq('model_scope', modelScope)
       .limit(limit);
     if (severity && ['LOW', 'MEDIUM', 'HIGH'].includes(severity)) query = query.eq('severity', severity);
+    if (q) {
+      const term = q.replace(/[%_,()]/g, ' ').trim();
+      if (term) query = query.or(`code.ilike.%${term}%,name.ilike.%${term}%,system.ilike.%${term}%`);
+    }
     const { data, error } = await query;
     if (error) return json(res, 502, { error: 'db_error', message: error.message });
     items = data || [];
-    if (q) {
-      items = items.filter(c =>
-        (c.code + ' ' + c.name + ' ' + c.system).toLowerCase().includes(q));
-    }
   } else {
     items = seed.FAULT_CODES.filter(c => {
       if (severity && c.severity !== severity) return false;
