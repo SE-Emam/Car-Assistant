@@ -350,6 +350,13 @@ body {
 .bubble.bot { align-self: flex-start; background: var(--mist); color: var(--ink); border-end-start-radius: 4px; }
 .bubble.bot .cite { display: block; margin-top: 8px; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mut); border-top: 1px solid var(--line); padding-top: 6px; }
 .bubble.bot.crit { background: var(--danger-soft); border: 1px solid var(--danger); }
+/* fallback reply: the knowledge entries the search returned, shown as stored */
+.bubble.bot.src { background: var(--paper); border: var(--hair); }
+.bubble.bot.src .src-lead { font-size: 13px; margin-bottom: 8px; }
+.bubble.bot.src .src-label { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mut); }
+.bubble.bot.src .src-item { margin-top: 8px; font-size: 12.5px; }
+.bubble.bot.src .src-item p { margin-top: 2px; color: var(--mut);
+  display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
 .typing { align-self: flex-start; display: flex; gap: 4px; padding: 12px 14px; background: var(--mist); border-radius: var(--r-sheet); }
 .typing span { width: 6px; height: 6px; border-radius: 50%; background: var(--faint); animation: blink 1.2s infinite; }
 .typing span:nth-child(2) { animation-delay: 0.2s; }

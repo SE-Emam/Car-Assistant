@@ -280,9 +280,10 @@ async function retrieve(query, { modelScope = 'W245', k = 5 } = {}) {
     .map(({ entry, s }) => entry.kind === 'code'
       ? codeChunk(entry.item, s)
       : knowledgeChunk(entry.item, s))
-    .map(x => x.chunk);
+    /* the score travels with the chunk so a caller can gate what it shows */
+    .map(x => { x.chunk.score = x.score; return x.chunk; });
 
   return { mode: 'keyword', chunks };
 }
 
-module.exports = { retrieve, embed };
+module.exports = { retrieve, embed, tokenize, queryTerms };

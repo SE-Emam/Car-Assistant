@@ -31,7 +31,13 @@ async function req(path, opts) {
   t('chat scripted → P0300 + cite', chat.status === 200 && chat.body.code === 'P0300' && !!chat.body.cite, chat.body.mode);
 
   const chat2 = await req('/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'xyzzy nonsense' }) });
-  t('chat fallback without guessing', chat2.status === 200 && chat2.body.code === null);
+  t('chat fallback without guessing', chat2.status === 200 && chat2.body.code === null && Array.isArray(chat2.body.excerpts) && chat2.body.excerpts.length === 0);
+
+  const chatKnow = await req('/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'فيوز الكلاكس رقمه كام؟' }) });
+  t('chat fallback displays retrieved knowledge excerpts', chatKnow.status === 200 && Array.isArray(chatKnow.body.excerpts) && chatKnow.body.excerpts.length === 1 && JSON.stringify(chatKnow.body.excerpts).includes('الكلاكس') && chatKnow.body.matched === false);
+
+  const chatVague = await req('/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'المحرك يرتجّ في الوقوف' }) });
+  t('chat fallback withholds weak excerpts', chatVague.status === 200 && Array.isArray(chatVague.body.excerpts) && chatVague.body.excerpts.length === 0);
 
   const job = await req('/api/image-jobs', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ storage_path: 'dashboards/test.png' }) });
   t('image-jobs queued (seed) or auth required (live)', (job.status === 202 && job.body.status === 'queued') || job.status === 401, String(job.status));
@@ -51,6 +57,7 @@ async function req(path, opts) {
 
   const rag = await req('/api/rag', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ query: 'engine misfire at idle' }) });
   t('rag keyword fallback → P0300 chunk', rag.status === 200 && rag.body.mode === 'keyword' && JSON.stringify(rag.body.chunks).includes('P0300'), `${rag.body.count} chunks · ${rag.body.took_ms}ms`);
+  t('rag chunk shape unchanged (no internal score)', rag.body.chunks.every(c => Object.keys(c).sort().join(',') === 'code,severity,similarity,text'));
 
   const ing = await req('/api/ingest', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ dry_run: true }) });
   t('ingest dry-run counts chunks', ing.status === 200 && ing.body.dry_run === true && ing.body.chunk_count > 300,
