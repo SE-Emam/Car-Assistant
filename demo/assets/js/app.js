@@ -219,6 +219,22 @@ function initChat() {
     scroll.scrollTop = scroll.scrollHeight;
   }
 
+  /* The entries the search returned, shown as they are stored when the model is
+     unavailable — the fallback reply displays knowledge, it does not invent it. */
+  function sources(list, withLead) {
+    const d = document.createElement('div');
+    d.className = 'bubble bot src';
+    d.innerHTML = (withLead ? `<p class="src-lead">${esc(t('chat.sources.lead'))}</p>` : '') +
+      `<div class="src-label">${esc(t('chat.sources'))}</div>` +
+      list.map(e => `
+        <div class="src-item">
+          ${e.code ? `<b>${esc(e.code)}</b>${e.severity ? ` · ${esc(sevLabel(e.severity))}` : ''}` : ''}
+          <p>${esc(e.text)}</p>
+        </div>`).join('');
+    scroll.appendChild(d);
+    scroll.scrollTop = scroll.scrollHeight;
+  }
+
   bubble('bot', esc(chatText('greeting')));
 
   const typing = document.createElement('div');
@@ -236,12 +252,14 @@ function initChat() {
     const quick = document.getElementById('chat-quick');
     if (quick) quick.classList.add('hidden');
     scroll.appendChild(typing);
-    const render = (reply, cite, code, dangerous) => {
+    const render = (reply, cite, code, dangerous, excerpts, matched) => {
       scroll.removeChild(typing);
-      bubble('bot', esc(reply).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>'), cite);
+      const refusalOnly = matched === false && !!(excerpts && excerpts.length);
+      if (!refusalOnly) bubble('bot', esc(reply).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>'), cite);
       if (dangerous) {
         bubble('bot crit', t('chat.danger'));
       }
+      if (excerpts && excerpts.length) sources(excerpts, refusalOnly);
       window.CHAT_CODE = code || '';
       showChips(code ? ['diagnosis', 'workshop', 'emergency'] : ['again']);
       busy = false;
@@ -254,7 +272,7 @@ function initChat() {
       .then(r => { if (!r.ok) throw new Error('chat_api_' + r.status); return r.json(); })
       .then(d => {
         history.push({ role: 'user', content: text }, { role: 'assistant', content: d.reply });
-        render(d.reply, d.cite, d.code, d.dangerous);
+        render(d.reply, d.cite, d.code, d.dangerous, d.excerpts, d.matched);
       })
       .catch(() => {
         /* offline fallback: documented scripted flow bundled with the demo */

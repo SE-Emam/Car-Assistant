@@ -43,7 +43,7 @@ paths:
       responses: { "200": { description: Distance-sorted list } }
   /api/chat:
     post:
-      summary: Diagnosis chat (LLM Gateway; scripted fallback)
+      summary: Diagnosis chat (LLM Gateway; scripted fallback with retrieved knowledge excerpts)
       requestBody:
         required: true
         content:
@@ -76,6 +76,19 @@ paths:
                   dangerous: { type: boolean }
                   cite: { type: string, nullable: true }
                   mode: { type: string, enum: [llm, scripted] }
+                  matched:
+                    type: boolean
+                    description: Whether a documented scripted pattern matched; false means the reply is the generic refusal
+                  excerpts:
+                    type: array
+                    description: Knowledge entries the search returned (max 2, gated to the entries close to the best match that contain what the user asked), displayed by the interface when the model is unavailable. Excerpts are knowledge, not a diagnosis.
+                    items:
+                      type: object
+                      properties:
+                        code: { type: string, nullable: true }
+                        severity: { type: string, nullable: true, enum: [LOW, MEDIUM, HIGH, null] }
+                        text: { type: string }
+                  retrieval: { type: string, enum: [keyword, pgvector], description: How the knowledge entries were retrieved }
   /api/image-jobs:
     post:
       summary: Queue a dashboard photo for VLM analysis

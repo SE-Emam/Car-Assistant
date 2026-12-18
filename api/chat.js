@@ -2,9 +2,12 @@
    Contract: { message } → { reply, code?, severity?, cite, mode }
    When LLM_API_URL + LLM_API_KEY are set, the gateway calls the external free
    LLM API with retrieved context (source-cited). Otherwise the documented
-   scripted W245 flow answers — same shape, so the frontend never changes. */
+   scripted W245 flow answers — same shape, so the frontend never changes.
+   Fallback responses also carry the retrieved knowledge entries as `excerpts`
+   (gated, see excerptsFromChunks) and `matched`, so the interface can show the
+   knowledge the model would have answered from without inventing a diagnosis. */
 const seed = require('./_lib/seed');
-const { retrieve } = require('./_lib/retrieve');
+const { retrieve, tokenize } = require('./_lib/retrieve');
 const { guard, cors, json, readBody, mode } = require('./_lib/http');
 const ASSISTANT_INSTRUCTIONS = require('./_lib/assistant-instructions');
 
@@ -16,6 +19,43 @@ function ctxFromChunks(chunks) {
     if (c) return c;
   }
   return null;
+}
+
+/* The entries the interface may show under a fallback reply, in the shape
+   /api/rag returns them. The reply itself stays the documented scripted one:
+   these are knowledge excerpts, not a diagnosis.
+
+   Two conditions keep the block honest, both taken from what the retrieval
+   module already reports, and both pinned by scripts/test-chat-fallback.js:
+   - the entry scores within DISPLAY_FLOOR of the best match. The retrieval
+     module drops everything below half the best; half is too loose to hand a
+     user as knowledge, so the display keeps only what is close to the best.
+   - at least half of the words the user actually typed appear in the entry.
+     A vague question shares a generic word (محرك / engine) with many entries;
+     without this, an oil-change entry would be shown for a shaking engine. */
+const DISPLAY_FLOOR = 0.75;
+const MIN_COVERAGE = 0.5;
+const MAX_EXCERPTS = 2;
+
+function excerptsFromChunks(chunks, message) {
+  const list = (chunks || []).filter(c => c && c.chunk_text);
+  if (!list.length) return [];
+  const scores = list.map(c => (typeof c.score === 'number' ? c.score : null));
+  const best = Math.max(0, ...scores.filter(x => x !== null));
+  const asked = new Set(tokenize(message));
+
+  const kept = [];
+  for (let i = 0; i < list.length && kept.length < MAX_EXCERPTS; i++) {
+    const chunk = list[i], score = scores[i];
+    if (score !== null && best > 0 && score < best * DISPLAY_FLOOR) continue;
+    if (asked.size) {
+      const words = new Set(tokenize(chunk.chunk_text));
+      const hits = [...asked].filter(t => words.has(t)).length;
+      if (hits / asked.size < MIN_COVERAGE) continue;
+    }
+    kept.push({ code: chunk.metadata?.code || null, severity: chunk.metadata?.severity || null, text: chunk.chunk_text });
+  }
+  return kept;
 }
 
 async function callLLM(message, ctx, chunks, history) {
@@ -63,6 +103,7 @@ module.exports = async (req, res) => {
 
   const retrieval = await retrieve(message);
   const ctx = ctxFromChunks(retrieval.chunks);
+  const excerpts = excerptsFromChunks(retrieval.chunks, message);
 
   /* LLM Gateway: external free LLM API when configured */
   if (process.env.LLM_API_URL && process.env.LLM_API_KEY) {
@@ -83,8 +124,9 @@ module.exports = async (req, res) => {
     const c = seed.FAULT_CODES.find(x => x.code === rule.code);
     return json(res, 200, {
       reply: rule.reply, code: rule.code || null, severity: c ? c.severity : null,
-      dangerous: c ? c.dangerous : false, cite: rule.cite, mode: 'scripted'
+      dangerous: c ? c.dangerous : false, cite: rule.cite, mode: 'scripted',
+      matched: true, excerpts, retrieval: retrieval.mode
     });
   }
-  json(res, 200, { reply: seed.CHAT_SCRIPT.fallback, code: null, severity: null, dangerous: false, cite: null, mode: 'scripted' });
+  json(res, 200, { reply: seed.CHAT_SCRIPT.fallback, code: null, severity: null, dangerous: false, cite: null, mode: 'scripted', matched: false, excerpts, retrieval: retrieval.mode });
 };
