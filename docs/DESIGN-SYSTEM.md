@@ -94,7 +94,7 @@ Inline SVG, 24px grid, `stroke: 1.5px`, `stroke-linecap: round`. Icons sit in 40
 | `steps` | Ordered repair steps with hairline separators, numbered in 12px circles |
 | `chat-bubble` | User: `--ink` fill white text; system: `--mist` fill ink text; sources shown as micro-label citations |
 | `sheet-danger` | Full-width danger block: `--danger` header bar + `--danger-soft` body, MAYDAY buttons inside |
-| `tabbar` | 3 items bottom-fixed (Home, Chat, Emergency); SVG icon + 10px label; active = ink, inactive = mut |
+| `tabbar` | 4 items bottom-fixed (Home, Faults, Chat, Emergency); SVG icon + 10px label; active = ink, inactive = mut |
 
 ## 5. Screen architecture (mobile-first)
 
@@ -111,6 +111,7 @@ Screen inventory (demo):
 8. `specs.html` — W245 technical specification sheet
 9. `auth.html` — sign in / create account (same-origin API)
 10. `garage.html` — the signed-in user's saved vehicles
+11. `faults.html` — the most common W245 faults and symptoms, read from the knowledge base at runtime, grouped by system (engine, CVT and transmission, suspension and steering, electrical, body and cabin, comfort); each card carries a severity and opens the documented code, or the assistant with the symptom already written in
 
 ## 6. Accessibility
 

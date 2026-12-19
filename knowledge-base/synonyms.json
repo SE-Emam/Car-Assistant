@@ -489,5 +489,57 @@
     "mildew",
     "odour",
     "odor"
+  ],
+  [
+    "سير",
+    "سير الملحقات",
+    "سير الدينامو",
+    "ribbed belt",
+    "accessory belt"
+  ],
+  [
+    "مارش",
+    "سلف",
+    "starter",
+    "starter motor"
+  ],
+  [
+    "دنامو",
+    "دينامو",
+    "alternator",
+    "generator",
+    "charging"
+  ],
+  [
+    "مستعمل",
+    "مستعملة",
+    "مستعمله",
+    "used",
+    "second hand",
+    "pre-owned"
+  ],
+  [
+    "فحص",
+    "افحص",
+    "اختبار",
+    "inspect",
+    "inspection",
+    "check",
+    "checks"
+  ],
+  [
+    "بكرة",
+    "بكرات",
+    "شداد",
+    "pulley",
+    "pulleys",
+    "tensioner",
+    "idler"
+  ],
+  [
+    "شفط",
+    "بلاور",
+    "blower resistor",
+    "مقاومة المروحة"
   ]
 ]
