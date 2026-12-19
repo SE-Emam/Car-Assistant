@@ -39,7 +39,8 @@ const STOP = new Set(('من في علي على عن الي إلى اللي ان�
   'عربيه عربية سيارة سياره ' +
   'عربيتي العربية ال w245 مرسيدس بنز ' +
   'in on at the of is are was were to for and or a an with my car when what how why ' +
-  'does do it this that there i you we they me').split(' ').filter(Boolean));
+  'does do it this that there i you we they me not no will would can cannot could any all ' +
+  'just very too also only').split(' ').filter(Boolean));
 
 function normalize(text) {
   return String(text == null ? '' : text)
@@ -84,17 +85,32 @@ function tokenize(text) {
 /* ---------- dialect / synonym layer ----------
    knowledge-base/synonyms.json groups the words users actually type (خبطة، دبدبة،
    تقطيع، العربية بتسخن) with the wording the corpus uses and with English. */
-const SYNONYM_INDEX = (() => {
+const { SYNONYM_INDEX, SYNONYM_PHRASES } = (() => {
   const index = new Map();
+  const phrases = new Map();
   for (const group of SYNONYMS) {
-    const terms = new Set();
-    for (const phrase of group) for (const t of tokenize(phrase)) terms.add(t);
-    for (const t of terms) {
+    const singles = new Set();
+    const multi = [];
+    for (const entry of group) {
+      const tokens = tokenize(entry);
+      if (!tokens.length) continue;
+      if (tokens.length === 1) singles.add(tokens[0]);
+      else multi.push({ text: normalize(entry), tokens });
+    }
+    /* a single word only meets other single words, so "belt" in a seat-belt question
+       cannot pull in every entry that mentions a belt */
+    for (const t of singles) {
       if (!index.has(t)) index.set(t, new Set());
-      for (const u of terms) index.get(t).add(u);
+      for (const u of singles) index.get(t).add(u);
+    }
+    /* a whole phrase typed by the user brings in the rest of its group */
+    for (const phrase of multi) {
+      const set = new Set([...phrase.tokens, ...singles]);
+      const prev = phrases.get(phrase.text);
+      phrases.set(phrase.text, prev ? new Set([...prev, ...set]) : set);
     }
   }
-  return index;
+  return { SYNONYM_INDEX: index, SYNONYM_PHRASES: phrases };
 })();
 
 const EXPANDED_WEIGHT = 0.6;
@@ -105,6 +121,11 @@ function queryTerms(query) {
   for (const t of [...terms.keys()]) {
     const group = SYNONYM_INDEX.get(t);
     if (!group) continue;
+    for (const u of group) if (!terms.has(u)) terms.set(u, EXPANDED_WEIGHT);
+  }
+  const padded = ' ' + normalize(query) + ' ';
+  for (const [phrase, group] of SYNONYM_PHRASES) {
+    if (!padded.includes(' ' + phrase + ' ') && !padded.includes(phrase)) continue;
     for (const u of group) if (!terms.has(u)) terms.set(u, EXPANDED_WEIGHT);
   }
   return terms;
@@ -180,10 +201,18 @@ function index() {
    grazes one common word cannot outrank one that covers what the user typed. */
 function scoreEntry(entry, terms, denominator, normalizedQuery) {
   let sum = 0;
+  const fromAnswer = [];
   for (const [t, weight] of terms) {
     const field = entry.terms.get(t);
-    if (field) sum += weight * field * entry.idf(t);
+    if (!field) continue;
+    const contribution = weight * field * entry.idf(t);
+    /* a long answer mentions many things; only its three strongest terms count, so a
+       checklist cannot outrank the entry whose question is the question being asked */
+    if (field === FIELDS.answer) fromAnswer.push(contribution);
+    else sum += contribution;
   }
+  fromAnswer.sort((a, b) => b - a);
+  for (const c of fromAnswer.slice(0, 3)) sum += c;
   if (sum === 0) return 0;
 
   /* a phrase typed the way the entry words it is worth more than loose words */

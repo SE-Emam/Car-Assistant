@@ -3,6 +3,7 @@ module.exports = [
   {
     "id": "fuse_1",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز مفتاح لمبة الفرامل رقمه كام؟",
     "q_variants": [
       "فيوز مفتاح لمبة الفرامل",
@@ -11,11 +12,13 @@ module.exports = [
       "فيوز رقم 1"
     ],
     "a": "فيوز مفتاح لمبة الفرامل (Stop light switch) رقمه 1 - 10 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو مفتاح لمبة الفرامل فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_2",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز سخان الزجاج الخلفي رقمه كام؟",
     "q_variants": [
       "فيوز سخان الزجاج الخلفي",
@@ -24,11 +27,13 @@ module.exports = [
       "فيوز رقم 2"
     ],
     "a": "فيوز سخان الزجاج الخلفي (Heated rear window) رقمه 2 - 25 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو سخان الزجاج الخلفي فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_3",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز عدادات الطابلوه وكنترول الكونتاكت رقمه كام؟",
     "q_variants": [
       "فيوز عدادات الطابلوه وكنترول الكونتاكت",
@@ -37,11 +42,13 @@ module.exports = [
       "فيوز رقم 3"
     ],
     "a": "فيوز عدادات الطابلوه وكنترول الكونتاكت (Instrument cluster / EIS control unit) رقمه 3 - 7.5 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو عدادات الطابلوه وكنترول الكونتاكت فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_4",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز كونتاكت ولوك الدركسيون الكهرباء رقمه كام؟",
     "q_variants": [
       "فيوز كونتاكت ولوك الدركسيون الكهرباء",
@@ -50,11 +57,13 @@ module.exports = [
       "فيوز رقم 4"
     ],
     "a": "فيوز كونتاكت ولوك الدركسيون الكهرباء (EIS control unit / Electric steering lock) رقمه 4 - 15 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو كونتاكت ولوك الدركسيون الكهرباء فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_5",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز كنترول التكييف رقمه كام؟",
     "q_variants": [
       "فيوز كنترول التكييف",
@@ -63,11 +72,13 @@ module.exports = [
       "فيوز رقم 5"
     ],
     "a": "فيوز كنترول التكييف (Air conditioning control unit) رقمه 5 - 7.5 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو كنترول التكييف فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_6",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز الكلاكس رقمه كام؟",
     "q_variants": [
       "فيوز الكلاكس",
@@ -76,11 +87,13 @@ module.exports = [
       "فيوز رقم 6"
     ],
     "a": "فيوز الكلاكس (Horn - Fanfare horn left/right) رقمه 6 - 15 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو الكلاكس فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_7",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز ريلاي طلمبة البنزين رقمه كام؟",
     "q_variants": [
       "فيوز ريلاي طلمبة البنزين",
@@ -89,11 +102,13 @@ module.exports = [
       "فيوز رقم 7"
     ],
     "a": "فيوز ريلاي طلمبة البنزين (Fuel pump relay) رقمه 7 - 25 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو ريلاي طلمبة البنزين فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_8",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز لوحة تحكم السقف والاضاءة العلوية رقمه كام؟",
     "q_variants": [
       "فيوز لوحة تحكم السقف والاضاءة العلوية",
@@ -102,11 +117,13 @@ module.exports = [
       "فيوز رقم 8"
     ],
     "a": "فيوز لوحة تحكم السقف والاضاءة العلوية (Overhead control panel) رقمه 8 - 25 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو لوحة تحكم السقف والاضاءة العلوية فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_9",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز كنترول ESP و BAS رقمه كام؟",
     "q_variants": [
       "فيوز كنترول ESP و BAS",
@@ -115,11 +132,13 @@ module.exports = [
       "فيوز رقم 9"
     ],
     "a": "فيوز كنترول ESP و BAS (ESP and BAS control unit) رقمه 9 - 40 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو كنترول ESP و BAS فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_10",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز مروحة التكييف الداخلية رقمه كام؟",
     "q_variants": [
       "فيوز مروحة التكييف الداخلية",
@@ -128,11 +147,13 @@ module.exports = [
       "فيوز رقم 10"
     ],
     "a": "فيوز مروحة التكييف الداخلية (Blower regulator / interior wiring) رقمه 10 - 40 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو مروحة التكييف الداخلية فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_11",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز ريلاي دوارة الموتور رقمه كام؟",
     "q_variants": [
       "فيوز ريلاي دوارة الموتور",
@@ -141,11 +162,13 @@ module.exports = [
       "فيوز رقم 11"
     ],
     "a": "فيوز ريلاي دوارة الموتور (Circuit 87 relay engine) رقمه 11 - 30/40 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو ريلاي دوارة الموتور فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_12",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز طارة مالتي وموديول القطمة رقمه كام؟",
     "q_variants": [
       "فيوز طارة مالتي وموديول القطمة",
@@ -154,11 +177,13 @@ module.exports = [
       "فيوز رقم 12"
     ],
     "a": "فيوز طارة مالتي وموديول القطمة (Steering column module / Multifunction steering wheel) رقمه 12 - 5 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو طارة مالتي وموديول القطمة فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_13",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز كنترول باب شمال امامي - زجاج ومراية رقمه كام؟",
     "q_variants": [
       "فيوز كنترول باب شمال امامي - زجاج ومراية",
@@ -167,11 +192,13 @@ module.exports = [
       "فيوز رقم 13"
     ],
     "a": "فيوز كنترول باب شمال امامي - زجاج ومراية (Left front door control unit) رقمه 13 - 25 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو كنترول باب شمال امامي - زجاج ومراية فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_14",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز كنترول باب يمين امامي رقمه كام؟",
     "q_variants": [
       "فيوز كنترول باب يمين امامي",
@@ -180,11 +207,13 @@ module.exports = [
       "فيوز رقم 14"
     ],
     "a": "فيوز كنترول باب يمين امامي (Right front door control unit) رقمه 14 - 25 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو كنترول باب يمين امامي فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_15",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز كنترول ESP احتياطي رقمه كام؟",
     "q_variants": [
       "فيوز كنترول ESP احتياطي",
@@ -193,11 +222,13 @@ module.exports = [
       "فيوز رقم 15"
     ],
     "a": "فيوز كنترول ESP احتياطي (ESP and BAS control unit) رقمه 15 - 25 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو كنترول ESP احتياطي فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_16",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز فيشة كشف الاعطال OBD و حساسات الركن رقمه كام؟",
     "q_variants": [
       "فيوز فيشة كشف الاعطال OBD و حساسات الركن",
@@ -206,11 +237,13 @@ module.exports = [
       "فيوز رقم 16"
     ],
     "a": "فيوز فيشة كشف الاعطال OBD و حساسات الركن (Data link connector / Parktronic) رقمه 16 - 10 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو فيشة كشف الاعطال OBD و حساسات الركن فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_21",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز ريلاي المارش رقمه كام؟",
     "q_variants": [
       "فيوز ريلاي المارش",
@@ -219,11 +252,13 @@ module.exports = [
       "فيوز رقم 21"
     ],
     "a": "فيوز ريلاي المارش (Starter relay) رقمه 21 - 30 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو ريلاي المارش فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_22",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز العدادات رقمه كام؟",
     "q_variants": [
       "فيوز العدادات",
@@ -232,11 +267,13 @@ module.exports = [
       "فيوز رقم 22"
     ],
     "a": "فيوز العدادات (Instrument cluster) رقمه 22 - 7.5 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو العدادات فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_23",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز سخان بخاخات المساحات رقمه كام؟",
     "q_variants": [
       "فيوز سخان بخاخات المساحات",
@@ -245,11 +282,13 @@ module.exports = [
       "فيوز رقم 23"
     ],
     "a": "فيوز سخان بخاخات المساحات (Washer nozzle heating / Fuel filter heating) رقمه 23 - 7.5/20 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو سخان بخاخات المساحات فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_24",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز كنترول الباور الكهرباء رقمه كام؟",
     "q_variants": [
       "فيوز كنترول الباور الكهرباء",
@@ -258,11 +297,13 @@ module.exports = [
       "فيوز رقم 24"
     ],
     "a": "فيوز كنترول الباور الكهرباء (Electric power steering control unit) رقمه 24 - 7.5 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو كنترول الباور الكهرباء فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_25",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز مفتاح الفرامل و ESP رقمه كام؟",
     "q_variants": [
       "فيوز مفتاح الفرامل و ESP",
@@ -271,11 +312,13 @@ module.exports = [
       "فيوز رقم 25"
     ],
     "a": "فيوز مفتاح الفرامل و ESP (Stop light switch / ESP) رقمه 25 - 7.5 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو مفتاح الفرامل و ESP فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_26",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز عصاية الفتيس الاوتوماتيك رقمه كام؟",
     "q_variants": [
       "فيوز عصاية الفتيس الاوتوماتيك",
@@ -284,11 +327,13 @@ module.exports = [
       "فيوز رقم 26"
     ],
     "a": "فيوز عصاية الفتيس الاوتوماتيك (Electronic selector lever module) رقمه 26 - 7.5 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو عصاية الفتيس الاوتوماتيك فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_27",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز كنترول الفتيس الـ CVT الاوتوماتيك - مهم جدا رقمه كام؟",
     "q_variants": [
       "فيوز كنترول الفتيس الـ CVT الاوتوماتيك - مهم جدا",
@@ -297,11 +342,13 @@ module.exports = [
       "فيوز رقم 27"
     ],
     "a": "فيوز كنترول الفتيس الـ CVT الاوتوماتيك - مهم جدا (CVT transmission control unit) رقمه 27 - 10 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو كنترول الفتيس الـ CVT الاوتوماتيك - مهم جدا فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_28",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز مفتاح النور الرئيسي رقمه كام؟",
     "q_variants": [
       "فيوز مفتاح النور الرئيسي",
@@ -310,11 +357,13 @@ module.exports = [
       "فيوز رقم 28"
     ],
     "a": "فيوز مفتاح النور الرئيسي (Rotary light switch) رقمه 28 - 5 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو مفتاح النور الرئيسي فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_29",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز كنترول SAM الرئيسي رقمه كام؟",
     "q_variants": [
       "فيوز كنترول SAM الرئيسي",
@@ -323,11 +372,13 @@ module.exports = [
       "فيوز رقم 29"
     ],
     "a": "فيوز كنترول SAM الرئيسي (SAM control unit) رقمه 29 - 30 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو كنترول SAM الرئيسي فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_30",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز ريلاي 87F رقمه كام؟",
     "q_variants": [
       "فيوز ريلاي 87F",
@@ -336,11 +387,13 @@ module.exports = [
       "فيوز رقم 30"
     ],
     "a": "فيوز ريلاي 87F (Circuit 87F relay) رقمه 30 - 25 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو ريلاي 87F فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_33",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز الكاسيت والشاشة رقمه كام؟",
     "q_variants": [
       "فيوز الكاسيت والشاشة",
@@ -349,11 +402,13 @@ module.exports = [
       "فيوز رقم 33"
     ],
     "a": "فيوز الكاسيت والشاشة (Radio / COMAND navigation) رقمه 33 - 15 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو الكاسيت والشاشة فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_34",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز باب خلفي شمال رقمه كام؟",
     "q_variants": [
       "فيوز باب خلفي شمال",
@@ -362,11 +417,13 @@ module.exports = [
       "فيوز رقم 34"
     ],
     "a": "فيوز باب خلفي شمال (Left rear door control unit) رقمه 34 - 25 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو باب خلفي شمال فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_35",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز باب خلفي يمين رقمه كام؟",
     "q_variants": [
       "فيوز باب خلفي يمين",
@@ -375,11 +432,13 @@ module.exports = [
       "فيوز رقم 35"
     ],
     "a": "فيوز باب خلفي يمين (Right rear door control unit) رقمه 35 - 25 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو باب خلفي يمين فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_38",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز الولاعة الامامية وشاحن الولاعة - فيوز الولاعة رقمه كام؟",
     "q_variants": [
       "فيوز الولاعة الامامية وشاحن الولاعة - فيوز الولاعة",
@@ -388,11 +447,13 @@ module.exports = [
       "فيوز رقم 38"
     ],
     "a": "فيوز الولاعة الامامية وشاحن الولاعة - فيوز الولاعة (Front cigar lighter with ashtray illumination) رقمه 38 - 25 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو الولاعة الامامية وشاحن الولاعة - فيوز الولاعة فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_39",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز موتور المساحات الامامية رقمه كام؟",
     "q_variants": [
       "فيوز موتور المساحات الامامية",
@@ -401,11 +462,13 @@ module.exports = [
       "فيوز رقم 39"
     ],
     "a": "فيوز موتور المساحات الامامية (Wiper motor) رقمه 39 - 25 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو موتور المساحات الامامية فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_41",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز مساحة الزجاج الخلفي رقمه كام؟",
     "q_variants": [
       "فيوز مساحة الزجاج الخلفي",
@@ -414,11 +477,13 @@ module.exports = [
       "فيوز رقم 41"
     ],
     "a": "فيوز مساحة الزجاج الخلفي (Liftgate wiper motor) رقمه 41 - 15 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو مساحة الزجاج الخلفي فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_46",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز جي ام الصوت الاصلي رقمه كام؟",
     "q_variants": [
       "فيوز جي ام الصوت الاصلي",
@@ -427,11 +492,13 @@ module.exports = [
       "فيوز رقم 46"
     ],
     "a": "فيوز جي ام الصوت الاصلي (Amplifier for sound system) رقمه 46 - 40 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو جي ام الصوت الاصلي فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_53",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز الولاعة الخلفية وفيشة الشنطة رقمه كام؟",
     "q_variants": [
       "فيوز الولاعة الخلفية وفيشة الشنطة",
@@ -440,11 +507,13 @@ module.exports = [
       "فيوز رقم 53"
     ],
     "a": "فيوز الولاعة الخلفية وفيشة الشنطة (Rear cigar lighter / Interior socket) رقمه 53 - 30 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو الولاعة الخلفية وفيشة الشنطة فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_54",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز مضخم الصوت والبيز رقمه كام؟",
     "q_variants": [
       "فيوز مضخم الصوت والبيز",
@@ -453,11 +522,13 @@ module.exports = [
       "فيوز رقم 54"
     ],
     "a": "فيوز مضخم الصوت والبيز (Amplifier for sound system / Bass module) رقمه 54 - 25 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو مضخم الصوت والبيز فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_60",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز كرسي السواق كهرباء رقمه كام؟",
     "q_variants": [
       "فيوز كرسي السواق كهرباء",
@@ -466,11 +537,13 @@ module.exports = [
       "فيوز رقم 60"
     ],
     "a": "فيوز كرسي السواق كهرباء (Driver seat connector block) رقمه 60 - 20 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو كرسي السواق كهرباء فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_61",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز كرسي الراكب كهرباء رقمه كام؟",
     "q_variants": [
       "فيوز كرسي الراكب كهرباء",
@@ -479,11 +552,13 @@ module.exports = [
       "فيوز رقم 61"
     ],
     "a": "فيوز كرسي الراكب كهرباء (Front passenger seat connector block) رقمه 61 - 20 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو كرسي الراكب كهرباء فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_64",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز طلمبة هوا ثانوية / سخانات الديزل رقمه كام؟",
     "q_variants": [
       "فيوز طلمبة هوا ثانوية / سخانات الديزل",
@@ -492,11 +567,13 @@ module.exports = [
       "فيوز رقم 64"
     ],
     "a": "فيوز طلمبة هوا ثانوية / سخانات الديزل (Air pump relay / Glow time output) رقمه 64 - 40/80 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو طلمبة هوا ثانوية / سخانات الديزل فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_65",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز فيوز عمومي للباور الكهرباء - 80 امبير رقمه كام؟",
     "q_variants": [
       "فيوز فيوز عمومي للباور الكهرباء - 80 امبير",
@@ -505,11 +582,13 @@ module.exports = [
       "فيوز رقم 65"
     ],
     "a": "فيوز فيوز عمومي للباور الكهرباء - 80 امبير (Electric power steering control unit) رقمه 65 - 80 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو فيوز عمومي للباور الكهرباء - 80 امبير فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_66",
     "category": "فيوزات",
+    "group": "electrical",
     "q": "فيوز فيوز عمومي لـ SAM رقمه كام؟",
     "q_variants": [
       "فيوز فيوز عمومي لـ SAM",
@@ -518,11 +597,13 @@ module.exports = [
       "فيوز رقم 66"
     ],
     "a": "فيوز فيوز عمومي لـ SAM (SAM control unit main) رقمه 66 - 60 امبير - مكانه في علبة الفيوزات الداخلية تحت ارضية الكرسي الامامي يمين. فكه وشيك عليه لو فيوز عمومي لـ SAM فصل عندك.",
-    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/"
+    "source": "https://fuse-box.info/mercedes-benz/mercedes-benz-b-class-w245-2006-2011-fuses-and-relay/",
+    "source_lang": "en"
   },
   {
     "id": "fuse_cigar_lighter",
     "category": "فيوزات مشهورة",
+    "group": "electrical",
     "q": "فيوز الولاعة والشاحن فين؟",
     "q_variants": [
       "الولاعة مش شغالة",
@@ -542,6 +623,7 @@ module.exports = [
   {
     "id": "fuse_cvt",
     "category": "فيوزات مشهورة",
+    "group": "electrical",
     "q": "فيوز الفتيس CVT فين؟ العربية مش بتنقل",
     "q_variants": [
       "فيوز الفتيس",
@@ -560,7 +642,11 @@ module.exports = [
   {
     "id": "cvt_common_failure",
     "category": "فتيس CVT",
+    "group": "transmission",
+    "common": true,
     "q": "الفتيس الـ CVT بينتش وبيأخر والعربية مش بتسحب",
+    "title_ar": "الفتيس الـ CVT بينتش",
+    "title_en": "CVT judder and limp mode",
     "q_variants": [
       "CVT transmission playing up",
       "العربية بتنتش في الطلعة",
@@ -568,7 +654,7 @@ module.exports = [
       "Transmission Visit Workshop",
       "الفتيس داخل limp mode"
     ],
-    "a": "مشكلة مشهورة جدا في W245: السبب الاساسي هو تآكل في سير الـ CVT الداخلي بيطلع رايش معدن، والرايش ده بيتجمع على قطع مغناطيسية في بوردة الكنترول (Valve Body + Circuit Board) وبيعمل قفلة. الاعراض: تدوس بنزين مفيش حركة 5 ثواني وبعدين نتشة وتمشي بطيء، رسالة Transmission Visit Workshop، العربية تدخل Safe Mode. الحل المؤقت: تمسح العطل بـ OBD2 dongle بيرجع طبيعي كام يوم. الحل النهائي: تغيير Valve Body والبوردة كاملة، التوكيل بيقول غير فتيس كامل لكن برا بتتصلح البوردة بـ . كود الاعطال: P0793 - Secondary RPM Sensor, P0896 - Step Down Ratio, P0722 - Output RPM Sensor.",
+    "a": "مشكلة مشهورة جدا في W245: السبب الاساسي هو تآكل في سير الـ CVT الداخلي بيطلع رايش معدن، والرايش ده بيتجمع على قطع مغناطيسية في بوردة الكنترول (Valve Body + Circuit Board) وبيعمل قفلة. الاعراض: تدوس بنزين مفيش حركة 5 ثواني وبعدين نتشة وتمشي بطيء، رسالة Transmission Visit Workshop، العربية تدخل Safe Mode. الحل المؤقت: تمسح العطل بـ OBD2 dongle بيرجع طبيعي كام يوم. الحل النهائي: تغيير Valve Body والبوردة كاملة، التوكيل بيقول غير فتيس كامل، لكن برا بتتصلح البوردة. كود الاعطال: P0793 - Secondary RPM Sensor, P0896 - Step Down Ratio, P0722 - Output RPM Sensor.",
     "severity": "HIGH",
     "aliases": [
       "نتشة",
@@ -591,11 +677,23 @@ module.exports = [
       "P0722",
       "P0730"
     ],
-    "source": "https://kicktyres.com/inspections/mercedes-benz/b-class/autotronic-cvt-722-8-shudder-jerking-and-failure-w245"
+    "source": "https://kicktyres.com/inspections/mercedes-benz/b-class/autotronic-cvt-722-8-shudder-jerking-and-failure-w245",
+    "source_lang": "en",
+    "source_alt": [
+      {
+        "url": "https://mbclub.ru/threads/w245-cvt-korobka-proskal-zyvayet-remen.119918/",
+        "lang": "ru"
+      },
+      {
+        "url": "https://www.acikkaput.com/tr/analiz/mercedes-benz/b-class-b-150-160-170-200-turbo-w245",
+        "lang": "tr"
+      }
+    ]
   },
   {
     "id": "cvt_secondary_rpm_sensor",
     "category": "فتيس CVT - اكواد",
+    "group": "transmission",
     "q": "كود P0793 و P0896 في W245",
     "q_variants": [
       "P0793 Secondary RPM Sensor",
@@ -620,6 +718,7 @@ module.exports = [
   {
     "id": "cvt_recall",
     "category": "فتيس CVT - استدعاء",
+    "group": "transmission",
     "q": "هل في استدعاء للفتيس CVT W245؟",
     "q_variants": [],
     "a": "ايوه في استدعاء واحد في كندا رقم 2012114 بتاريخ 2012/04/02 لـ 37 عربية موديل 2011 فقط: سير الـ CVT الداخلي ممكن يتقطع ويعمل فقدان كامل للحركة. لكن المشكلة الاكبر (Valve Body) مفيش عليها استدعاء رسمي لحد دلوقتي، والمنتدى بينصح تقدم شكوى في Transport Canada عشان يضغطوا على مرسيدس تعمل استدعاء.",
@@ -629,12 +728,17 @@ module.exports = [
       "recall",
       "CVT"
     ],
-    "source": "https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/PCDB-BDPP/fc-cp.aspx?lang=eng"
+    "source": "https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/PCDB-BDPP/fc-cp.aspx?lang=eng",
+    "source_lang": "en"
   },
   {
     "id": "cvt_oil_and_maintenance",
     "category": "فتيس CVT - صيانة",
+    "group": "transmission",
+    "common": true,
     "q": "زيت الفتيس CVT بيتغير كل كام؟",
+    "title_ar": "زيت الفتيس الـ CVT",
+    "title_en": "CVT fluid service",
     "q_variants": [
       "زيت فتيس W245",
       "CVT oil change interval",
@@ -650,12 +754,23 @@ module.exports = [
       "صيانة الفتيس",
       "oil change"
     ],
-    "source": "https://www.autohints.com/mercedes-benz-om-640941-2l-140hp-inline-4-cylinder-engine-9160"
+    "source": "https://www.autohints.com/mercedes-benz-om-640941-2l-140hp-inline-4-cylinder-engine-9160",
+    "source_lang": "en",
+    "source_alt": [
+      {
+        "url": "https://www.drive2.ru/l/519572021756035107/",
+        "lang": "ru"
+      }
+    ]
   },
   {
     "id": "esp_b_visit_workshop",
     "category": "ESP و BAS",
+    "group": "electrical",
+    "common": true,
     "q": "رسالة ESP Visit Workshop بتظهر",
+    "title_ar": "رسالة ESP / BAS",
+    "title_en": "ESP / BAS warning",
     "q_variants": [],
     "a": "رسالة ESP / BAS Visit Workshop في W245 غالبا سببها حساس فرامل (Stop light switch) فيوز رقم 1 او 25 (7.5A)، او كنترول ESP نفسه فيوز 9 (40A) و 15 (25A). شيك على الفيوزات الاول، بعدين اكشف بالجهاز. لو معاها لمبة ABS يبقى حساس عجلة.",
     "severity": "MEDIUM",
@@ -668,11 +783,13 @@ module.exports = [
       "traction",
       "ثبات"
     ],
-    "source": "https://www.mercedesmedic.com/bas-esp-abs-mercedes-benz/"
+    "source": "https://www.mercedesmedic.com/bas-esp-abs-mercedes-benz/",
+    "source_lang": "en"
   },
   {
     "id": "rust_door_bottom",
     "category": "بارومة وصدأ",
+    "group": "body",
     "q": "في بارومة تحت كاوتش الباب",
     "q_variants": [
       "صدأ اسفل الباب",
@@ -689,12 +806,17 @@ module.exports = [
       "door",
       "corrosion"
     ],
-    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245"
+    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245",
+    "source_lang": "en"
   },
   {
     "id": "rust_wheel_arch",
     "category": "بارومة وصدأ",
+    "group": "body",
+    "common": true,
     "q": "صدأ في داير الرفرف الخلفي",
+    "title_ar": "بارومة الرفرف",
+    "title_en": "Wheel arch rust",
     "q_variants": [],
     "a": "داير الرفرف الخلفي والامامي من اماكن الصدأ في W245 بسبب تراكم طين. لازم غسيل بطانة الرفرف كل شتاء ورش شمع.",
     "severity": "LOW",
@@ -706,12 +828,17 @@ module.exports = [
       "arch",
       "corrosion"
     ],
-    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245"
+    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245",
+    "source_lang": "en"
   },
   {
     "id": "ac_evaporator_leak",
     "category": "تكييف",
+    "group": "comfort",
+    "common": true,
     "q": "التكييف بيهرب فريون وبيسرب زيت جوه العربية",
+    "title_ar": "تسريب ثلاجة التكييف",
+    "title_en": "Evaporator leak",
     "q_variants": [
       "ثلاجة التكييف W245",
       "AC evaporator leak W245",
@@ -729,11 +856,13 @@ module.exports = [
       "refrigerant",
       "leak"
     ],
-    "source": "https://lemon-manuals.la/Mercedes%20Benz/2006/B200%20266.980%2C%20Standard/Repair%20and%20Diagnosis/Heating%2C%20Ventilation%20%26%20A%2FC%20%28HVAC%29/HVAC%20Control%20Systems/Climate%20Control%20-%20245%20Chassis/Testing%20%26%20Repair/Check%20evaporator%20for%20leaks%20-%20AR83.30-P-5550Q/"
+    "source": "https://lemon-manuals.la/Mercedes%20Benz/2006/B200%20266.980%2C%20Standard/Repair%20and%20Diagnosis/Heating%2C%20Ventilation%20%26%20A%2FC%20%28HVAC%29/HVAC%20Control%20Systems/Climate%20Control%20-%20245%20Chassis/Testing%20%26%20Repair/Check%20evaporator%20for%20leaks%20-%20AR83.30-P-5550Q/",
+    "source_lang": "en"
   },
   {
     "id": "ac_condenser_stone",
     "category": "تكييف",
+    "group": "comfort",
     "q": "التكييف فصل مرة واحدة بعد سفر",
     "q_variants": [],
     "a": "سربنتينة التكييف الامامية (Condenser) في W245 مكشوفة خلف الشبكة واي زلطة تخرمها. التوكيل يشخصها stone damage. الحل تغيير السربنتينة ويفضل تركيب شبكة حماية سلك امامها.",
@@ -746,11 +875,13 @@ module.exports = [
       "leak",
       "stone"
     ],
-    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245"
+    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245",
+    "source_lang": "en"
   },
   {
     "id": "ac_compressor_clutch",
     "category": "تكييف",
+    "group": "comfort",
     "q": "كمبريسور التكييف مش بيلقط",
     "q_variants": [],
     "a": "كلاتش كمبريسور التكييف المغناطيسي بيبوظ في W245. الاعراض: تبريد متقطع، صوت خشونة. الحل تغيير الكلاتش فقط لو الكباس سليم ، كباس كامل 7000-10000."
@@ -758,7 +889,11 @@ module.exports = [
   {
     "id": "sam_water_ingress",
     "category": "كهرباء SAM",
+    "group": "electrical",
+    "common": true,
     "q": "البطارية بتنام كل يومين",
+    "title_ar": "البطارية بتفضى بسرعة",
+    "title_en": "Battery drain",
     "q_variants": [
       "battery drain W245",
       "تهريب كهرباء",
@@ -780,6 +915,7 @@ module.exports = [
   {
     "id": "uhi_phone_module_drain",
     "category": "كهرباء",
+    "group": "electrical",
     "q": "وحدة البلوتوث تحت الكرسي بتسخن وبتفضي البطارية",
     "q_variants": [],
     "a": "وحدة الهاتف UHI / بلوتوث تحت كرسي الراكب في W245 بتبوظ من مياه التكييف وتعمل تهريب بطارية. الحل فصلها او تغييرها.",
@@ -796,6 +932,7 @@ module.exports = [
   {
     "id": "no_communication_sam",
     "category": "كهرباء",
+    "group": "electrical",
     "q": "كشف الاعطال بيقول No Communication with SAM",
     "q_variants": [],
     "a": "ده معناه SAM فاصل او فيشته مهزوزة او فيوز 29 (30A) او 66 (60A) ضارب. شيك على الفيوزات ونضف الفيشة."
@@ -803,13 +940,17 @@ module.exports = [
   {
     "id": "cv_outer_click",
     "category": "عفشة وكبالن",
+    "group": "transmission",
+    "common": true,
     "q": "طقطقة في الملفات مع لف الدركسيون",
+    "title_ar": "طقطقة الكوبلن في الملفات",
+    "title_en": "CV joint clicking",
     "q_variants": [
       "كوبلن بيطقطق",
       "clicking when turning W245",
       "طقطقة كوبلن خارجي"
     ],
-    "a": "كاوتشة الكوبلن الخارجي اتقطعت ودخل تراب والشحم نشف. الاعراض: طقطقة متكررة مع لف الدركسيون على الاخر. الحل: لو لسه بدري غير الكاوتشة وشحم ، لو بيطقطق جامد غير راس كوبلن GKN بـ للجنب.",
+    "a": "كاوتشة الكوبلن الخارجي اتقطعت ودخل تراب والشحم نشف. الاعراض: طقطقة متكررة مع لف الدركسيون على الاخر. الحل: لو لسه بدري غير الكاوتشة وشحم ، لو بيطقطق جامد غير راس كوبلن GKN للجنب.",
     "severity": "MEDIUM",
     "aliases": [
       "كوبلن",
@@ -818,11 +959,14 @@ module.exports = [
       "cv joint",
       "clicking",
       "بتطقطق"
-    ]
+    ],
+    "source": "https://www.acikkaput.com/tr/analiz/mercedes-benz/b-class-b-150-160-170-200-turbo-w245",
+    "source_lang": "tr"
   },
   {
     "id": "cv_inner_vibration",
     "category": "عفشة وكبالن",
+    "group": "transmission",
     "q": "رجة واهتزاز على سرعة 50-80",
     "q_variants": [
       "اهتزاز في الطلعة",
@@ -842,6 +986,7 @@ module.exports = [
   {
     "id": "front_shock_spring",
     "category": "عفشة",
+    "group": "suspension",
     "q": "دبة في المطبات قدام",
     "q_variants": [],
     "a": "بطاحات ومساعدين امامي وبيض مقصات مشهورة في W245. شيك على جلب المقصات والشدادات.",
@@ -855,12 +1000,17 @@ module.exports = [
       "strut",
       "front"
     ],
-    "source": "https://www.benzworld.org/threads/w245-anti-roll-bar-bushes.1702034/"
+    "source": "https://www.benzworld.org/threads/w245-anti-roll-bar-bushes.1702034/",
+    "source_lang": "en"
   },
   {
     "id": "thermostat_housing_leak",
     "category": "حرارة وموتور",
+    "group": "engine",
+    "common": true,
     "q": "المياه بتنقص ومفيش تسريب ظاهر والحرارة مش بتسخن",
+    "title_ar": "تسريب الثرموستات",
+    "title_en": "Thermostat housing leak",
     "q_variants": [
       "thermostat housing leak W245",
       "نقص مياه",
@@ -876,11 +1026,13 @@ module.exports = [
       "حرارة",
       "thermostat",
       "coolant"
-    ]
+    ],
+    "link_code": "P0128"
   },
   {
     "id": "water_pump_coolant_leak",
     "category": "حرارة وموتور",
+    "group": "engine",
     "q": "حرارة بتعلى في الزحمة وبقع مياه خضرا تحت العربية",
     "q_variants": [],
     "a": "قربة المياه بتشرخ (عيب بلاستيك مرسيدس)، طلمبة المياه بليتها تبوظ، خراطيم نشفت. الاعراض: حرارة في الزحمة، بقع خضرا، صوت ونة. الحل: قربة ، طلمبة مياه 5000-8500 + مصنعية 1500، رادياتير 3000-6000. الوقاية: فحص مستوى الكولانت اسبوعيا.",
@@ -898,6 +1050,7 @@ module.exports = [
   {
     "id": "fuel_pump_relay",
     "category": "موتور",
+    "group": "engine",
     "q": "العربية بتغيب في الدوارة وبتقطع",
     "q_variants": [],
     "a": "ريلاي طلمبة البنزين فيوز 7 (25A) او الطلمبة نفسها. شيك على الفيوز والريلاي K تحت الكرسي."
@@ -905,6 +1058,7 @@ module.exports = [
   {
     "id": "cvt_cold_solder_de_fix",
     "category": "فتيس CVT - حل الماني رخيص",
+    "group": "transmission",
     "q": "تصليح بوردة فتيس CVT لحام بارد - حل الماني رخيص",
     "q_variants": [
       "Getriebe Werkstatt aufsuchen رخيص",
@@ -923,9 +1077,10 @@ module.exports = [
   {
     "id": "cvt_sensor_solder_diy_pl",
     "category": "فتيس CVT - حل بولندي DIY",
+    "group": "transmission",
     "q": "تغيير حساسين الفتيس Y3/9b4 و Y3/9b5 لحام",
     "q_variants": [],
-    "a": "منتدى بولندي وروسي: الحساسين نفسهم بيتكسروا، تشتري حساسين جديدين Y3/9b4 Secondary و Y3/9b5 Output وتلحمهم على البوردة القديمة بدل تغيير البوردة كاملة. الحساسين بـ . محتاج فني الكترونيات شاطر يلحمهم. ده حل DIY ارخص من .",
+    "a": "منتدى بولندي وروسي: الحساسين نفسهم بيتكسروا، تشتري حساسين جديدين Y3/9b4 Secondary و Y3/9b5 Output وتلحمهم على البوردة القديمة بدل تغيير البوردة كاملة. اللحام محتاج فني الكترونيات شاطر. ده حل DIY أرخص من تغيير الوحدة كاملة.",
     "severity": "LOW",
     "aliases": [
       "حساس فتيس",
@@ -937,6 +1092,7 @@ module.exports = [
   {
     "id": "ac_sealant_de_fix",
     "category": "تكييف - حل الماني رخيص بدون فك طابلوه",
+    "group": "comfort",
     "q": "التكييف بيهرب فريون ومش لاقي التسريب - حل بدون فك طابلوه",
     "q_variants": [],
     "a": "الحيلة الالمانية: ثلاجة W245 بتهرب 775 جرام فريون كل 4-5 شهور والـ UV مش بيكشفها لانها جوه الطابلوه وبتنزل مع مياه الفايظ. بدل فك طابلوه ، استخدم مادة ERRECOM Extreme Ultra ( ) بتسد ثقوب 0.3mm في المعدن والمطاط. بتتفاعل مع الرطوبة مكان التسريب فقط وتعمل Patch. اعضاء Motor-Talk: 'Funktionieren tut das Dichtmittel sehr gut! Habe ich schon alles mögliche wieder dicht bekommen und die sind noch viele Jahre gelaufen'. كشف التسريب الصح بالماني: استخدم نيتروجين + هيدروجين 95%/5% مع جهاز Schnüffler بدل UV. تكلفة المادة مع الشحن مقابل فك طابلوه.",
@@ -951,7 +1107,11 @@ module.exports = [
   {
     "id": "engine_timing_chain_rattle",
     "category": "محرك M266 - كاتينة",
+    "group": "engine",
+    "common": true,
     "q": "صوت خشخشة اول ما ادور الصبح بتروح بعد ثانيتين",
+    "title_ar": "خشخشة الكاتينة على البارد",
+    "title_en": "Timing chain rattle on cold start",
     "q_variants": [
       "جنزير الكاتينة W245",
       "M266 timing chain rattle",
@@ -977,11 +1137,13 @@ module.exports = [
     "parts": {
       "no": "A2660520216"
     },
-    "source": "https://www.autodoc.co.uk/info/mercedes-b-class-problems"
+    "source": "https://www.autodoc.co.uk/info/mercedes-b-class-problems",
+    "source_lang": "en"
   },
   {
     "id": "engine_oil_consumption",
     "category": "محرك M266",
+    "group": "engine",
     "q": "الموتور بياكل زيت",
     "q_variants": [],
     "a": "M266 بياكل زيت بعد 120 الف بسبب جلد صباب ناشف وشنبر. شيك بلف التبخير PCV، لو مسدود يزود اكل الزيت. الحل طقم شنبر وجلد صباب او موتور استيراد .",
@@ -996,11 +1158,13 @@ module.exports = [
       "smoke",
       "نقص زيت"
     ],
-    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245"
+    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245",
+    "source_lang": "en"
   },
   {
     "id": "catalytic_p0420_clogged",
     "category": "علبة البيئة",
+    "group": "engine",
     "q": "كود P0420 وضعف سحب والعربية مكتومة",
     "q_variants": [
       "علبة البيئة مسدودة W245",
@@ -1027,7 +1191,11 @@ module.exports = [
   {
     "id": "sensor_crank_p0335",
     "category": "حساسات - كرنك",
+    "group": "engine",
+    "common": true,
     "q": "العربية بتغيب دوارة وبتفصل فجأة وهي ماشية",
+    "title_ar": "حساس الكرنك",
+    "title_en": "Crankshaft sensor",
     "q_variants": [
       "حساس الكرنك W245",
       "P0335 crankshaft sensor",
@@ -1057,6 +1225,7 @@ module.exports = [
   {
     "id": "sensor_cam_p0340",
     "category": "حساسات - كامة",
+    "group": "engine",
     "q": "لفة مارش طويلة وخمول خشن ومش بتعدي 3000 لفة",
     "q_variants": [],
     "a": "حساس الكامة P0340/P0341 - في W245 فيه 2 Inlet و Outlet. الاعراض: مارش طويل، خمول خشن، يدخل Notlauf مش بيعدي 3000 RPM. السبب زيت وسخ او سلك مقطوع. الحل تغيير الحساس وتنظيف الفيشة.",
@@ -1072,6 +1241,7 @@ module.exports = [
   {
     "id": "sensor_oxygen_p0130",
     "category": "حساسات - شكمان",
+    "group": "engine",
     "q": "استهلاك بنزين عالي وريحة بنزين ني",
     "q_variants": [],
     "a": "حساس الشكمان الامامي (O2) لو بايظ يدي قراءة غلط ويزود بنزين. كود P0130/P0136. شيك على الفيشة والضفيرة، لو بايظ غيره Bosch."
@@ -1079,7 +1249,11 @@ module.exports = [
   {
     "id": "rear_subframe_rust",
     "category": "قنطرة خلفية - بارومة",
+    "group": "suspension",
+    "common": true,
     "q": "بارومة في القنطرة الخلفية W245",
+    "title_ar": "بارومة القنطرة الخلفية",
+    "title_en": "Rear subframe corrosion",
     "q_variants": [
       "Hinterachsträger Rost W245",
       "rear subframe rust W245",
@@ -1102,6 +1276,7 @@ module.exports = [
   {
     "id": "rear_subframe_symptoms",
     "category": "قنطرة خلفية - اعراض",
+    "group": "suspension",
     "q": "دبدبة ورا وبتعوم من ورا مع الفرامل",
     "q_variants": [],
     "a": "اعراض كسر او تآكل قواعد المقصات في القنطرة الخلفية: دبدبة وطقة ورا كأن الشنطة فيها حاجة بتخبط، تعويم وعدم ثبات والعربية بترمي يمين/شمال مع الفرملة الجامدة fishtailing، عجلة خلفية قالبة لجوه Negative Camber وفاتحة لبره، طقطقة مع الطلعة والفرملة. لو الاعراض دي موجودة وقف العربية فورا القنطرة ممكن تتكسر.",
@@ -1117,6 +1292,7 @@ module.exports = [
   {
     "id": "rear_trailing_arm_bushing_dongle_realistic",
     "category": "عفشة خلفية - جلبة الدونجل",
+    "group": "suspension",
     "q": "جلبة الدونجل الخلفية بايظة اغير جلبة ولا دونجل كامل؟",
     "q_variants": [
       "دبدبة ورا في المطبات",
@@ -1137,11 +1313,13 @@ module.exports = [
     ],
     "critical_tip": "لازم الربط والعربية محملة - لو مرفوعة المسمار هيتكسر في اسبوع",
     "torque_spec": "70 Nm + 90° under load - must be torqued at ride height",
-    "source": "PeachParts forum: Failure to torque at ride height will result in early trailing arm bushing failure"
+    "source": "https://www.forum-mercedes.com/topic-83101-probleme-avec-le-bras-d-essieu-arriere-mercedes-w245.html",
+    "source_lang": "fr"
   },
   {
     "id": "cluster_lcd_fading_realistic",
     "category": "عدادات - شاشة العداد",
+    "group": "electrical",
     "q": "شاشة العداد اللي في النص باهتة ومش باينة في الحر",
     "q_variants": [
       "عداد W245 الشاشة باهتة",
@@ -1149,7 +1327,7 @@ module.exports = [
       "شاشة العداد مش شغالة",
       "instrument cluster display W169 W245 repair"
     ],
-    "a": "اشهر عيب في عداد W245/W169: الشاشة اللي في النص (اللي بتكتب الحرارة والكيلومتر) بتبقى باهتة في الحر وبعدين تسود خالص وتبقى بيضا فاضية. السبب الشاشة نفسها نوعها تعبان وبتتأثر بالحرارة - بتبدأ في الصيف وتفضل لحد ما تبقى دائمة. امتى تصلح وامتى تغير عداد كامل؟ 1- لو الشاشة بس باهتة والعدادات والمؤشرات شغالة: تصلح الشاشة بس - اوعى حد يقولك غير عداد كامل بـ . الحل الواقعي في مصر:\n- الشاشة اسمها Minitools SEPDISP08-7V (فيه 7V و 8V لازم تظبطها) - بتتباع على AliExpress بـ ، وفي اقرب مركز صيانة متخصص مرسيدس عند بتوع قطع غيار العدادات بـ .\n- التصليح في اقرب مركز صيانة متخصص مرسيدس عند بتوع العدادات (اسأل على 'تصليح شاشة عداد A-Class/B-Class') مصنعية وبيغيرهالك في نص ساعة. التكلفة الكلية .\n- لو هتعملها بنفسك: فك العداد بخطافين رفيعين من الجنبين (زي مفك رفيع)، فك الفيشة، فك 6 مسامير توركس، غير الشاشة ونضف الكابل الفلات، وركب. فيه فيديو على يوتيوب 'W245 instrument cluster display replacement' شارحها خطوة بخطوة. 2- لو العداد كله فاصل ولا لمبة بتنور: شيك على فيوز رقم 3 (7.5A) و 22 (7.5A) في العلبة تحت رجل الراكب، وبعدين فيوز SAM 29 و 66. لو الفيوزات سليمة يبقى SAM او العداد نفسه. 3- لو العداد بيخرف (مؤشرات بترقص، لمبات بترعش): ده لحام بارد في البوردة - بيتفك ويتلحم في اقرب مركز صيانة متخصص مرسيدس بـ . نصايح ذكية وانت بتغير الشاشة:\n- افصل البطارية السالب و استنى 15 دقيقة قبل ما تفك العداد عشان الايرباج\n- متفتحش كونتاك والعداد مفكوك - هيسجل عطل ايرباج وهتحتاج جهاز يمسحه\n- متلمسش البوردة بايدك فيها شحنة - البس جوانتي\n- صور الكيلومتر قبل الفك\n- لو هتجيب عداد استيراد لازم يكون نفس الموديل ونفس البنزين/ديزل ونفس الاوتوماتيك/مانيوال، ولازم تنقل الكيلومتر القديم بالجهاز (Star Diagnosis) عند حد متخصص - متسيبش الكيلومتر مختلف هتعمل مشكلة في الفحص",
+    "a": "اشهر عيب في عداد W245/W169: الشاشة اللي في النص (اللي بتكتب الحرارة والكيلومتر) بتبقى باهتة في الحر وبعدين تسود خالص وتبقى بيضا فاضية. السبب الشاشة نفسها نوعها تعبان وبتتأثر بالحرارة - بتبدأ في الصيف وتفضل لحد ما تبقى دائمة. امتى تصلح وامتى تغير عداد كامل؟ 1- لو الشاشة بس باهتة والعدادات والمؤشرات شغالة: تصلح الشاشة بس - اوعى حد يقولك غير عداد كامل. الحل الواقعي في مصر:\n- الشاشة اسمها Minitools SEPDISP08-7V (فيه 7V و 8V لازم تظبطها) - بتتباع على AliExpress، وفي مراكز صيانة متخصصة في مرسيدس عند بتوع قطع غيار العدادات.\n- التصليح في اقرب مركز صيانة متخصص مرسيدس عند بتوع العدادات (اسأل على 'تصليح شاشة عداد A-Class/B-Class') مصنعية وبيغيرهالك في نص ساعة.\n- لو هتعملها بنفسك: فك العداد بخطافين رفيعين من الجنبين (زي مفك رفيع)، فك الفيشة، فك 6 مسامير توركس، غير الشاشة ونضف الكابل الفلات، وركب. فيه فيديو على يوتيوب 'W245 instrument cluster display replacement' شارحها خطوة بخطوة. 2- لو العداد كله فاصل ولا لمبة بتنور: شيك على فيوز رقم 3 (7.5A) و 22 (7.5A) في العلبة تحت رجل الراكب، وبعدين فيوز SAM 29 و 66. لو الفيوزات سليمة يبقى SAM او العداد نفسه. 3- لو العداد بيخرف (مؤشرات بترقص، لمبات بترعش): ده لحام بارد في البوردة - بيتفك ويتلحم في اقرب مركز صيانة متخصص مرسيدس. نصايح ذكية وانت بتغير الشاشة:\n- افصل البطارية السالب و استنى 15 دقيقة قبل ما تفك العداد عشان الايرباج\n- متفتحش كونتاك والعداد مفكوك - هيسجل عطل ايرباج وهتحتاج جهاز يمسحه\n- متلمسش البوردة بايدك فيها شحنة - البس جوانتي\n- صور الكيلومتر قبل الفك\n- لو هتجيب عداد استيراد لازم يكون نفس الموديل ونفس البنزين/ديزل ونفس الاوتوماتيك/مانيوال، ولازم تنقل الكيلومتر القديم بالجهاز (Star Diagnosis) عند حد متخصص - متسيبش الكيلومتر مختلف هتعمل مشكلة في الفحص",
     "severity": "LOW",
     "aliases": [
       "شاشة العداد",
@@ -1165,6 +1343,7 @@ module.exports = [
   {
     "id": "comand_screen_black_realistic",
     "category": "شاشة الكاسيت COMAND",
+    "group": "electrical",
     "q": "شاشة الكاسيت سودة ومفيش صوت",
     "q_variants": [
       "COMAND black screen W245",
@@ -1185,7 +1364,11 @@ module.exports = [
   {
     "id": "srs_seat_occupancy_b48",
     "category": "ايرباج و SRS - حساس الكرسي",
+    "group": "body",
+    "common": true,
     "q": "لمبة الايرباج SRS منورة على طول",
+    "title_ar": "لمبة الإيرباج (حساس الكرسي)",
+    "title_en": "SRS light (seat sensor)",
     "q_variants": [
       "لمبة SRS شغالة W245",
       "كود B48 حساس مقعد الراكب",
@@ -1215,6 +1398,7 @@ module.exports = [
   {
     "id": "srs_side_airbag_clock_spring",
     "category": "ايرباج و SRS - شريط الطارة والجانبي",
+    "group": "body",
     "q": "لمبة ايرباج مع لف الطارة او مع فتح الباب",
     "q_variants": [],
     "a": "اكواد 9223 / 9243 / 900B مقاومة عالية في دائرة الايرباج الجانبي او شريط الطارة Clock Spring. الاعراض: لمبة SRS تنور مع لف الطارة للاخر، او مع فتح وقفل الباب، كلاكس بيفصل احيانا، مثبت سرعة بيفصل. السبب: شريط الطارة بيتقطع من كتر اللف، او ضفيرة تحت الكرسي او في قائم الباب فيها سلك مكسور. الحل: فحص مقاومة الدائرة بجهاز Star - لو شريط الطارة هو السبب يتغير كامل. افضل نوع اصلي Mercedes او Valeo / Bosch. نصيحة: لما تغير شريط الطارة لازم الطارة تكون في النص بالظبط والعجل عدل، ولو اتركب لفة زيادة هيتقطع تاني اول ما تلف للاخر. توجه لاقرب مركز صيانة متخصص مرسيدس.",
@@ -1239,6 +1423,7 @@ module.exports = [
   {
     "id": "radio_most_no_sound",
     "category": "راديو وصوت - MOST",
+    "group": "electrical",
     "q": "الكاسيت شغال بس مفيش صوت خالص",
     "q_variants": [
       "MOST ring open circuit W245",
@@ -1265,7 +1450,11 @@ module.exports = [
   {
     "id": "wiring_door_harness_break",
     "category": "ضفاير - باب",
+    "group": "body",
+    "common": true,
     "q": "زجاج باب بيعلق وسنتر باب واحد مش شغال",
+    "title_ar": "ضفيرة الباب",
+    "title_en": "Door wiring harness",
     "q_variants": [
       "Kabelbruch Tür W245",
       "ضفيرة باب مقطوعة",
@@ -1299,6 +1488,7 @@ module.exports = [
   {
     "id": "wiring_tailgate_harness",
     "category": "ضفاير - شنطة خلفية",
+    "group": "body",
     "q": "نور النمرة والمساحات الخلفية بتعلق مع فتح الشنطة",
     "q_variants": [],
     "a": "ضفيرة الشنطة الخلفية في المفصلة بتتكسر بنفس فكرة ضفيرة الباب. الاعراض: نور النمرة بيفصل، مساحة خلفية بتعلق، سنتر الشنطة مش شغال، لمبة الشنطة مفتوحة بتنور متقطع. الحل نفس طريقة ضفيرة الباب: وصلة اصلاح بسلك سيليكون مرن خارج منطقة الانثناء، ولو الضفيرة ناشفة تتغير كاملة. توجه لاقرب مركز صيانة متخصص مرسيدس.",
@@ -1321,6 +1511,7 @@ module.exports = [
   {
     "id": "door_control_unit_n69",
     "category": "ابواب - كنترول باب",
+    "group": "body",
     "q": "زجاج باب واحد مش شغال والسنتر والمراية فاصلة",
     "q_variants": [
       "DCM failure W245",
@@ -1359,7 +1550,11 @@ module.exports = [
   {
     "id": "window_regulator_pulley",
     "category": "ابواب - ماكينة زجاج",
+    "group": "body",
+    "common": true,
     "q": "صوت طحن في الباب والزجاج بيميل وبيقع جوه",
+    "title_ar": "ماكينة الزجاج",
+    "title_en": "Window regulator",
     "q_variants": [],
     "a": "ماكينة رفع الزجاج في W245 البكرة البلاستيك البيضا بتتكسر مع الحرارة. الاعراض: صوت طحن وطقطقة جوه الباب والزجاج ثابت، الزجاج بيميل على جنب وينزل بصعوبة ثم يقع جوه الباب. السبب بكرة وسلك الماكينة. امتى تصلح وامتى تغير؟ لو البكرة بس مكسورة ممكن طقم اصلاح بكرة وسلك، لو السكة معوجة او الموتور ضعيف غير ماكينة كاملة. نصيحة: وانت بتركب شحم السكة بشحم سيليكون مش شحم عادي، وظبط الزجاج في المجرة قبل الربط. افضل الانواع: اصلي مرسيدس او Brose / Valeo / Magneti Marelli.",
     "severity": "MEDIUM",
@@ -1386,6 +1581,7 @@ module.exports = [
   {
     "id": "door_switch_panel_a1698206410",
     "category": "لوحة تحكم الابواب",
+    "group": "body",
     "q": "زرار الزجاج شغال في اتجاه واحد او لازم تدوس جامد",
     "q_variants": [
       "مفتاح زجاج باب السائق بيعلق",
@@ -1417,7 +1613,11 @@ module.exports = [
   {
     "id": "ezs_no_turn_cold",
     "category": "كونتاكت EZS/EIS",
+    "group": "electrical",
+    "common": true,
     "q": "المفتاح مش بيلف الصبح في البرد",
+    "title_ar": "المفتاح مش بيلف",
+    "title_en": "Ignition key will not turn",
     "q_variants": [
       "EZS لا يدور في البرد W245",
       "المفتاح قاسي",
@@ -1453,6 +1653,7 @@ module.exports = [
   {
     "id": "ezs_key_not_recognized_steering_lock",
     "category": "كونتاكت - فقدان ذاكرة",
+    "group": "electrical",
     "q": "Key Not Recognized والطارة مقفولة",
     "q_variants": [],
     "a": "المفتاح غير معروف والطارة مقفولة ولمبة سكان مضاءة والسنتر بيلخبط - السيارة تشتغل بعد عدة محاولات. السبب فقدان مزامنة بين EZS و SAM و TCU بسبب بطارية ضعيفة او رطوبة. الحل تصليح ذاكرة EZS واعادة مزامنة المفاتيح بجهاز متخصص. ممنوع فك Steering Lock بدون تحرير كهربائي هتكسره. توجه لاقرب مركز صيانة متخصص مرسيدس.",
@@ -1474,6 +1675,7 @@ module.exports = [
   {
     "id": "climate_control_panel",
     "category": "مناخ - لوحة التكييف",
+    "group": "comfort",
     "q": "لوحة التكييف فاصلة او المراوح شغالة على طول",
     "q_variants": [],
     "a": "لوحة تحكم المناخ في W245: لو فصلت او المراوح شغالة سرعة واحدة او اتجاهات الهواء مش بتتغير. الاسباب: فيشة خلف اللوحة مهزوزة، مقاومة بلاور Blower Regulator تحت الطابلوه بايظة، موتور توزيع هواء صغير بايظ. الحل: فحص فيوز 40 و 41، فك اللوحة وتنظيف الفيشة، تغيير مقاومة البلاور افضل نوع Behr / Valeo / Bosch. نصيحة: لو غيرت مقاومة البلاور غير فلتر التكييف معاها عشان لو مسدود بيسخن المقاومة تاني.",
@@ -1501,6 +1703,7 @@ module.exports = [
   {
     "id": "ecu_tcu_sam_controllers",
     "category": "كنترولات وبرمجة",
+    "group": "electrical",
     "q": "كنترولات العربية - امتى نصلح وامتى نبرمج",
     "q_variants": [],
     "a": "W245 فيها كنترولات: ECU موتور، TCU فتيس CVT 722.8 داخل الجيربكس Y3/9n1، SAM امامي وخلفي، ESM عصا فتيس N15/5، EZS كونتاكت، DCM ابواب، SRS ايرباج. الاعراض العامة: لمبة اعطال ثابتة، دخول Limp Mode، رسالة Visit Workshop، توقف وظائف متعددة مع بعض. الاكواد المشهورة: P0657 تغذية بلوف فتيس، P0730 نسبة تعشيق، P0722 حساس سرعة، P240C اشارة CAN من عصا الفتيس غير معقولة، P1856 وضع عصا غير منطقي، P1872 انقطاع CAN من TCU. امتى تصلح وامتى تغير؟ لو كود حساس واحد Y3/9b4 / Y3/9b5 ممكن اصلاح لحام او تغيير حساس واعادة برمجة. لو اكواد كتير مع بعض مع زيت محروق اسود داخل فيشة الكنترول يفضل استبدال. نصيحة حرجة: ممنوع تركيب كنترول مستعمل 722.8 برقم A1695451032 بدون عمل Virgin وبرمجة SCN Online بجهاز Xentry - اي لوحة غير مبرمجة هتدي نفس الاكواد. لازم تغيير زيت CVT اصلي وفلتر وتجفيف فيشة الفتيس قبل البرمجة. افضل الانواع: Continental / Bosch اصلي، حساسات VDO Siemens، زيت اصلي مرسيدس A001 989 46 03.",
@@ -1545,6 +1748,7 @@ module.exports = [
   {
     "id": "lights_front_weak_reflector",
     "category": "مصابيح - امامي",
+    "group": "body",
     "q": "النور الواطي ضعيف جدا بالليل حتى لو لمبة جديدة",
     "q_variants": [
       "فانوس امامي ضعيف W245",
@@ -1578,6 +1782,7 @@ module.exports = [
   {
     "id": "lights_rear_water",
     "category": "مصابيح - خلفي وداخلي",
+    "group": "electrical",
     "q": "الفانوس الخلفي بيدخل مياه ولمبة الاستوب بتعلق",
     "q_variants": [],
     "a": "الفانوس الخلفي W245 بيدخل مياه بسبب جوان ناشف وفيشة مملحة بتمليح. الاعراض: مياه جوه الفانوس، لمبة استوب بتعلق او رسالة Bremslicht defekt، اشارة سريعة. الحل فك الفانوس نضف الجوان وغيره، نضف الفيشة بسبراي الكترونيات وعزلها بشحم سيليكون، لو البوردة مصدية غير الفانوس. لمبات داخلية فاصلة شيك فيوز 14 و 28. افضل الانواع: فانوس Hella / Magneti Marelli، لمبات Osram / Philips.",
@@ -1602,6 +1807,7 @@ module.exports = [
   {
     "id": "fuel_pump_module",
     "category": "بنزين - طرمبة بنزين",
+    "group": "engine",
     "q": "العربية بتغيب دوارة الصبح وبتقطع على السرعة",
     "q_variants": [
       "طرمبة بنزين W245",
@@ -1636,6 +1842,7 @@ module.exports = [
   {
     "id": "fuel_relay_filter",
     "category": "بنزين - ريليه وفلتر",
+    "group": "engine",
     "q": "العربية قاطعة بنزين فجأة بعد مطب",
     "q_variants": [],
     "a": "ريليه طرمبة بنزين وفيوزها - العربية قاطعة مرة واحدة ولا صوت زنة. شيك فيوز طرمبة وريليه في علبة SAM امامي. فلتر بنزين مدمج في الطرمبة في W245 لو مسدود يحمل على الطرمبة. الحل تغيير ريليه او فيوز او طرمبة كاملة مع فلتر. افضل نوع فلتر Mahle / Mann.",
@@ -1680,6 +1887,7 @@ module.exports = [
   {
     "id": "sunroof_clips_panorama",
     "category": "فتحة سقف - بانوراما",
+    "group": "body",
     "q": "فتحة السقف بتفتح حتة وتقف وبتطقطق",
     "q_variants": [
       "بانوراما W245 بتعلق",
@@ -1712,6 +1920,7 @@ module.exports = [
   {
     "id": "sunroof_drain_leak",
     "category": "فتحة سقف - تسريب مياه",
+    "group": "body",
     "q": "مياه نازلة من لمبة الصالون بعد الغسيل",
     "q_variants": [],
     "a": "4 خراطيم تصريف بانوراما مسدودة بطين وورق شجر - مياه تنزل من لمبة الصالون والقوايم وصوت هوا بعد 80 وستارة قماش بتقف في النص ولاميلا مجيرة. الحل تسليك 4 خراطيم بهواء مضغوط وسلك رفيع وتنظيف مجاري وتشحيم، وتغيير جوان لو ناشف. افضل نوع شحم Webasto.",
@@ -1761,6 +1970,7 @@ module.exports = [
   {
     "id": "alignment_front_w245",
     "category": "ظبط زوايا - امامي",
+    "group": "suspension",
     "q": "العربية بتحدف والدركسيون مايل بعد مطب",
     "q_variants": [],
     "a": "بتحدف يمين/شمال والدركسيون مايل عشان تمشي عدل وبتعوم في الملفات وبتروح لجنب مع فرامل. الاسباب: خبطة رصيف، مطب بوظ بيضة مقص او بارة دركسيون، جلب مقصات ناشفة، في W245 لو اتفكت علبة دركسيون او قنطرة امامية ومحدش ظبط Vorspurkurve منحنى التوافق هتحدف مع تسارع وفرامل. امتى تصلح وامتى تغير؟ لو زوايا خارجة 1-2 مم وبيض سليم ظبط 3D فقط، لو فيه بوش بيضة مقص او طرف دركسيون او جلبة مشققة غير الاول وبعدين ظبط. نصيحة حرجة: W245 لازم تتظبط وهي محملة وزن قياسي ولازم تربط مسامير مقصات والعربية واقفة على الارض على ارتفاع الركوب مش مرفوعة عشان جلب متتقطعش، الدركسيون يتثبت في النص بالمسطرة قبل الجهاز، ولازم رفع 60مم لقياس Vorspurkurve لو اتفك جزء امامي. افضل الانواع: Lemforder / TRW / Meyle HD. كود ESP C1140 Steering angle implausible.",
@@ -1786,7 +1996,11 @@ module.exports = [
   {
     "id": "alignment_rear_wear",
     "category": "ظبط زوايا - خلفي وتآكل",
+    "group": "suspension",
+    "common": true,
     "q": "الكاوتش اللي ورا بيتاكل من جوه وونة ورا",
+    "title_ar": "أكل الكاوتش من جوه",
+    "title_en": "Rear inner tyre wear",
     "q_variants": [],
     "a": "كاوتش ورا بيتاكل من الحرف الداخلي وونة بتزيد مع سرعة وورا سايبة وظبط كل شوية يبوظ. الاسباب: دونجل خلفي على جلب كبيرة بتتاكل، بلي عجل خلفي بايظ بيعمل تآكل غير منتظم. الحل غير جلب دونجل وبلي لو مبوش وبعدين ظبط خلفي - شوف اقرب مركز صيانة متخصص عنده جهاز 3D.",
     "severity": "MEDIUM",
@@ -1809,7 +2023,11 @@ module.exports = [
   {
     "id": "steering_eps_failure",
     "category": "علبة دركسيون - كهرباء",
+    "group": "suspension",
+    "common": true,
     "q": "الطارة تقلت مرة واحدة ورسالة Power Steering",
+    "title_ar": "الدركسيون تقل مرة واحدة",
+    "title_en": "Power steering failure",
     "q_variants": [
       "EPS Failure W245",
       "علبة دركسيون كهربا W245 بتفصل",
@@ -1845,6 +2063,7 @@ module.exports = [
   {
     "id": "steering_thrust_bush_play",
     "category": "علبة دركسيون - بوش وطقطقة",
+    "group": "suspension",
     "q": "طقة في الطارة مع هز الدركسيون على الواقف",
     "q_variants": [],
     "a": "خبط وطقطقة وبوش في العلبة من جوه Thrust Bush. الاعراض: طقة وانت بتهز دركسيون يمين شمال على الواقف، طقطقة مع مطبات صغيرة، طارة مبوشة فيها لاج، تعويم على سرعة. الاسباب: جلبة داخلية Thrust Bush او رولمان بنيون متاكل فوق 200 الف، بارات داخلية وخارجية مبوشة. الحل تغيير جلبة داخلية او بارات - افضل نوع Lemforder / TRW.",
@@ -1868,6 +2087,7 @@ module.exports = [
   {
     "id": "brakes_abs_esp_internal",
     "category": "فرامل - ABS/ESP كنترول داخلي",
+    "group": "electrical",
     "q": "لمبات ABS و ESP و BAS منورة والعداد بيخرف",
     "q_variants": [
       "ABS ESP ohne Funktion W245",
@@ -1900,7 +2120,11 @@ module.exports = [
   {
     "id": "brakes_wheel_speed_sensor",
     "category": "فرامل - حساس سرعة عجلة",
+    "group": "electrical",
+    "common": true,
     "q": "لمبة ABS منورة ومثبت سرعة بيفصل",
+    "title_ar": "لمبة ABS وحساس عجلة",
+    "title_en": "ABS light, wheel speed sensor",
     "q_variants": [],
     "a": "حساس سرعة عجلة امامي L6/1 L6/2 والـ Tone Ring مصدي - اشهر عيب W245. الاعراض: لمبة ABS ثابتة بعد ما تطلع، ESP تنور وتفصل، رجة ABS بيشتغل لوحده على سرعة هادية، مثبت سرعة بيفصل. الاسباب: حساس عليه برادة حديد من تيل، سلك مقطوع من مطب، حلقة مغناطيسية على بلية العجل مصدية متاكلة. الحل نضف حساس او غيره وغير بلية لو حلقة مصدية - افضل نوع بلية FAG / SKF / Bosch، حساس Bosch / ATE.",
     "severity": "MEDIUM",
@@ -1921,11 +2145,13 @@ module.exports = [
         "ATE"
       ]
     },
-    "source": "https://www.mercedesmedic.com/bas-esp-abs-mercedes-benz/"
+    "source": "https://www.mercedesmedic.com/bas-esp-abs-mercedes-benz/",
+    "source_lang": "en"
   },
   {
     "id": "brakes_pads_discs",
     "category": "فرامل - تيل وطنابير",
+    "group": "suspension",
     "q": "صفارة مع الفرامل ورجة مع دوسة فرامل",
     "q_variants": [],
     "a": "تيل وطنابير: صفارة - تيل خلص، رجة مع فرملة - طنابير معوجة من حرارة ومياه، بدال اسفنجي - هوا في الدائرة او خرطوم منفخ، بدال ناشف - سيرفو او بلف. امتى تغير تيل بس وامتى طنابير؟ لو طنابير سمكها فوق الحد الادنى ومفيش ريجة عميقة غير تيل بس، لو ريجة عميقة او معوجة او سمك اقل من الحد غير طنابير مع تيل جديد. نصيحة حرجة: بعد تغيير تيل وطنابير لازم تليين 200 كم بدون فرامل مفاجئة، نضف بستم الكاليبر وشحمه بشحم سيراميك مش شحم عادي، وغير زيت باكم DOT4 كل سنتين بجهاز شفط - افضل انواع تيل وطنابير ATE / Brembo / TRW / Bosch.",
@@ -1948,11 +2174,14 @@ module.exports = [
         "TRW",
         "Bosch"
       ]
-    }
+    },
+    "source": "https://www.acikkaput.com/tr/analiz/mercedes-benz/b-class-b-150-160-170-200-turbo-w245",
+    "source_lang": "tr"
   },
   {
     "id": "parking_sensors_full_off",
     "category": "سنسور بارك - نظام كامل فاصل",
+    "group": "electrical",
     "q": "حطيت R سمعت صفارة طويلة والشاشة نورت احمر وطفت",
     "q_variants": [],
     "a": "نظام Parktronic OFF اول ما تجيب R - صفارة 3 ثواني وشاشة السقف ورا تنور احمر وتطفي. السبب ضفيرة اكصدام امامي او خلفي ورا الكارتيرات اتلوت بعد سمكرة ومياه دخلت فيش وعملت جنزرة فالفولت نزل من 8 لـ 0 فالكنترول فصل حماية. امتى تصلح وامتى تغير؟ لو فيشة مملحة وسلك سليم تتنضف بمنظف الكترونيات وتتقفل بشحم عازل Dielectric Grease وترجع مسارها. لو سلك مقشر او معجون لازم حتة ضفيرة جديدة ولو اتساب السنسورات تبوظ معاها. نصيحة حرجة: اوعى تغير سنسورات قبل ما تقيس الفولت على الفيشة 90% العيب ضفيرة مش سنسور، ولازم كشف بجهاز STAR XENTRY مش OBD عادي. افضل الانواع: ضفيرة خلفية A1695407205 وامامية A1695401705، سنسور A2125420018 هو Bosch OE 0263003509 / 0263003867 امامي وخلفي واحد.",
@@ -1979,6 +2208,7 @@ module.exports = [
   {
     "id": "parking_sensor_single_dead",
     "category": "سنسور بارك - سنسور واحد",
+    "group": "electrical",
     "q": "سنسور واحد ورا ميت والعربية بتخبط",
     "q_variants": [],
     "a": "سنسور واحد خلفي ميت - العربية بتخبط ورا وسنسور واحد مش بيزن. السبب سنسور نفسه او فيشته. الحل فك اكصدام وتنضيف او تغيير سنسور واحد نفس النوع واللون. نصيحة: اختبر باللمس والزنة - السليم بيزن خفيف لما تحط ايدك، الميت ساكت. افضل نوع Bosch.",
@@ -1999,6 +2229,7 @@ module.exports = [
   {
     "id": "steering_tie_rod_outer",
     "category": "اسكترا - بارات خارجية",
+    "group": "suspension",
     "q": "بوش في الدركسيون وطقطقة في الملفات وتآكل كاوتش",
     "q_variants": [],
     "a": "رؤوس البارات الخارجية Tie Rod Ends اشهر عيب W245 - بوش في الدركسيون بيلعب يمين شمال والعجل مش بيستجيب، طقطقة في ملفات ومطبات، رعشة على سرعة، تآكل كاوتش حروف. السبب كاوتشة جلد نشفت شحم هرب تراب ومياه دخلت بيضة بوشت - عمر 80-100 الف. مبيتصلحش يتغير على طول ولازم الاتنين يمين شمال مع بعض. نصيحة حرجة: بعد تغيير لازم ظبط زوايا 3D فورا ومتخليش صنايعي يعد لفات قديم بالنظر لازم قياس بوكليز. افضل الانواع: Lemforder / TRW هما OE مرسيدس، ارقام A1693300503 شمال A1693300603 يمين MS10618/MS10619.",
@@ -2023,6 +2254,7 @@ module.exports = [
   {
     "id": "steering_inner_boot",
     "category": "اسكترا - بارة داخلية وكاوتشة تراب",
+    "group": "suspension",
     "q": "تكة من نص الاسكترا تحت رجلي وكاوتشة تراب مشققة",
     "q_variants": [],
     "a": "بارة داخلية Inner Tie Rod وكاوتشة تراب - تكة معدنية من نص الاسكترا تحت رجلك وخلوص في النص وتلف سنة ميستجبش وكاوتشة تراب مشققة مرشحة شحم اسود. السبب كاوتشة تراب اتقطعت مياه ورمل دخل الاسكترا. لو اتسابت الاسكترا تصدي. الحل تغيير بارة داخلية وكاوتشة جديدة وشحم. نصيحة: لو كاوتشة مقطوعة غيرها فورا قبل ما تبوظ الاسكترا كلها. افضل نوع Lemforder / TRW / Meyle HD.",
@@ -2124,6 +2356,7 @@ module.exports = [
   {
     "id": "sensors_maf_p0100",
     "category": "حساسات هواء - MAF",
+    "group": "engine",
     "q": "سحب ضعيف وCheck واستهلاك عالي كود P0100",
     "q_variants": [],
     "a": "حساس MAF Luftmassenmesser رقم Bosch 0280217515 / A2660940048 مدمج فيه IAT. الاعراض: لمبة Check، سحب ضعيف مخنوق، RPM بيلعب سلانسيه ورعشة وتقطيع بارد، استهلاك عالي دخنة سودا، Safe Mode مش بيعدي 3000. الاسباب: فلتر هواء مكتوم او مش اصلي، تسريب هواء بعد حساس خرطوم مشقق، زيت من حساس كامة بيمشي جوه الضفيرة يوصل لفيشة MAF يبوظ قراءة - مشهور W245. امتى تنضف وامتى تغير؟ تنضيف باسبراي مخصص MAF فقط بدون لمس كحل مؤقت، لو رجع P0101 او Live Data قليلة ثابتة او فيلم محروق لازم تغيير كل 80-120 الف. نصيحة حرجة: اوعى منظف كربراتير او بنزين يحرق فورا، اكشف على ضفيرة موتور فيها زيت ولا لأ قبل ما تركب جديد والا يبوظ في اسبوعين، افصل بطارية قبل فك. افضل نوع Bosch OE 0280217515 / VDO Continental.",
@@ -2151,6 +2384,7 @@ module.exports = [
   {
     "id": "sensors_oxygen_p0130",
     "category": "حساسات - اوكسجين شكمان",
+    "group": "engine",
     "q": "استهلاك بنزين عالي وريحة بنزين ني كود P0130",
     "q_variants": [],
     "a": "حساس اوكسجين امامي وخلفي Lambdasonde - اكواد P0130-P0135 هيتر و P0420 كفاءة علبة. الاعراض: استهلاك عالي ريحة بنزين ني، تفتفة، كود P0420 حتى لو علبة سليمة بسبب حساس خلفي بايظ. السبب بنزين وحش، زيت بيدخل علبة، فيشة مقطوعة. الحل قيس Fuel Trim وقارن امامي/خلفي بجهاز، غير حساس لو قراءته ثابتة. افضل نوع Bosch OE هو اللي نازل.",
@@ -2177,6 +2411,7 @@ module.exports = [
   {
     "id": "sensors_temp_p0115",
     "category": "حساسات - حرارة محرك وهواء",
+    "group": "engine",
     "q": "حرارة بتعلى وتنزل ومروحة مش شغالة صح",
     "q_variants": [],
     "a": "حساس حرارة مياه B11/4 وحساس حرارة هواء IAT مدمج في MAF وحساس حرارة ثلاجة B10/6. الاعراض: عداد حرارة بيرقص، مروحة شغالة على طول او مش شغالة، تكييف بيفصل، استهلاك عالي. الاسباب فيشة مملحة او حساس بايظ. الحل فحص Live Data - حرارة مياه 85-95 طبيعي. افضل نوع Bosch / Behr.",
@@ -2198,6 +2433,7 @@ module.exports = [
   {
     "id": "charcoal_canister_evap",
     "category": "علبة فحم EVAP",
+    "group": "engine",
     "q": "ريحة بنزين قوية ومسدس بيفصل وانا بفول كود P0455",
     "q_variants": [],
     "a": "علبة فحم EVAP تحت جنب تانك يمين - ريحة بنزين قوية الصبح ومسدس بيفصل كل شوية ومش عارف تفول للاخر ولمبة Check P0455 تسريب كبير P0442 صغير وبتغيب دوارة بعد تفويل. الاسباب: تفويل لحد الزور بعد اول تكة المسدس بنزين سائل يدخل يبوظ فحم، بنزين سيء، ركنة طويلة فحم شرب رطوبة، خبطة مطب، خراطيم مشققة. امتى تصلح وامتى تغير؟ خرطوم مفكوك يتصلح، لو علبة تقيلة مكتومة بتسرب بودرة فحم سودا في خراطيم لازم تتغير كل 120-150 الف. نصيحة حرجة: اوعى تفول بعد اول فصلة نهائي في W245، ولو غيرت علبة لازم تنظيف هواء لكل مواسير EVAP عشان بودرة قديمة ما تبوظ بلف جديد. افضل الانواع: اصلي A1694700193 / A1694701293 او Pierburg 7.07042.32.0 / Bosch.",
@@ -2226,6 +2462,7 @@ module.exports = [
   {
     "id": "purge_valve_p0441",
     "category": "علبة فحم - بلف تبخير",
+    "group": "engine",
     "q": "بعد التفويل العربية بترجل وRPM بيلعب كود P0441",
     "q_variants": [],
     "a": "بلف تبخير Purge Valve معلق - كود P0441 Throughput و P0443 و P0455، بعد تفويل تبرجل وRPM يلعب وممكن تبطل وسحب ضعيف وصوت تكتكة. السبب بلف معلق مفتوح او مقفول. الحل تغيير بلف وتنظيف خراطيم. افضل نوع Bosch / Pierburg.",
@@ -2250,7 +2487,11 @@ module.exports = [
   {
     "id": "spark_plugs_m266",
     "category": "بوجيهات - M266",
+    "group": "engine",
+    "common": true,
     "q": "تفتفة ورعشة سلانسيه واستهلاك بنزين P0300",
+    "title_ar": "تفتفة وتقطيع في السلانسيه",
+    "title_en": "Misfire and rough idle",
     "q_variants": [],
     "a": "بوجيهات M266 ميعاد رسمي Service 12 كل 50000-70000 كم / 4 سنين للعادي و 90000-110000 للتربو. الاعراض: رعشة سلانسيه الصبح، مفيش سحب، لمبة تشيك بتنور وتطفي P0300 Random Misfire، استهلاك زاد. الاسباب بوجيهات خلصت وكابل ضغط عالي A2661501118 نشف وشقق من حرارة M266 مكان ضيق بيهرب شرارة. مفيش تصليح بوجيه يتغير طقم 4 مع بعض والكابل لو مشقق. نصيحة حرجة: متغيرش واحد وتسيب 3 حساس لفرق مقاومة، بعد تغيير اعمل Reset Service 12، كابل يركب في مجرته بعيد عن فرن وتسمع تكة ترملة. افضل الانواع وارقام: اصلي A0041593603 / A0041593003، Bosch FR7KI33S 0242240665 Double Iridium، NGK PLKR7A / BKR6EKE، كابلات A2661501118 طقم كامل او A2661500718 خلفي و A2661500618 امامي.",
     "severity": "MEDIUM",
@@ -2280,6 +2521,7 @@ module.exports = [
   {
     "id": "ignition_coils_m266",
     "category": "مباين - M266",
+    "group": "engine",
     "q": "تقطيع تحت حمل ولمبة تشيك بتبربش",
     "q_variants": [],
     "a": "مباين M266 رقم A0001587303 / A0001587803 مكافئ Bosch 0221503012 / 0221503035 / 0221503036. الاعراض: تقطيع تحت حمل وطلعة مطلع، لمبة تشيك بتبربش وتثبت، P0301 سلندر محدد، ريحة بنزين ني من شكمان، سحب ضعيف مع تكييف. السبب حرارة عالية، مياه غسيل، عمر. امتى تغير؟ لو كود سلندر محدد بدل موبينة مع سلندر تاني لو كود اتنقل يبقى موبينة بايظة. غير طقم لو ماشي كتير. نصيحة: غير بوجيهات مع مباين لو قديمة، نضف مكان موبينة من تراب قبل فك. افضل نوع Bosch OE / Beru / NGK.",
@@ -2292,6 +2534,7 @@ module.exports = [
       "misfire",
       "ignition"
     ],
+    "link_code": "P0301",
     "parts": {
       "no": "A0001587303 / Bosch 0221503012",
       "recommended": [
@@ -2304,6 +2547,7 @@ module.exports = [
   {
     "id": "coolant_radiator_cap",
     "category": "مبرد مياه - غطا قربة ضغط",
+    "group": "engine",
     "q": "الحرارة بتعلى فجأة والقربة فاضية الصبح",
     "q_variants": [],
     "a": "غطا قربة / غطا ضغط 1.4 بار 140kPa رقم A0005016515 - سوستة بلف ضعفت ميحافظش على ضغط فمياه تغلي عند 100 بدل 120، جوان ناشف مشقق ضغط يهرب من زور، غطا مش اصلي 0.9 بار. الاعراض: حرارة تعلى فجأة مراوح شغالة وعداد يطلع ينزل، مياه ناشفة حوالين غطا وخطوط بيضا تبخير وقربة فاضية الصبح، خرطوم علوي منفوخ جامد سخن او شافط على بعضه بارد، فوران وبقبقة في قربة بعد تبطيل. مبيتصلحش يتغير فورا كل 4-5 سنين او 80 الف او اول ما يسقط اختبار ضغط 5 دقايق. نصيحة حرجة: اوعى تفتح غطا وموتور سخن خطر حرق مياه هتضرب في وشك - فتح بارد تماما ونضف زور قربة من صدا قبل تركيب جديد. افضل نوع اصلي A0005016515 1.4 Bar او Febi 22085 / 29607 او Mahle / Behr.",
@@ -2327,6 +2571,7 @@ module.exports = [
   {
     "id": "coolant_radiator_tank",
     "category": "مبرد مياه - قربة وريداتير",
+    "group": "engine",
     "q": "نقص مياه بطيء ومفيش بقعة تحت العربية وبتسخن في الزحمة",
     "q_variants": [],
     "a": "قربة بلاستيك بتشقق من حرارة وعمر وضغط زايد ينفس من لحامات ومياه تتبخر، ريداتير مسدود من صدا. الاعراض: نقص بطيء مفيش بقعة بس قربة مبقعة وتمليح، بتسخن في زحمة وتكييف ولما تمشي بسرعة تنزل، مراوح على عالي كتير، مياه معكرة صدا. الحل تغيير قربة وريداتير لو مسدود وتغيير مياه كل سنتين. نوع مياه: Glysantin G48 ازرق او G05 اصفر مواصفة MB 325.0 تركيز 50/50 - ممنوع مياه حنفية بتعمل صدا وتسد. ضغط دائرة 1.4 بار. صيانة: كل سنتين غيار مياه وتنظيف دائرة واختبار كبس 1.4 بار 10 دقايق.",
@@ -2350,6 +2595,7 @@ module.exports = [
   {
     "id": "ac_freon_compressor",
     "category": "تكييف - فريون وكباس",
+    "group": "comfort",
     "q": "التكييف جاب هوا سخن مرة واحدة والمروحة بتزعق على الاخر",
     "q_variants": [],
     "a": "كباس W245 Denso 6SEU16C فريون R134a زيت PAG 46 150ml 5 مجاري قطر 110. الاعراض: هوا سخن مرة واحدة طنبورة كباس مش بتلف ومروحة ريداتير شغالة على اعلى سرعة حتى بارد. السبب مشهور: فريون ناقص 10% سويتش ضغط على سربنتينة بيفصل كباس حماية - صنايعية تفسر غلط كباس بايظ. السبب ممكن نقص فريون، بلف تحكم كهربا داخلي 6SEU16C معلق، فيوز، حساس ضغط/حرارة، SAM امامي بيدي كود Kältemittel-Druck Kurzschluss. امتى تصلح وامتى تغير؟ لو لما تديه 12 فولت مباشر او جهاز CLT1 Hella لقط ولف يبقى سليم والعيب كهربا او بلف - بلف يتغير لوحده، ملف كلاتش محروق غير طقم كلاتش بس، تغيير كامل فقط لو قافش او مطلع رايش. نصيحة حرجة: اوعى تغير كباس قبل ما تقيس ضغط فريون بعداد وتقرا اعطال SAM امامي مش وحدة تكييف بس وجرب تشغيل مباشر بجهاز اختبار 90% تشخيص كباس بايظ يطلع حساس ضغط. لازم مع كباس جديد تغيير مجفف Dryer وعمل فلاش للدائرة. كمية فريون W245 775g R134a بالظبط. افضل الانواع: Denso OE 6SEU16C، Nissens، Valeo، Denso.",
@@ -2374,12 +2620,17 @@ module.exports = [
         "Valeo"
       ]
     },
-    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245"
+    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245",
+    "source_lang": "en"
   },
   {
     "id": "faq_rear_knock_from_below",
     "category": "أسئلة شائعة - عفشة وخبطات",
+    "group": "suspension",
+    "common": true,
     "q": "عندي خبطة في مؤخرة العربية من تحت، إيه اللي بيعمل كده؟",
+    "title_ar": "خبطة من تحت ورا",
+    "title_en": "Knocking under the rear",
     "q_variants": [
       "خبطة في المؤخرة من تحت",
       "خبطه في مؤخره السياره من الاسفل",
@@ -2413,11 +2664,13 @@ module.exports = [
       "rear",
       "under"
     ],
-    "source": "https://forums.mbclub.co.uk/threads/w245-b200-clunking-knocking-at-the-rear-suggestions.226234/"
+    "source": "https://forums.mbclub.co.uk/threads/w245-b200-clunking-knocking-at-the-rear-suggestions.226234/",
+    "source_lang": "en"
   },
   {
     "id": "faq_rear_metal_clunk_sharp",
     "category": "أسئلة شائعة - عفشة وخبطات",
+    "group": "suspension",
     "q": "في طقة معدنية حادة من ورا مع المطبات والحفر",
     "q_variants": [
       "صوت حديد في حديد من ورا",
@@ -2441,12 +2694,17 @@ module.exports = [
       "metallic",
       "bump"
     ],
-    "source": "https://www.benzworld.org/threads/w245-anti-roll-bar-bushes.1702034/"
+    "source": "https://www.benzworld.org/threads/w245-anti-roll-bar-bushes.1702034/",
+    "source_lang": "en"
   },
   {
     "id": "faq_rear_shock_absorber_worn",
     "category": "أسئلة شائعة - عفشة وخبطات",
+    "group": "suspension",
+    "common": true,
     "q": "العربية بتنط من ورا والخبطة جامدة على المطبات الصغيرة",
+    "title_ar": "مساعدين خلفيين تعبانين",
+    "title_en": "Worn rear shock absorbers",
     "q_variants": [
       "المساعدين الخلفيين خلصوا",
       "العربية حاسة ناشفة من ورا",
@@ -2469,12 +2727,17 @@ module.exports = [
       "damper",
       "hard"
     ],
-    "source": "https://www.motor-talk.de/forum/hinterachse-schlaegt-durch-bitte-um-hilfe-bei-fehlersuche-t5502166.html"
+    "source": "https://www.motor-talk.de/forum/hinterachse-schlaegt-durch-bitte-um-hilfe-bei-fehlersuche-t5502166.html",
+    "source_lang": "de"
   },
   {
     "id": "faq_rear_spring_broken",
     "category": "أسئلة شائعة - عفشة وخبطات",
+    "group": "suspension",
+    "common": true,
     "q": "العربية واطية من ورا وصوت طقطقة مع المطبات",
+    "title_ar": "سوستة مكسورة",
+    "title_en": "Broken coil spring",
     "q_variants": [
       "سوستة مكسورة",
       "السوستة الخلفية اتكسرت",
@@ -2498,11 +2761,19 @@ module.exports = [
       "broken",
       "low"
     ],
-    "source": "https://club.autodoc.co.uk/manuals/how-to-change-rear-coil-springs-on-mercedes-w245-replacement-guide-10161"
+    "source": "https://club.autodoc.co.uk/manuals/how-to-change-rear-coil-springs-on-mercedes-w245-replacement-guide-10161",
+    "source_lang": "en",
+    "source_alt": [
+      {
+        "url": "https://www.acikkaput.com/tr/analiz/mercedes-benz/b-class-b-150-160-170-200-turbo-w245",
+        "lang": "tr"
+      }
+    ]
   },
   {
     "id": "faq_rear_arm_bush_knock",
     "category": "أسئلة شائعة - عفشة وخبطات",
+    "group": "suspension",
     "q": "خبطة ورا من ناحية واحدة لما العربية تتحمل في الملف أو على مطب",
     "q_variants": [
       "خبطة من ناحية الراكب ورا",
@@ -2527,11 +2798,13 @@ module.exports = [
       "bush",
       "silent block"
     ],
-    "source": "https://www.forum-mercedes.com/topic-83101-probleme-avec-le-bras-d-essieu-arriere-mercedes-w245.html"
+    "source": "https://www.forum-mercedes.com/topic-83101-probleme-avec-le-bras-d-essieu-arriere-mercedes-w245.html",
+    "source_lang": "fr"
   },
   {
     "id": "faq_underbody_rattle",
     "category": "أسئلة شائعة - عفشة وخبطات",
+    "group": "suspension",
     "q": "في رجة أو خبط من تحت العربية مع الطلعة أو على السلانسيه",
     "q_variants": [
       "صوت من تحت العربية مش عارف منين",
@@ -2557,12 +2830,17 @@ module.exports = [
       "rattle",
       "underbody"
     ],
-    "source": "https://forums.mbclub.co.uk/threads/rattle-coming-from-under-my-b-class.133284/"
+    "source": "https://forums.mbclub.co.uk/threads/rattle-coming-from-under-my-b-class.133284/",
+    "source_lang": "en"
   },
   {
     "id": "faq_front_clunk_bumps",
     "category": "أسئلة شائعة - عفشة وخبطات",
+    "group": "suspension",
+    "common": true,
     "q": "خبطة قدام على المطبات",
+    "title_ar": "خبطة قدام على المطبات",
+    "title_en": "Front end clunk",
     "q_variants": [
       "خبطة في العفشة الأمامية",
       "صوت في المطبات من قدام",
@@ -2585,11 +2863,13 @@ module.exports = [
       "strut",
       "mount"
     ],
-    "source": "https://www.benzworld.org/threads/w245-anti-roll-bar-bushes.1702034/"
+    "source": "https://www.benzworld.org/threads/w245-anti-roll-bar-bushes.1702034/",
+    "source_lang": "en"
   },
   {
     "id": "faq_steering_imprecise",
     "category": "أسئلة شائعة - عفشة وخبطات",
+    "group": "suspension",
     "q": "الدركسيون مش دقيق وبيلفش شوية مع السرعة",
     "q_variants": [
       "الطارة بقت خفيفة ومش حاسة بالطريق",
@@ -2610,12 +2890,17 @@ module.exports = [
       "imprecise",
       "play"
     ],
-    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245"
+    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245",
+    "source_lang": "en"
   },
   {
     "id": "faq_m266_valve_cover_leak",
     "category": "أسئلة شائعة - موتور M266",
+    "group": "engine",
+    "common": true,
     "q": "زيت على الموتور من فوق وريحة زيت محروق",
+    "title_ar": "تسريب زيت غطاء الصباب",
+    "title_en": "Valve cover oil leak",
     "q_variants": [
       "تسريب زيت من غطاء الصباب",
       "ريحة زيت في الكابينة",
@@ -2638,11 +2923,13 @@ module.exports = [
       "gasket",
       "smell"
     ],
-    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245"
+    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245",
+    "source_lang": "en"
   },
   {
     "id": "faq_m266_turbo_whistle",
     "category": "أسئلة شائعة - موتور M266",
+    "group": "engine",
     "q": "صفارة مع السحب في B200 Turbo وضعف في العزم",
     "q_variants": [
       "التوربو بيصفّر",
@@ -2663,12 +2950,17 @@ module.exports = [
       "whistle",
       "power"
     ],
-    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245"
+    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245",
+    "source_lang": "en"
   },
   {
     "id": "faq_diesel_injector_seal_leak",
     "category": "أسئلة شائعة - ديزل OM640",
+    "group": "engine",
+    "common": true,
     "q": "ريحة عادم في الكابينة وصوت تك تك من ناحية الرشاشات في الديزل",
+    "title_ar": "تسريب جلدة الرشاش (ديزل)",
+    "title_en": "Diesel injector seal leak",
     "q_variants": [
       "بلاك ديث في الرشاشات",
       "رشاشات الديزل بتنفخ",
@@ -2692,12 +2984,17 @@ module.exports = [
       "black death",
       "diesel"
     ],
-    "source": "https://www.autohints.com/mercedes-benz-om-640941-2l-140hp-inline-4-cylinder-engine-9160"
+    "source": "https://www.autohints.com/mercedes-benz-om-640941-2l-140hp-inline-4-cylinder-engine-9160",
+    "source_lang": "en"
   },
   {
     "id": "faq_diesel_egr_clogged",
     "category": "أسئلة شائعة - ديزل OM640",
+    "group": "engine",
+    "common": true,
     "q": "سحب ضعيف ودخان أسود واستهلاك بنزين عالي في الديزل",
+    "title_ar": "بلف EGR مسدود",
+    "title_en": "Coked EGR valve",
     "q_variants": [
       "EGR مسدود",
       "دخان أسود من الشكمان",
@@ -2720,11 +3017,13 @@ module.exports = [
       "clogged",
       "valve"
     ],
-    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245"
+    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245",
+    "source_lang": "en"
   },
   {
     "id": "faq_diesel_dpf_short_trips",
     "category": "أسئلة شائعة - ديزل OM640",
+    "group": "engine",
     "q": "لمبة الفلتر منورة والموتور مش بيسحب بعد مشاوير قصيرة في الديزل",
     "q_variants": [
       "DPF مسدود",
@@ -2745,11 +3044,13 @@ module.exports = [
       "particulate",
       "diesel"
     ],
-    "source": "https://www.autohints.com/mercedes-benz-om-640941-2l-140hp-inline-4-cylinder-engine-9160"
+    "source": "https://www.autohints.com/mercedes-benz-om-640941-2l-140hp-inline-4-cylinder-engine-9160",
+    "source_lang": "en"
   },
   {
     "id": "faq_diesel_glow_plug_start",
     "category": "أسئلة شائعة - ديزل OM640",
+    "group": "engine",
     "q": "العربية الديزل بتغيب في الدوارة في البرد",
     "q_variants": [
       "بوجيهات التسخين",
@@ -2773,11 +3074,13 @@ module.exports = [
       "cold start",
       "diesel"
     ],
-    "source": "https://www.autohints.com/mercedes-benz-om-640941-2l-140hp-inline-4-cylinder-engine-9160"
+    "source": "https://www.autohints.com/mercedes-benz-om-640941-2l-140hp-inline-4-cylinder-engine-9160",
+    "source_lang": "en"
   },
   {
     "id": "faq_diesel_chain_rattle",
     "category": "أسئلة شائعة - ديزل OM640",
+    "group": "engine",
     "q": "خشخشة معدنية أول ما أدور العربية الديزل",
     "q_variants": [
       "جنزير الكاتينة في الديزل",
@@ -2800,11 +3103,13 @@ module.exports = [
       "rattle",
       "timing"
     ],
-    "source": "https://www.autohints.com/mercedes-benz-om-640941-2l-140hp-inline-4-cylinder-engine-9160"
+    "source": "https://www.autohints.com/mercedes-benz-om-640941-2l-140hp-inline-4-cylinder-engine-9160",
+    "source_lang": "en"
   },
   {
     "id": "faq_diesel_oil_cooler_leak",
     "category": "أسئلة شائعة - ديزل OM640",
+    "group": "engine",
     "q": "زيت بينقط من ناحية فلتر الزيت في الديزل",
     "q_variants": [
       "تسريب زيت حوالين فلتر الزيت",
@@ -2825,12 +3130,17 @@ module.exports = [
       "gasket",
       "filter"
     ],
-    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245"
+    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245",
+    "source_lang": "en"
   },
   {
     "id": "faq_ac_warm_air_triage",
     "category": "أسئلة شائعة - تكييف",
+    "group": "comfort",
+    "common": true,
     "q": "التكييف بيطلع هوا سخن أو مش مبرد خالص",
+    "title_ar": "التكييف مش ببرد",
+    "title_en": "A/C not cooling",
     "q_variants": [
       "التكييف مش ببرد",
       "هوا التكييف سخن",
@@ -2852,12 +3162,17 @@ module.exports = [
       "refrigerant",
       "compressor"
     ],
-    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245"
+    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245",
+    "source_lang": "en"
   },
   {
     "id": "faq_tailgate_water_leak",
     "category": "أسئلة شائعة - كهرباء ولمبات",
+    "group": "body",
+    "common": true,
     "q": "مياه في الشنطة أو في بيت الاستبن بعد المطر",
+    "title_ar": "مياه في الشنطة",
+    "title_en": "Water in the boot",
     "q_variants": [
       "الشنطة فيها مياه",
       "تسريب مياه من الفوانيس الخلفية",
@@ -2880,12 +3195,17 @@ module.exports = [
       "leak",
       "tail light"
     ],
-    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245"
+    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245",
+    "source_lang": "en"
   },
   {
     "id": "faq_manual_dmf_judder",
     "category": "أسئلة شائعة - فتيس CVT",
+    "group": "transmission",
+    "common": true,
     "q": "رجة وتكتكة في الطلعة في العربية الفتيس العادة",
+    "title_ar": "رجة الطلعة (الحدافة)",
+    "title_en": "Judder pulling away (flywheel)",
     "q_variants": [
       "الحدافة الثنائية",
       "رجة مع الطلعة في الفتيس العادة",
@@ -2907,11 +3227,13 @@ module.exports = [
       "judder",
       "manual"
     ],
-    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245"
+    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245",
+    "source_lang": "en"
   },
   {
     "id": "faq_warning_light_triage",
     "category": "أسئلة شائعة - كهرباء ولمبات",
+    "group": "electrical",
     "q": "لمبة منورة في الطابلوه ومش عارف أعمل إيه",
     "q_variants": [
       "لمبة حمرا في الطابلوه",
@@ -2934,12 +3256,17 @@ module.exports = [
       "dash",
       "dashboard"
     ],
-    "source": "https://www.mercedesmedic.com/bas-esp-abs-mercedes-benz/"
+    "source": "https://www.mercedesmedic.com/bas-esp-abs-mercedes-benz/",
+    "source_lang": "en"
   },
   {
     "id": "faq_battery_weak_multi_lights",
     "category": "أسئلة شائعة - كهرباء ولمبات",
+    "group": "electrical",
+    "common": true,
     "q": "لمبات بتنور مع بعض والعربية بتدور بصعوبة",
+    "title_ar": "لمبات بتنور مع بعض",
+    "title_en": "Multiple warning lights (battery)",
     "q_variants": [
       "البطارية القديمة بتعمل لمبات",
       "الدوارة تقيلة واللمبات بتنور",
@@ -2960,12 +3287,17 @@ module.exports = [
       "undervoltage",
       "warning"
     ],
-    "source": "https://www.mercedesmedic.com/bas-esp-abs-mercedes-benz/"
+    "source": "https://www.mercedesmedic.com/bas-esp-abs-mercedes-benz/",
+    "source_lang": "en"
   },
   {
     "id": "faq_suspension_creak_squeak",
     "category": "أسئلة شائعة - عفشة وخبطات",
+    "group": "suspension",
+    "common": true,
     "q": "في صرير أو كركرة في العفشة على المطبات",
+    "title_ar": "صرير في العفشة",
+    "title_en": "Suspension creaks",
     "q_variants": [
       "العفشة بتزيق على المطبات",
       "صوت كركرة من تحت العربية",
@@ -2987,11 +3319,13 @@ module.exports = [
       "squeak",
       "squeaking"
     ],
-    "source": "https://www.benzworld.org/threads/w245-anti-roll-bar-bushes.1702034/"
+    "source": "https://www.benzworld.org/threads/w245-anti-roll-bar-bushes.1702034/",
+    "source_lang": "en"
   },
   {
     "id": "faq_suspension_firm_noise",
     "category": "أسئلة شائعة - عفشة وخبطات",
+    "group": "suspension",
     "q": "العربية حاسة ناشفة وأي مطب صغير بيتحس جوه العربية",
     "q_variants": [
       "العفشة ناشفة وبتخبط على أي مطب",
@@ -3011,12 +3345,17 @@ module.exports = [
       "harsh",
       "ride"
     ],
-    "source": "https://www.benzworld.org/threads/suspension-noises-w245-b200.3160023/"
+    "source": "https://www.benzworld.org/threads/suspension-noises-w245-b200.3160023/",
+    "source_lang": "en"
   },
   {
     "id": "faq_wheel_bearing_hum",
     "category": "أسئلة شائعة - عفشة وخبطات",
+    "group": "suspension",
+    "common": true,
     "q": "فيه ونة أو دوشة بتزيد مع السرعة من ناحية عجلة",
+    "title_ar": "ونة بلية العجل",
+    "title_en": "Wheel bearing hum",
     "q_variants": [
       "صوت ونة من العجل بيزيد مع السرعة",
       "زنة من ناحية ورا بتزيد كل ما أسرع",
@@ -3039,11 +3378,13 @@ module.exports = [
       "bearing",
       "wheel"
     ],
-    "source": "https://www.mercedesmedic.com/mercedes-benz-bad-wheel-bearing-noise/"
+    "source": "https://www.mercedesmedic.com/mercedes-benz-bad-wheel-bearing-noise/",
+    "source_lang": "en"
   },
   {
     "id": "faq_tyre_wear_patterns",
     "category": "أسئلة شائعة - عفشة وخبطات",
+    "group": "suspension",
     "q": "الكاوتش بيتآكل من ناحية واحدة أو من جوه",
     "q_variants": [
       "الكاوتش بياكل من جوه",
@@ -3066,11 +3407,13 @@ module.exports = [
       "wear",
       "alignment"
     ],
-    "source": "https://mb-wirral.co.uk/uneven-tyre-wear-on-mercedes-benz-vehicles-is-it-a-suspension-issue"
+    "source": "https://mb-wirral.co.uk/uneven-tyre-wear-on-mercedes-benz-vehicles-is-it-a-suspension-issue",
+    "source_lang": "en"
   },
   {
     "id": "faq_car_pulls_to_side",
     "category": "أسئلة شائعة - عفشة وخبطات",
+    "group": "suspension",
     "q": "العربية بتحدف على ناحية وأنا ماشي",
     "q_variants": [
       "العربية بتحدف يمين",
@@ -3091,12 +3434,17 @@ module.exports = [
       "pulls",
       "alignment"
     ],
-    "source": "https://mb-wirral.co.uk/uneven-tyre-wear-on-mercedes-benz-vehicles-is-it-a-suspension-issue"
+    "source": "https://mb-wirral.co.uk/uneven-tyre-wear-on-mercedes-benz-vehicles-is-it-a-suspension-issue",
+    "source_lang": "en"
   },
   {
     "id": "faq_door_lock_bouncing",
     "category": "أسئلة شائعة - أبواب وقفل مركزي",
+    "group": "body",
+    "common": true,
     "q": "قفل الباب بيعمل صوت تك تك سريع والزرار بيرعش",
+    "title_ar": "قفل الباب بيرعش",
+    "title_en": "Door lock bouncing",
     "q_variants": [
       "القفل بيفضل يفتح ويقفل لوحده",
       "زرار الباب بيرعش",
@@ -3117,11 +3465,13 @@ module.exports = [
       "bouncing",
       "central locking"
     ],
-    "source": "https://www.benzworld.org/threads/w245-b-class-machine-gun-locks.3050975/"
+    "source": "https://www.benzworld.org/threads/w245-b-class-machine-gun-locks.3050975/",
+    "source_lang": "en"
   },
   {
     "id": "faq_one_door_not_locking",
     "category": "أسئلة شائعة - أبواب وقفل مركزي",
+    "group": "body",
     "q": "السنتر بيقفل كل الأبواب ما عدا باب واحد",
     "q_variants": [
       "باب واحد مش بيقفل بالريموت",
@@ -3142,11 +3492,13 @@ module.exports = [
       "locking",
       "door"
     ],
-    "source": "https://en.mercedesclub.cz/advisory-question/w245-locks-not-working-3062"
+    "source": "https://en.mercedesclub.cz/advisory-question/w245-locks-not-working-3062",
+    "source_lang": "en"
   },
   {
     "id": "faq_door_holds_water",
     "category": "أسئلة شائعة - أبواب وقفل مركزي",
+    "group": "body",
     "q": "الباب بيحتفظ بمياه وبتنقط لما أفتحه",
     "q_variants": [
       "مياه بتنزل من تحت الباب",
@@ -3168,11 +3520,13 @@ module.exports = [
       "seal",
       "drain"
     ],
-    "source": "https://forums.mbclub.co.uk/threads/back-passenger-door-seal-along-the-bottom-holding-water.285319/"
+    "source": "https://forums.mbclub.co.uk/threads/back-passenger-door-seal-along-the-bottom-holding-water.285319/",
+    "source_lang": "en"
   },
   {
     "id": "faq_slow_crank",
     "category": "أسئلة شائعة - دوارة وبطارية",
+    "group": "electrical",
     "q": "العربية بتدور تقيل كأنها هتفصل",
     "q_variants": [
       "الدوارة بقت بطيئة",
@@ -3194,11 +3548,13 @@ module.exports = [
       "starter",
       "battery"
     ],
-    "source": "https://www.wheelsjoint.com/mercedes-benz-b-class-makes-clicking-noise-and-wont-start/"
+    "source": "https://www.wheelsjoint.com/mercedes-benz-b-class-makes-clicking-noise-and-wont-start/",
+    "source_lang": "en"
   },
   {
     "id": "faq_no_crank_clicking",
     "category": "أسئلة شائعة - دوارة وبطارية",
+    "group": "electrical",
     "q": "تك تك سريع والعربية مش بتدور",
     "q_variants": [
       "العربية مش بتدور وفيها تك تك",
@@ -3220,11 +3576,13 @@ module.exports = [
       "start",
       "starter"
     ],
-    "source": "https://www.wheelsjoint.com/mercedes-benz-b-class-makes-clicking-noise-and-wont-start/"
+    "source": "https://www.wheelsjoint.com/mercedes-benz-b-class-makes-clicking-noise-and-wont-start/",
+    "source_lang": "en"
   },
   {
     "id": "faq_key_fob_not_working",
     "category": "أسئلة شائعة - دوارة وبطارية",
+    "group": "electrical",
     "q": "الريموت مش بيفتح ولا بيقفل العربية",
     "q_variants": [
       "المفتاح مش بيفتح السنتر",
@@ -3245,12 +3603,17 @@ module.exports = [
       "remote",
       "battery"
     ],
-    "source": "https://www.mercedesmedic.com/mercedes-key-fob-not-working/"
+    "source": "https://www.mercedesmedic.com/mercedes-key-fob-not-working/",
+    "source_lang": "en"
   },
   {
     "id": "faq_dashboard_rattle",
     "category": "أسئلة شائعة - صالون وداخلية",
+    "group": "body",
+    "common": true,
     "q": "في رفة أو طقطقة في الطابلوه على المطبات",
+    "title_ar": "رفة في الطابلوه",
+    "title_en": "Dashboard rattle",
     "q_variants": [
       "الطابلوه بيرف",
       "صوت في الطابلوه من ناحية الراكب",
@@ -3270,12 +3633,17 @@ module.exports = [
       "dashboard",
       "trim"
     ],
-    "source": "https://www.mb-treff.de/forum/thread.php?id=14056"
+    "source": "https://www.mb-treff.de/forum/thread.php?id=14056",
+    "source_lang": "de"
   },
   {
     "id": "faq_cabin_musty_smell",
     "category": "أسئلة شائعة - صالون وداخلية",
+    "group": "comfort",
+    "common": true,
     "q": "ريحة عفن أو رطوبة جوه العربية",
+    "title_ar": "ريحة عفن في الصالون",
+    "title_en": "Musty smell in the cabin",
     "q_variants": [
       "ريحة وحشة في التكييف",
       "ريحة رطوبة في الصالون",
@@ -3296,12 +3664,17 @@ module.exports = [
       "damp",
       "mildew"
     ],
-    "source": "https://forums.mbclub.co.uk/threads/sour-smelling-interior.216154/"
+    "source": "https://forums.mbclub.co.uk/threads/sour-smelling-interior.216154/",
+    "source_lang": "en"
   },
   {
     "id": "faq_wet_carpet_footwell",
     "category": "أسئلة شائعة - صالون وداخلية",
+    "group": "body",
+    "common": true,
     "q": "الموكيت تحت الكراسي مبلول والمياه بتظهر في الشنطة",
+    "title_ar": "موكيت مبلول",
+    "title_en": "Wet carpet",
     "q_variants": [
       "مياه تحت كرسي السواق",
       "الموكيت مبلول من تحت",
@@ -3323,11 +3696,13 @@ module.exports = [
       "water",
       "leak"
     ],
-    "source": "https://forums.mbclub.co.uk/threads/check-your-a-and-b-class-for-wet-carpets.167207/"
+    "source": "https://forums.mbclub.co.uk/threads/check-your-a-and-b-class-for-wet-carpets.167207/",
+    "source_lang": "en"
   },
   {
     "id": "faq_rear_seat_backrest_stuck",
     "category": "أسئلة شائعة - صالون وداخلية",
+    "group": "body",
     "q": "كنبة ورا مش بتتني والذراع مش بيفتحها",
     "q_variants": [
       "الكنبة ورا قافلة ومش بتتني",
@@ -3350,12 +3725,17 @@ module.exports = [
       "release",
       "fold"
     ],
-    "source": "https://lemon-manuals.la/Mercedes%20Benz/2006/B200%20266.980%2C%20Standard/Repair%20and%20Diagnosis/Accessories%20%26%20Equipment/Seats/Seats%2C%20Bunks%2C%20Restraint%20Systems%20-%20245%20Chassis/Testing%20%26%20Repair/Remove%2Finstall%20rear%20seat%20backrest%20release%20cable%20-%20AR91.12-P-1734AK/"
+    "source": "https://lemon-manuals.la/Mercedes%20Benz/2006/B200%20266.980%2C%20Standard/Repair%20and%20Diagnosis/Accessories%20%26%20Equipment/Seats/Seats%2C%20Bunks%2C%20Restraint%20Systems%20-%20245%20Chassis/Testing%20%26%20Repair/Remove%2Finstall%20rear%20seat%20backrest%20release%20cable%20-%20AR91.12-P-1734AK/",
+    "source_lang": "en"
   },
   {
     "id": "faq_interior_light_not_working",
     "category": "أسئلة شائعة - صالون وداخلية",
+    "group": "body",
+    "common": true,
     "q": "نور الصالون مش بينور أو بينور ساعات",
+    "title_ar": "نور الصالون",
+    "title_en": "Interior light",
     "q_variants": [
       "لمبة الصالون مش شغالة",
       "نور العربية من جوه مش بينور",
@@ -3375,11 +3755,13 @@ module.exports = [
       "interior",
       "dome"
     ],
-    "source": "https://forums.mbclub.co.uk/threads/2006-b150-w245-interior-light-not-working.281014/"
+    "source": "https://forums.mbclub.co.uk/threads/2006-b150-w245-interior-light-not-working.281014/",
+    "source_lang": "en"
   },
   {
     "id": "faq_blower_squeal",
     "category": "أسئلة شائعة - صالون وداخلية",
+    "group": "comfort",
     "q": "صوت صفارة أو زعيق من مروحة التكييف",
     "q_variants": [
       "المروحة بتزعق لما ألف",
@@ -3401,11 +3783,13 @@ module.exports = [
       "squeal",
       "squeak"
     ],
-    "source": "https://www.benzworld.org/threads/blower-motor-squeal-w245-b200.3165146/"
+    "source": "https://www.benzworld.org/threads/blower-motor-squeal-w245-b200.3165146/",
+    "source_lang": "en"
   },
   {
     "id": "faq_fuel_flap_wont_open",
     "category": "أسئلة شائعة - بودي وإكسسوار",
+    "group": "body",
     "q": "غطا التانك مش بيفتح",
     "q_variants": [
       "غطا البنزين قافل ومش بيفتح",
@@ -3427,11 +3811,13 @@ module.exports = [
       "cap",
       "filler"
     ],
-    "source": "https://forums.mbclub.co.uk/threads/fuel-filler-flap.210036/"
+    "source": "https://forums.mbclub.co.uk/threads/fuel-filler-flap.210036/",
+    "source_lang": "en"
   },
   {
     "id": "faq_wiper_judder_smear",
     "category": "أسئلة شائعة - بودي وإكسسوار",
+    "group": "body",
     "q": "المساحات بتنط أو بتزيق على الزجاج",
     "q_variants": [
       "المساحات بتعمل صوت على الزجاج",
@@ -3453,11 +3839,13 @@ module.exports = [
       "judder",
       "smear"
     ],
-    "source": "https://forums.mbclub.co.uk/threads/juddering-windscreen-wipers.241827/"
+    "source": "https://forums.mbclub.co.uk/threads/juddering-windscreen-wipers.241827/",
+    "source_lang": "en"
   },
   {
     "id": "faq_mirror_electric_fault",
     "category": "أسئلة شائعة - بودي وإكسسوار",
+    "group": "body",
     "q": "المراية الكهربا مش بتتظبط والإشارة فيها مش شغالة",
     "q_variants": [
       "المراية مش بتتحرك بالزرار",
@@ -3478,12 +3866,17 @@ module.exports = [
       "indicator",
       "adjust"
     ],
-    "source": "https://www.forum-mercedes.com/topic-3123-panne-electrique-retroviseur-classe-b.html"
+    "source": "https://www.forum-mercedes.com/topic-3123-panne-electrique-retroviseur-classe-b.html",
+    "source_lang": "fr"
   },
   {
     "id": "faq_heater_not_hot",
     "category": "أسئلة شائعة - تكييف وتدفئة",
+    "group": "comfort",
+    "common": true,
     "q": "التدفئة مش بتنفخ هوا سخن",
+    "title_ar": "التدفئة مش سخنة",
+    "title_en": "Heater not hot",
     "q_variants": [
       "الدفاية مش بتسخن",
       "التكييف بيسخن ساعات ومش بيسخن ساعات",
@@ -3504,12 +3897,17 @@ module.exports = [
       "blend",
       "flap"
     ],
-    "source": "https://lemon-manuals.la/Mercedes%20Benz/2006/B200%20266.980%2C%20Standard/Repair%20and%20Diagnosis/Heating%2C%20Ventilation%20%26%20A%2FC%20%28HVAC%29/HVAC%20Control%20Systems/Climate%20Control%20-%20245%20Chassis/Testing%20%26%20Repair/Remove%20and%20install%20left%20blend%20air%20flap%20actuator%20motor%20-%20AR83.10-P-2002AK/"
+    "source": "https://lemon-manuals.la/Mercedes%20Benz/2006/B200%20266.980%2C%20Standard/Repair%20and%20Diagnosis/Heating%2C%20Ventilation%20%26%20A%2FC%20%28HVAC%29/HVAC%20Control%20Systems/Climate%20Control%20-%20245%20Chassis/Testing%20%26%20Repair/Remove%20and%20install%20left%20blend%20air%20flap%20actuator%20motor%20-%20AR83.10-P-2002AK/",
+    "source_lang": "en"
   },
   {
     "id": "faq_heated_seat_not_working",
     "category": "أسئلة شائعة - تكييف وتدفئة",
+    "group": "comfort",
+    "common": true,
     "q": "سخان الكرسي مش بيسخن",
+    "title_ar": "سخان الكرسي مش شغال",
+    "title_en": "Heated seat not working",
     "q_variants": [
       "الكرسي مش بيسخن",
       "سخان الكرسي شغال ناحية واحدة بس",
@@ -3528,12 +3926,17 @@ module.exports = [
       "seat",
       "heating"
     ],
-    "source": "https://carwiki.de/mercedes-b-klasse-sitzheizung-defekt/"
+    "source": "https://carwiki.de/mercedes-b-klasse-sitzheizung-defekt/",
+    "source_lang": "de"
   },
   {
     "id": "faq_door_handle_broken",
     "category": "أسئلة شائعة - أبواب وقفل مركزي",
+    "group": "body",
+    "common": true,
     "q": "مقبض الباب من بره مش بيفتح الباب",
+    "title_ar": "مقبض الباب مكسور",
+    "title_en": "Door handle broken",
     "q_variants": [
       "الأكرة من بره مش بتفتح",
       "مقبض الباب مكسور",
@@ -3553,11 +3956,13 @@ module.exports = [
       "door",
       "outer"
     ],
-    "source": "https://www.benzworld.org/threads/w245-outer-handle-problem.3165910/"
+    "source": "https://www.benzworld.org/threads/w245-outer-handle-problem.3165910/",
+    "source_lang": "en"
   },
   {
     "id": "faq_door_dropped_or_hard_to_close",
     "category": "أسئلة شائعة - أبواب وقفل مركزي",
+    "group": "body",
     "q": "الباب وقع شوية وبقى بيحتاج دفع جامد عشان يقفل",
     "q_variants": [
       "الباب بيحتاج خبط جامد عشان يقفل",
@@ -3580,11 +3985,13 @@ module.exports = [
       "sagging",
       "close"
     ],
-    "source": "https://lemon-manuals.la/Mercedes%20Benz/2006/B200%20266.980%2C%20Standard/Repair%20and%20Diagnosis/Body%20%26%20Frame/Exterior%20Body%20Panels/Doors%20-%20245%20Chassis/Testing%20%26%20Repair/Adjust%20front%20door%20-%20AR72.10-P-0550AK/"
+    "source": "https://lemon-manuals.la/Mercedes%20Benz/2006/B200%20266.980%2C%20Standard/Repair%20and%20Diagnosis/Body%20%26%20Frame/Exterior%20Body%20Panels/Doors%20-%20245%20Chassis/Testing%20%26%20Repair/Adjust%20front%20door%20-%20AR72.10-P-0550AK/",
+    "source_lang": "en"
   },
   {
     "id": "faq_wind_noise_from_door",
     "category": "أسئلة شائعة - أبواب وقفل مركزي",
+    "group": "body",
     "q": "صوت هوا أو صفارة من باب على السرعات العالية",
     "q_variants": [
       "صفارة هوا من باب العربية",
@@ -3605,11 +4012,13 @@ module.exports = [
       "whistle",
       "door"
     ],
-    "source": "https://www.elchfans.de/threads/windgeraeusche-b-klasse.23503/"
+    "source": "https://www.elchfans.de/threads/windgeraeusche-b-klasse.23503/",
+    "source_lang": "de"
   },
   {
     "id": "faq_seat_height_lever_stuck",
     "category": "أسئلة شائعة - صالون وداخلية",
+    "group": "body",
     "q": "ذراع رفع الكرسي مش بيعلى الكرسي",
     "q_variants": [
       "الكرسي واقف على أوطى وضع",
@@ -3630,11 +4039,13 @@ module.exports = [
       "lever",
       "raise"
     ],
-    "source": "https://www.forum-mercedes.com/topic-79114-levier-relevage-siege-conducteur-bloque.html"
+    "source": "https://www.forum-mercedes.com/topic-79114-levier-relevage-siege-conducteur-bloque.html",
+    "source_lang": "fr"
   },
   {
     "id": "faq_seatbelt_not_retracting",
     "category": "أسئلة شائعة - صالون وداخلية",
+    "group": "body",
     "q": "حزام الأمان مش بيرجع مكانه",
     "q_variants": [
       "الحزام مرتخي ومش بيشد",
@@ -3655,11 +4066,13 @@ module.exports = [
       "belt",
       "retract"
     ],
-    "source": "https://lemon-manuals.la/Mercedes%20Benz/2006/B200%20266.980%2C%20Standard/Repair%20and%20Diagnosis/Restraints/Seat%20Belts/Seats%2C%20Bunks%2C%20Restraint%20Systems%20-%20245%20Chassis/Maintenance/Check%20seat%20belts%20and%20seat%20belt%20buckles%20for%20external%20damage%20and%20operation%20-%20AP91.40-P-9150AK/"
+    "source": "https://lemon-manuals.la/Mercedes%20Benz/2006/B200%20266.980%2C%20Standard/Repair%20and%20Diagnosis/Restraints/Seat%20Belts/Seats%2C%20Bunks%2C%20Restraint%20Systems%20-%20245%20Chassis/Maintenance/Check%20seat%20belts%20and%20seat%20belt%20buckles%20for%20external%20damage%20and%20operation%20-%20AP91.40-P-9150AK/",
+    "source_lang": "en"
   },
   {
     "id": "faq_tailgate_wont_open",
     "category": "أسئلة شائعة - بودي وإكسسوار",
+    "group": "body",
     "q": "باب الشنطة مش بيفتح",
     "q_variants": [
       "الشنطة قافلة ومش بتفتح",
@@ -3680,11 +4093,13 @@ module.exports = [
       "trunk",
       "locked"
     ],
-    "source": "https://www.forum-mercedes.com/topic-93802-hayon-coffre-bloque.html"
+    "source": "https://www.forum-mercedes.com/topic-93802-hayon-coffre-bloque.html",
+    "source_lang": "fr"
   },
   {
     "id": "faq_bulb_replacement",
     "category": "أسئلة شائعة - بودي وإكسسوار",
+    "group": "body",
     "q": "لمبة النور الواطي محروقة وعايز أغيرها",
     "q_variants": [
       "النور الواطي مش شغال",
@@ -3705,6 +4120,415 @@ module.exports = [
       "headlight",
       "low beam"
     ],
-    "source": "https://www.servicetutorials.com/2025/03/10/mercedes-benz-b-class-w245-2006-2011-low-beam-dipped-beam-light-bulb-h7-replacement-removal-in-7-easy-steps/"
+    "source": "https://www.servicetutorials.com/2025/03/10/mercedes-benz-b-class-w245-2006-2011-low-beam-dipped-beam-light-bulb-h7-replacement-removal-in-7-easy-steps/",
+    "source_lang": "en"
+  },
+  {
+    "id": "faq_panorama_roof_leak",
+    "category": "أسئلة شائعة - أعطال شائعة W245",
+    "group": "body",
+    "common": true,
+    "q": "البانوراما بتسرب مياه وبقع مياه في السقف",
+    "title_ar": "تسريب البانوراما",
+    "title_en": "Panorama roof leak",
+    "q_variants": [
+      "فتحة السقف البانوراما بتدخل مياه",
+      "بقع مياه على فرش السقف",
+      "الموكيت مبلول من ناحية السقف",
+      "panorama roof leaking W245",
+      "water stains on headliner lamella roof"
+    ],
+    "a": "سقف البانوراما في W245 (lamella roof) مش زجاج واحد، هو شرائح مربوطة بجلد على الأطراف، ومفيش جلدة على أركان الشرائح. المياه اللي بتعدي من الأركان دي المفروض تنزل في مجرى (gutter) على الجنبين وتمشي لحد قدام وتنزل تحت العربية من ناحية قايم A. عشان كده التسريب ليه سببين:\n1- المجرى مسدود، فالمياه بتطلع على الفرش بدل ما تنزل.\n2- الجلد نشفت واتشققت من الشمس والعمر، فالمياه بتعدي أكتر من قدر المجرى.\nالخطوات: 1- شوف بقع المياه فين بالظبط، فوق من ناحية القايمين ولا في النص. 2- جرب تسقي العربية بمياه بخرطوم والسقف مقفول وحد يبص من جوه. 3- نضف المجاري، وده أهم خطوة. 4- نضف الجلد وشحمها بكريم سيليكون مخصص للجلد عشان تفضل طرية. 5- لو الفرش اتغطس، نشفه كويس، لأن المياه في السقف بتوصل للضفاير والوحدات.\nملاحظة من الملاك: ركن العربية بميل بسيط (القدام أعلى من الورا) بيخفف التسريب لحد ما تظبط المجاري.",
+    "severity": "MEDIUM",
+    "aliases": [
+      "بانوراما",
+      "سقف",
+      "تسريب",
+      "مياه",
+      "بقع",
+      "فرش",
+      "panorama",
+      "roof",
+      "leak",
+      "headliner"
+    ],
+    "source": "https://www.benzworld.org/threads/b200-lamella-sunroof-leaks.1306930/page-2",
+    "source_lang": "en"
+  },
+  {
+    "id": "faq_panorama_roof_stuck",
+    "category": "أسئلة شائعة - أعطال شائعة W245",
+    "group": "body",
+    "q": "البانوراما مش بتفتح أو بتفتح حتة وتقف",
+    "q_variants": [
+      "سقف البانوراما عالق",
+      "البانوراما بتفتح جزء وتقف",
+      "البانوراما مش بتقفل",
+      "panorama roof will not open W245",
+      "lamella roof stuck half open"
+    ],
+    "a": "البانوراما في W245 نظام شرائح بمجرى وموجهات (guides) ومفصلات صغيرة. لما شريحة متطلعش من ناحية واحدة أو السقف يقف في نص الطريق، المشكلة غالباً في موجه أو مفصل مكسور، ومش في الموتور.\nالخطوات: 1- جرب حركة الفتح والقفل كاملة مرة، وشوف أنهي شريحة مش بتتحرك أو بتتحرك من ناحية واحدة. 2- اسمع صوت كسر أو طقة وقت الحركة، ده معناه مفصل.\n3- متكررش المحاولة بالقوة، الموتور بيلف على الفاضي وممكن يكسر ترس.\n4- الحل فك الشريحة أو المجموعة وتغيير المفصل/الموجه، وده شغل متخصص لأن ضبط الشريحة حساس وبيسرب لو مش مظبوط.\n5- بعد أي فك وتركيب، جرب تسقي العربية على السقف قبل ما ترجع الفرش.",
+    "severity": "MEDIUM",
+    "aliases": [
+      "بانوراما",
+      "سقف",
+      "بتفتح",
+      "عالق",
+      "بتقف",
+      "panorama",
+      "roof",
+      "stuck",
+      "guide",
+      "hinge"
+    ],
+    "source": "https://www.benzworld.org/threads/lamella-sunroof-2008-b200-w245.3016902/",
+    "source_lang": "en"
+  },
+  {
+    "id": "faq_starter_intermittent",
+    "category": "أسئلة شائعة - أعطال شائعة W245",
+    "group": "electrical",
+    "common": true,
+    "q": "العربية بتدور ساعات وساعات لأ والبطارية والدنامو سليمين",
+    "title_ar": "المارش بيفصل",
+    "title_en": "Starter intermittent",
+    "q_variants": [
+      "العربية مش بتدور وأنا بره ومفيش صوت مارش",
+      "المارش بيفصل ويشتغل",
+      "دوارة متقطعة والبطارية جديدة",
+      "intermittent no crank W245",
+      "starter motor intermittent failure"
+    ],
+    "a": "لو البطارية جديدة والدنامو بيشحن واللمبات مش بترعش، والعربية ساعات بتدور وساعات لأ من غير أي صوت مارش، فالمشتبه الأول المارش نفسه. ده عيب معروف في W245، ولما بيبدأ بيبان متقطع الأول وبعدها بيقف خالص.\nالخطوات: 1- اكشف بالجهاز وشوف عدد محاولات الدوارة الفاشلة، الكشف بيقولك المارش.\n2- قيس جهد البطارية والعربية واقفة ووقت الدوارة، وضعف الجهد بيفرق.\n3- المارش في W245 راكب فوق علبة الفتيس تحت أرضية العربية، وتغييره محتاج تنزيل الموتور والفتيس وفك عمود الدفع، فالشغل مصنعية كبيرة مش مسمارين. اسأل على المصنعية قبل ما توافق، وده أهم من تمن القطعة.\n4- لو العربية وقفت في مكان ضيق، جرب تدور وهي باردة ولو دارت يبقى المارش بيسخن.\n5- سعر الإصلاح بيتفاوت بالسوق والورشة، فخده كمؤشر من ورشة متخصصة مش كرقم مؤكد.",
+    "severity": "MEDIUM",
+    "aliases": [
+      "مارش",
+      "دوارة",
+      "متقطعة",
+      "بطارية",
+      "starter",
+      "crank",
+      "intermittent",
+      "solenoid"
+    ],
+    "source": "https://www.pistonheads.com/gassing/topic.asp?f=96&h=0&t=1307235",
+    "source_lang": "en"
+  },
+  {
+    "id": "faq_alternator_charging",
+    "category": "أسئلة شائعة - أعطال شائعة W245",
+    "group": "electrical",
+    "common": true,
+    "q": "لمبة البطارية منورة والكهربا بتضعف",
+    "title_ar": "الدنامو مش بيشحن",
+    "title_en": "Alternator not charging",
+    "q_variants": [
+      "لمبة البطارية الحمرا منورة",
+      "العربية بتفصل الكهربا وهي ماشية",
+      "الدنامو مش بيشحن",
+      "battery warning light on W245",
+      "alternator not charging"
+    ],
+    "a": "لمبة البطارية الحمرا معناها دايرة الشحن مش شغالة، والعربية ماشية على البطارية بس، فممكن تقف في أي لحظة.\nالخطوات: 1- قيس الجهد على أطراف البطارية والعربية دايرة: المفروض يبقى حوالي 13.5-14.5 فولت. لو أقل من كده، الشحن مش شغال.\n2- بص على سير الدينامو، لو بيزيق أو مرتخي أو متشقق يبقى السير بيزحلق والدنامو مش بيشحن، وده أرخص سبب.\n3- لو السير سليم والجهد واطي، يبقى الشيك على الدنامو نفسه أو الضفيرة.\n4- لو العربية لسه بتفضى بعد دنمو وبطارية جداد، يبقى فيه استهلاك أو سلك متعصر في التركيب، مش الدنامو. ده حصل مع ملاك كتير، ومحتاج قياس استهلاك بالجهاز.\n5- متسافرش على العربية ولمبة البطارية منورة، ولو نورت أثناء السواقة اقرب على أول ورشة.",
+    "severity": "HIGH",
+    "aliases": [
+      "بطارية",
+      "دنامو",
+      "شحن",
+      "لمبة",
+      "battery",
+      "alternator",
+      "charging",
+      "light"
+    ],
+    "source": "https://www.wheelsjoint.com/mercedes-benz-b-class-bad-alternator-symptoms/",
+    "source_lang": "en",
+    "source_alt": [
+      {
+        "url": "https://www.acikkaput.com/tr/analiz/mercedes-benz/b-class-b-150-160-170-200-turbo-w245",
+        "lang": "tr"
+      }
+    ]
+  },
+  {
+    "id": "faq_accessory_belt_repeats",
+    "category": "أسئلة شائعة - أعطال شائعة W245",
+    "group": "engine",
+    "common": true,
+    "q": "سير الدينامو بيتقطع كذا مرة وبيزيق",
+    "title_ar": "سير الملحقات بيتقطع",
+    "title_en": "Accessory belt keeps failing",
+    "q_variants": [
+      "سير الموتور بيتقطع باستمرار",
+      "السير بيزيق الصبح",
+      "سير الكاتينة بيتقطع",
+      "accessory belt keeps tearing W245",
+      "belt squeal and repeated failure"
+    ],
+    "a": "أول حاجة مهمة: موتور W245 (M266 بنزين و OM640 ديزل) بيستخدم جنزير كاتينة، مش سير. السير اللي بيتقطع وبيزيق هو سير الملحقات (الكيلريبينريمن) اللي بيلف الدينامو والتكييف والباور، وتغييره لوحده مش حل لو السبب في البكر.\nالخطوات: 1- لو السير اتقطع أكتر من مرة، متغيروش لوحده تاني. السبب في بكرة شداد أو بكرة تحويل قافشة أو بوش الدينامو (بكرة الدينامو اللي بتلف في اتجاه واحد).\n2- الصوت اللي بيسبق القطع (صفير مع الدوارة أو مع الأحمال) علامة إن السير بيزحلق.\n3- اكشف على شداد السير والبكرات كلها، ولفها بإيدك، أي بكرة تقيلة أو فيها خشونة تتغير.\n4- غير طقم الشداد والبكرات مع السير مرة واحدة، بدل ما تغير السير كل شهرين.\n5- لو السير اتقطع وأنت ماشي، العربية بتفقد الباور والشحن والتكييف، فوقف على جنب فوراً.",
+    "severity": "HIGH",
+    "aliases": [
+      "سير",
+      "دينامو",
+      "بيزيق",
+      "بيتقطع",
+      "بكرة",
+      "belt",
+      "squeal",
+      "tensioner",
+      "idler",
+      "pulley"
+    ],
+    "source": "https://www.motor-talk.de/forum/mercedes-b-180-cdi-108-ps-w245-keilriemen-reisst-staendig-t6872165.html",
+    "source_lang": "de",
+    "source_alt": [
+      {
+        "url": "https://club.autodoc.de/manuals/anleitung-mercedes-w245-keilriemen-wechseln-10689",
+        "lang": "de"
+      }
+    ]
+  },
+  {
+    "id": "faq_blower_only_high_speed",
+    "category": "أسئلة شائعة - أعطال شائعة W245",
+    "group": "comfort",
+    "common": true,
+    "q": "مروحة التكييف شغالة على أعلى سرعة بس",
+    "title_ar": "المروحة على أعلى سرعة بس",
+    "title_en": "Blower only on high",
+    "q_variants": [
+      "المروحة مش شغالة غير على 5",
+      "سرعات المروحة مش شغالة",
+      "هوا التكييف ضعيف والمروحة صوتها عالي",
+      "blower only works on highest speed W245",
+      "fan resistor failure"
+    ],
+    "a": "لو المروحة مش شغالة غير على أعلى سرعة، أو السرعات الهادية ميتة، فده مقاومة المروحة (blower resistor) اللي بتحكم في السرعات. في W245 المقاومة دي بتقع بسبب مياه، مش بسبب العمر لوحدها:\n- تصريف الشاسيه تحت فلتر التكييف بيتسد بورق الشجر، والمياه بتعلى وتعدي على صندوق التكييف وتغرق المروحة والمقاومة.\nالخطوات: 1- افتح الكبوت وشيل الغطا اللي على فلتر التكييف ونضف الفتحة والتصريف من ورق الشجر والطين.\n2- شيك على حوض البطارية والفيوزات على أثر مياه أو صدأ.\n3- لو المقاومة اتغيرت والمياه لسه بتدخل، هتبوظ تاني في أسابيع، فابدأ بالتصريف.\n4- لو المروحة نفسها بتزعق أو بتهتز، يبقى البلية اتأثرت كمان والمروحة محتاجة تغيير مع المقاومة.",
+    "severity": "MEDIUM",
+    "aliases": [
+      "مروحة",
+      "بلاور",
+      "سرعة",
+      "تكييف",
+      "blower",
+      "fan",
+      "resistor",
+      "speed"
+    ],
+    "source": "https://www.pistonheads.com/gassing/topic.asp?f=96&h=0&t=1221901",
+    "source_lang": "en",
+    "source_alt": [
+      {
+        "url": "https://www.benzworld.org/threads/blower-motor-squeal-w245-b200.3165146/",
+        "lang": "en"
+      }
+    ]
+  },
+  {
+    "id": "faq_cvt_speed_sensor_codes",
+    "category": "أسئلة شائعة - أعطال شائعة W245",
+    "group": "transmission",
+    "common": true,
+    "q": "كشف الفتيس طلع P0793 أو P0722 والفتيس بيدخل وضع الطوارئ",
+    "title_ar": "أكواد حساسات الفتيس",
+    "title_en": "CVT speed sensor codes",
+    "q_variants": [
+      "كود P0722 في الفتيس",
+      "كود P0793 حساس سرعة الفتيس",
+      "الفتيس بيفصل والعربية مش بتسحب",
+      "P0722 P0793 P0794 CVT W245",
+      "transmission speed sensor fault limp mode"
+    ],
+    "a": "الأكواد دي بتيجي من وحدة التحكم في فتيس الـ CVT (722.8) وهي بتقول إن إشارة حساس سرعة مش واصلة:\n- P0722: إشارة دوران الخرج من الحساس Y3/9b5 مش موجودة.\n- P0793: دايرة حساس سرعة العمود الوسيط بدون إشارة.\n- P0794: إشارة حساس عمود الدخل.\nالحساسين Y3/9b4 و Y3/9b5 جوه الفتيس وبيتحكموا من البوردة الرئيسية، وعشان كده تغيير الحساس لوحده غالباً مش بيحل المشكلة، والصح إصلاح أو استبدال وحدة التحكم/البوردة.\nالاعراض مع الأكواد دي: الفتيس بيدخل وضع الطوارئ، العربية مش بتسحب أو مش بتتحرك، نتشة أو تعليق في النقلات، ولمبة الفتيس بتنور.\nالخطوات: 1- اكشف بالجهاز واقرأ الأكواد كلها، الكود لوحده مش تشخيص. 2- شيك مستوى زيت الفتيس وحالته، ومتى اتغير آخر مرة. 3- لو الأكواد دي موجودة، الحل في ورشة متخصصة في 722.8، مش تصليح في البيت.\n4- متسافرش بالعربية وهي داخلة وضع الطوارئ.",
+    "severity": "HIGH",
+    "aliases": [
+      "P0793",
+      "P0722",
+      "P0794",
+      "P0896",
+      "P0720",
+      "فتيس",
+      "حساس",
+      "طوارئ",
+      "CVT",
+      "transmission",
+      "limp"
+    ],
+    "link_code": "P0722",
+    "source": "https://www.actronics.co.uk/news/diagnostic-help/defective-speed-sensors-mercedes-benz-722-8-autotronic-tcm",
+    "source_lang": "en",
+    "source_alt": [
+      {
+        "url": "https://www.drive2.ru/l/519572021756035107/",
+        "lang": "ru"
+      },
+      {
+        "url": "https://mbclub.ru/threads/w245-cvt-korobka-proskal-zyvayet-remen.119918/",
+        "lang": "ru"
+      },
+      {
+        "url": "https://www.mfelektronik41.com/servis/mercedes-a-klasse-ve-b-klasse-%C5%9Fanz%C4%B1man-kontrol-%C3%BCnitesi-onar%C4%B1m%C4%B1-722-8-cvt",
+        "lang": "tr"
+      }
+    ]
+  },
+  {
+    "id": "faq_rear_light_intermittent",
+    "category": "أسئلة شائعة - أعطال شائعة W245",
+    "group": "electrical",
+    "common": true,
+    "q": "رسالة إن نور ورا مش شغال وهو بيشتغل لما أحرك الفيشة",
+    "title_ar": "نور خلفي بيفصل",
+    "title_en": "Rear light intermittent",
+    "q_variants": [
+      "الفانوس الخلفي بينور ويطفي",
+      "رسالة لمبة خلفية في الطابلوه",
+      "نور ورا مش ثابت",
+      "rear light intermittent W245",
+      "tail light warning message"
+    ],
+    "a": "لو رسالة النور الخلفي بتظهر في الطابلوه واللمبة بترجع تشتغل لما تحرك الفيشة عند الفانوس، فالمشكلة في التلامس الكهربائي مش في اللمبة. اللمبة وحاملها بيبانوا سليمين، والفانوس نفسه مش مرشوش، لكن الفيشة بتفقد التلامس مع الاهتزاز أو مع رطوبة أو بعد خبطة بسيطة في الرفرف.\nالخطوات: 1- فك الفانوس وشوف الفيشة وحامل اللمبة، نضفهم بسبراي تلامس وشوف الأطراف مرتخية ولا لأ.\n2- لو التلامس رجع يقطع بعد يومين، الفيشة أو حامل اللمبة بيتغير، مش اللمبة.\n3- شيك على أرضي الفانوس، الأرضي الوحش بيعمل نفس الأعراض.\n4- لو مع النور في مشاكل تانية في الكهربا (إشارات بتنور لوحدها، كلاكس، تكييف بيفصل)، شوف لو فيه مياه في الشنطة أو في الفتحات الخلفية، لأن المياه في الشنطة بتوصل لوحدات وضفاير خلفية.",
+    "severity": "LOW",
+    "aliases": [
+      "فانوس",
+      "خلفي",
+      "نور",
+      "فيشة",
+      "رسالة",
+      "tail",
+      "light",
+      "rear",
+      "connector"
+    ],
+    "source": "https://www.elchfans.de/threads/linkes-ruecklicht-bei-w245-wackler-b180cdi.53886/",
+    "source_lang": "de"
+  },
+  {
+    "id": "faq_engine_oil_spec",
+    "category": "أسئلة شائعة - شراء مستعمل",
+    "q": "زيت الموتور المناسب لـ W245 مواصفته إيه؟",
+    "q_variants": [
+      "مواصفة زيت الموتور W245",
+      "زيت 229.5 ولا 229.51",
+      "أحط زيت إيه في B200",
+      "engine oil specification W245",
+      "MB 229.5 or 229.51"
+    ],
+    "a": "كتالوج W245 بيحدد مواصفة الزيت حسب الموتور (رقم مواصفة مرسيدس المدون على العلبة):\n- البنزين (B150 · B170 · B200 · B200 Turbo): 229.3 أو 229.31، وكذلك 229.5 أو 229.51.\n- الديزل بفلتر جزيئات (DPF): 228.51 أو 229.31 أو 229.51. الزيت اللي مش Low SAPS بيسد الفلتر.\n- الديزل بدون فلتر جزيئات: 228.3 أو 228.5 أو 228.51، وكذلك 229.3 أو 229.31 أو 229.5 أو 229.51.\nقاعدة عملية: للبنزين استخدم 229.5 (أعلى مستوى)، وللديزل بفلتر استخدم 229.51. والزيت الغلط في الديزل بيفتح مشكلة فلتر الجزيئات، مش مشكلة أداء بس.",
+    "severity": "LOW",
+    "aliases": [
+      "زيت",
+      "موتور",
+      "مواصفة",
+      "229.5",
+      "229.51",
+      "229.31",
+      "oil",
+      "specification"
+    ],
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-b-class-sports-tourer-2008-w245-owners-manual-1.pdf",
+    "source_lang": "en"
+  },
+  {
+    "id": "faq_used_w245_body_checks",
+    "category": "أسئلة شائعة - شراء مستعمل",
+    "q": "ناوي أشتري W245 مستعملة، أفحص إيه في البودي والفرش؟",
+    "q_variants": [
+      "افحص ايه قبل ما اشتري عربية مستعملة",
+      "علامات على العربية المستعملة W245",
+      "أشتري B-Class مستعملة أعرف منها إيه",
+      "used W245 pre purchase body checks",
+      "what to inspect before buying a B-Class"
+    ],
+    "a": "الفحص بيبدأ من الحاجات اللي بتتكلف كتير لو مش موجودة:\n1- البانوراما: شوف بقع مياه أو خطوط على فرش السقف، وجرب تفتح وتقفل السقف كامل، واسأل عن تسريب. سقف البانوراما اللي بيسرب مشكلة متكررة.\n2- المياه: شوف بيت الاستبن والموكيت تحت الكراسي، وحس على اللباد من تحت. المياه في W245 بتوصل لوحدات كهربا تحت الكراسي.\n3- البارومة: داير الرفارف، أسفل الأبواب، قوايم الأبواب الخلفية، وأسفل العربية. بص على القنطرة الخلفية والمقصات، بارومة القنطرة مشكلة معروفة في الموديل ده ومكلفة.\n4- الجلد: جلدة الأبواب والإزاز، وهل فيه صوت هوا أو مياه.\n5- الإكسسوار: المساحات، المرايا، زرار الزجاج، السنتر، الكلاكس، وفتحة التانك.\n6- الفرش: الرفة في الطابلوه، الكنبة بتتني ولا لأ، وأحزمة الأمان بترجع ولا لأ.\nاسأل البايع عن أي رشة أو إصلاح في البودي، وخد معاك كشاف ومغناطيس صغير، وافحص العربية في النهار.",
+    "severity": "MEDIUM",
+    "aliases": [
+      "مستعملة",
+      "مستعمله",
+      "شراء",
+      "افحص",
+      "بودي",
+      "بارومة",
+      "used",
+      "buy",
+      "inspect",
+      "body"
+    ],
+    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245",
+    "source_lang": "en",
+    "source_alt": [
+      {
+        "url": "https://mbclub.ru/threads/na-chto-smotret-v-pervuyu-ochered-pri-pokupke-w245.69824/",
+        "lang": "ru"
+      },
+      {
+        "url": "https://www.acikkaput.com/tr/analiz/mercedes-benz/b-class-b-150-160-170-200-turbo-w245",
+        "lang": "tr"
+      }
+    ]
+  },
+  {
+    "id": "faq_used_w245_mechanical_checks",
+    "category": "أسئلة شائعة - شراء مستعمل",
+    "q": "أفحص إيه في الموتور والفتيس قبل ما أشتري W245؟",
+    "q_variants": [
+      "اختبار قيادة عربية مستعملة W245",
+      "أعرف إزاي إن الفتيس الـ CVT تعبان",
+      "فحص الموتور قبل الشراء W245",
+      "used W245 mechanical inspection test drive",
+      "CVT judder check before buying"
+    ],
+    "a": "الفحص الميكانيكي أهم من الشكل، وترتيبه:\n1- الدوارة: دور العربية وهي باردة تماماً. دوارة بطيئة أو صوت مارش متقطع علامة.\n2- الفتيس: جرب الطلعة الهادية والقوية، وشوف نتشة أو رجة أو ارتفاع لفة من غير تسارع. الفتيس الـ CVT أغلى عيب في W245، واسأل عن زيت الفتيس وفواتيره.\n3- الأكواد: اكشف بالجهاز قبل الشراء، وخصوصاً أكواد الفتيس والمحرك. الكشف أرخص من أي مفاجأة.\n4- السير والبكرات: بص على سير الملحقات، واسمع صفير مع الدوارة أو مع الأحمال.\n5- التكييف: شغله على أبرد درجة، وجرب كل سرعات المروحة، وجرب التدفئة كمان.\n6- العفشة: مطبات صغيرة بسرعة هادية، صوت خبط أو طقطقة، وحدف في الفرملة.\n7- الفرامل والدركسيون: بوش، صفارة، رجة.\n8- الكهربا: قيس جهد البطارية والعربية دايرة (13.5-14.5 فولت)، وجرب كل اللمبات والزجاج والسنتر.\n9- لو العربية بنزين، اسأل عن أي كود أو شكوى متعلقة ببلف مجرى الهوا في مدخل السحب (زي P2004)، وشيك على خراطيم الهوا.\n10- لو فيها ECO start/stop، جرب إن الموتور بيفصل ويرجع في الزحمة، واسأل عن البطارية الإضافية لو موجودة.\n11- مشوار طويل شوية على سرعة ثابتة، لأن عيوب الفتيس والكهربا بتبان بعد التسخين.",
+    "severity": "MEDIUM",
+    "aliases": [
+      "فحص",
+      "موتور",
+      "فتيس",
+      "تجربة",
+      "قيادة",
+      "مستعملة",
+      "inspection",
+      "test drive",
+      "CVT"
+    ],
+    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245",
+    "source_lang": "en",
+    "source_alt": [
+      {
+        "url": "https://mbclub.ru/threads/na-chto-smotret-v-pervuyu-ochered-pri-pokupke-w245.69824/",
+        "lang": "ru"
+      },
+      {
+        "url": "https://www.acikkaput.com/tr/analiz/mercedes-benz/b-class-b-150-160-170-200-turbo-w245",
+        "lang": "tr"
+      }
+    ]
+  },
+  {
+    "id": "faq_used_w245_papers_history",
+    "category": "أسئلة شائعة - شراء مستعمل",
+    "q": "إيه الورق وسجل الصيانة اللي أسأل عليه في W245 مستعملة؟",
+    "q_variants": [
+      "سجل صيانة العربية المستعملة",
+      "أشوف فواتير إيه قبل الشراء",
+      "العربية المستعملة مفيهاش سجل صيانة",
+      "used W245 service history checklist",
+      "what paperwork to ask for"
+    ],
+    "a": "الورق بيقولك العربية اتخدمت ولا لأ، وده بيفرق أكتر من الكيلومترات:\n1- سجل الخدمة (ASSYST PLUS) وفواتير الخدمة، والأهم فواتير الزيت والفلتر.\n2- فاتورة زيت الفتيس الـ CVT، لأن زيت الفتيس المهمل هو اللي بيكسر الفتيس.\n3- فواتير أي شغل في العفشة أو القنطرة أو الكهربا، والشغل اللي متكرر بيقولك فيه مشكلة مستمرة.\n4- مواصفة الزيت المستخدمة، لأن الديزل بفلتر جزيئات لازم زيت 229.51 أو ما يعادله، والزيت الغلط بيسد الفلتر.\n5- عدد المفاتيح، ومفتاح احتياطي موجود ولا لأ، لأن المفتاح الجديد مكلف.\n6- شهادة الفحص الفني وتاريخ آخر فحص، وسجل الحوادث لو متاح.\n7- لو مفيش سجل خالص، اعتبر العربية بلا تاريخ واعمل حسابك في السعر، وافحصها أكتر.\nسؤال بسيط بيكشف كتير: اسأل صاحب العربية عن آخر مرة غير زيت الفتيس ومتى، وشوف رد الفعل.",
+    "severity": "MEDIUM",
+    "aliases": [
+      "سجل",
+      "صيانة",
+      "فواتير",
+      "ورق",
+      "مستعملة",
+      "service",
+      "history",
+      "invoices",
+      "records"
+    ],
+    "source": "https://what-breaks.com/mercedes-benz/b-klasse-w245",
+    "source_lang": "en"
   }
 ];

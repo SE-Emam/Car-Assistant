@@ -384,7 +384,9 @@
       "expect": [
         "esp_b_visit_workshop",
         "brakes_wheel_speed_sensor",
-        "faq_warning_light_triage"
+        "faq_warning_light_triage",
+        "brakes_abs_esp_internal",
+        "faq_battery_weak_multi_lights"
       ]
     },
     {
@@ -763,6 +765,143 @@
       "lang": "en",
       "expect": [
         "faq_tailgate_wont_open"
+      ]
+    },
+    {
+      "q": "البانوراما بتسرب مياه وبقع في السقف",
+      "lang": "ar",
+      "expect": [
+        "faq_panorama_roof_leak",
+        "sunroof_drain_leak"
+      ]
+    },
+    {
+      "q": "سقف البانوراما مش بيفتح",
+      "lang": "ar",
+      "expect": [
+        "faq_panorama_roof_stuck",
+        "sunroof_clips_panorama"
+      ]
+    },
+    {
+      "q": "العربية بتدور ساعات وساعات لأ",
+      "lang": "ar",
+      "expect": [
+        "faq_starter_intermittent",
+        "faq_no_crank_clicking"
+      ]
+    },
+    {
+      "q": "لمبة البطارية منورة والكهربا بتضعف",
+      "lang": "ar",
+      "expect": [
+        "faq_alternator_charging",
+        "faq_battery_weak_multi_lights"
+      ]
+    },
+    {
+      "q": "سير الدينامو بيتقطع كذا مرة",
+      "lang": "ar",
+      "expect": [
+        "faq_accessory_belt_repeats"
+      ]
+    },
+    {
+      "q": "مروحة التكييف شغالة على أعلى سرعة بس",
+      "lang": "ar",
+      "expect": [
+        "faq_blower_only_high_speed",
+        "climate_control_panel"
+      ]
+    },
+    {
+      "q": "كود P0722 في الفتيس",
+      "lang": "ar",
+      "expect": [
+        "faq_cvt_speed_sensor_codes",
+        "cvt_common_failure"
+      ]
+    },
+    {
+      "q": "الفانوس الخلفي بينور ويطفي",
+      "lang": "ar",
+      "expect": [
+        "faq_rear_light_intermittent",
+        "lights_rear_water"
+      ]
+    },
+    {
+      "q": "زيت الموتور مواصفته إيه",
+      "lang": "ar",
+      "expect": [
+        "faq_engine_oil_spec",
+        "oils_engine_m266"
+      ]
+    },
+    {
+      "q": "ناوي أشتري W245 مستعملة أفحص إيه",
+      "lang": "ar",
+      "expect": [
+        "faq_used_w245_body_checks",
+        "faq_used_w245_mechanical_checks"
+      ]
+    },
+    {
+      "q": "أفحص الموتور والفتيس قبل الشراء",
+      "lang": "ar",
+      "expect": [
+        "faq_used_w245_mechanical_checks"
+      ]
+    },
+    {
+      "q": "سجل الصيانة اللي أسأل عليه في عربية مستعملة",
+      "lang": "ar",
+      "expect": [
+        "faq_used_w245_papers_history"
+      ]
+    },
+    {
+      "q": "used W245 pre purchase inspection checklist",
+      "lang": "en",
+      "expect": [
+        "faq_used_w245_body_checks",
+        "faq_used_w245_mechanical_checks"
+      ]
+    },
+    {
+      "q": "panorama roof leaking water",
+      "lang": "en",
+      "expect": [
+        "faq_panorama_roof_leak"
+      ]
+    },
+    {
+      "q": "starter motor intermittent no crank",
+      "lang": "en",
+      "expect": [
+        "faq_starter_intermittent"
+      ]
+    },
+    {
+      "q": "fan only works on highest speed",
+      "lang": "en",
+      "expect": [
+        "faq_blower_only_high_speed"
+      ]
+    },
+    {
+      "q": "accessory belt keeps breaking",
+      "lang": "en",
+      "expect": [
+        "faq_accessory_belt_repeats"
+      ]
+    },
+    {
+      "q": "P0722 P0793 CVT fault codes",
+      "lang": "en",
+      "expect": [
+        "faq_cvt_speed_sensor_codes",
+        "cvt_secondary_rpm_sensor"
       ]
     }
   ],

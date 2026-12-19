@@ -330,6 +330,15 @@ function initChat() {
       answer(b.textContent.trim(), idx);
     }));
 
+  /* a card on the faults page can arrive with the symptom already written */
+  const opening = getParam('q');
+  if (opening) {
+    const idx = chatRule(opening);
+    const rule = CHAT_SCRIPT.rules[idx];
+    window.CHAT_CODE = rule && rule.code ? rule.code : '';
+    answer(opening, idx);
+  }
+
   /* ----- image attachment (mock VLM pipeline) ----- */
   const fileInput = document.getElementById('chat-file');
   document.getElementById('chat-attach').addEventListener('click', () => fileInput.click());
@@ -427,7 +436,97 @@ function initHome() {
   grid.innerHTML = facts.map(([k, v]) => `<div><div class="micro ice">${k}</div><b dir="auto">${esc(v)}</b></div>`).join('');
 }
 
+/* ---------- faults.html: the most common faults, read from the knowledge base ---------- */
+const FAULT_GROUPS = ['engine', 'transmission', 'suspension', 'electrical', 'body', 'comfort'];
+
+function faultLabel(f) {
+  return currentLang() === 'ar'
+    ? (f.title_ar || f.title_en || '')
+    : (f.title_en || f.title_ar || '');
+}
+
+function faultSymptom(f) {
+  return currentLang() === 'ar'
+    ? (f.symptom_ar || f.symptom_en || '')
+    : (f.symptom_en || f.symptom_ar || '');
+}
+
+/* Where a card leads: the documented code when the entry carries one,
+   otherwise the assistant with the symptom already written in. */
+function faultHref(f) {
+  if (f.code) return 'code.html?code=' + encodeURIComponent(f.code);
+  const text = currentLang() === 'ar'
+    ? (f.q || f.symptom_ar || f.title_ar || '')
+    : (f.title_en || f.symptom_en || '');
+  return 'chat.html?q=' + encodeURIComponent(text);
+}
+
+function faultRow(f) {
+  const sev = f.severity === 'HIGH' ? 'high' : f.severity === 'MEDIUM' ? 'med' : 'low';
+  return `
+    <a class="row" href="${faultHref(f)}">
+      <div class="r-body">
+        <div class="r-title">${esc(faultLabel(f))}</div>
+        <div class="r-sub">${esc(faultSymptom(f))}</div>
+      </div>
+      <span class="sev sev-${sev}"><span class="dot"></span>${sevLabel(f.severity)}</span>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M9 6l6 6-6 6"/></svg>
+    </a>`;
+}
+
+/* Arabic counts take a plural from three to ten and a singular above that. */
+function faultCount(n) {
+  if (n === 1) return t('faults.count.one');
+  if (currentLang() === 'ar' && n >= 3 && n <= 10) return t('faults.count.few', { n });
+  return t('faults.count', { n });
+}
+
+function initFaults() {
+  const host = document.getElementById('fault-sections');
+  if (!host) return;
+  const items = (window.KNOWLEDGE_FAULTS || []).filter(f => f && f.common !== false);
+  const chips = document.getElementById('fault-groups');
+  const count = document.getElementById('fault-count');
+  let active = 'ALL';
+
+  const groups = FAULT_GROUPS.filter(g => items.some(f => f.group === g));
+
+  function paintChips() {
+    chips.innerHTML = ['ALL'].concat(groups).map(g =>
+      `<button class="chip-btn${g === active ? ' is-on' : ''}" data-group="${g}">${g === 'ALL' ? t('faults.filter.all') : t('faults.group.' + g)}</button>`
+    ).join('');
+    chips.querySelectorAll('.chip-btn').forEach(b => b.addEventListener('click', () => {
+      active = b.dataset.group;
+      paintChips();
+      render();
+    }));
+  }
+
+  function render() {
+    const shown = items.filter(f => active === 'ALL' || f.group === active);
+    if (!shown.length) {
+      host.innerHTML = `<div class="section"><div class="block small mut">${t('faults.empty')}</div></div>`;
+      if (count) count.textContent = '';
+      return;
+    }
+    host.innerHTML = groups
+      .filter(g => active === 'ALL' || g === active)
+      .map(g => {
+        const rows = shown.filter(f => f.group === g);
+        if (!rows.length) return '';
+        return `<section class="section">
+      <span class="micro">${t('faults.group.' + g)}</span>
+      <div class="rows">${rows.map(faultRow).join('')}</div>
+    </section>`;
+      }).join('');
+    if (count) count.textContent = faultCount(shown.length);
+  }
+
+  paintChips();
+  render();
+}
+
 /* ---------- boot ---------- */
 document.addEventListener('DOMContentLoaded', () => {
-  initHome(); initHomeSearch(); initCodes(); initCodeDetail(); initChat(); initPhoto(); initLocator();
+  initHome(); initHomeSearch(); initCodes(); initCodeDetail(); initChat(); initPhoto(); initLocator(); initFaults();
 });
